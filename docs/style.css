@@ -1,0 +1,98 @@
+:root{--ink:#0f2a3d;--ink2:#4d6272;--bg:#f3f6f8;--paper:#fff;--line:#dbe3e9;--acc:#17a398;--acc2:#d9f2ef;--blue:#1f63b8;
+--service:#17a398;--model:#6a4bc4;--case:#d4782a;--rules:#c0394b}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"BIZ UDPGothic",system-ui,sans-serif;font-size:16px;line-height:1.8}
+a{color:var(--blue)}
+.in{max-width:860px;margin:0 auto;padding:0 16px}
+[hidden]{display:none!important}
+
+/* ヘッダー */
+.top{background:var(--ink);color:#fff;position:sticky;top:0;z-index:5;box-shadow:0 2px 0 var(--acc)}
+.top .in{display:flex;align-items:center;gap:14px;min-height:56px;flex-wrap:wrap}
+.logo{font-weight:700;font-size:20px;color:#fff;text-decoration:none;display:flex;align-items:center;gap:8px;letter-spacing:.03em}
+.mark{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:8px;background:var(--acc);color:#fff;font-size:14px;font-weight:700;letter-spacing:0}
+.gnav{display:flex;gap:2px;flex-wrap:wrap;margin-left:auto}
+.gnav a{color:#fff;text-decoration:none;font-size:14px;padding:6px 10px;border-radius:999px}
+.gnav a:hover{background:#ffffff1f}
+.gnav .wk{background:var(--acc);font-weight:700}
+@media (max-width:600px){.top .in{padding-top:6px;padding-bottom:6px;gap:4px}.gnav{margin-left:0;width:100%;overflow-x:auto;flex-wrap:nowrap}.gnav a{white-space:nowrap;font-size:13px;padding:4px 9px}}
+
+main.in{padding-top:18px;padding-bottom:40px}
+h1{font-size:24px;line-height:1.45;margin:6px 0 12px}
+.crumbs{font-size:13px;color:var(--ink2)}
+.crumbs a{color:var(--ink2)}
+.lead{margin:0 0 14px}
+.upd{display:inline-block;margin-left:6px;font-size:13px;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:999px;padding:0 10px}
+
+/* トップ */
+.hero{background:linear-gradient(135deg,var(--ink) 0%,#173f5a 100%);color:#fff;border-radius:16px;padding:22px 20px;margin-bottom:16px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-40px;top:-40px;width:170px;height:170px;border-radius:50%;border:26px solid var(--acc);opacity:.45}
+.hero h1{font-size:30px;margin:0 0 8px;position:relative;z-index:1;letter-spacing:.04em}
+.hero h1 small{display:block;font-size:15px;letter-spacing:0;color:#a9e6df}
+.hero p{margin:0;position:relative;z-index:1;max-width:36em}
+.hero .upd{color:var(--ink)}
+
+/* 週の解説カード */
+.wcard{display:block;background:var(--paper);border:2px solid var(--acc);border-radius:14px;padding:14px 16px;margin:0 0 18px;text-decoration:none;color:var(--ink)}
+.wcard:hover{background:#f8fdfc}
+.wl{display:inline-block;background:var(--acc);color:#fff;font-size:12px;font-weight:700;border-radius:4px;padding:0 8px}
+.wt{display:block;font-size:20px;font-weight:700;margin:6px 0 4px;line-height:1.45}
+.wcard ul{margin:4px 0;padding-left:1.3em;font-size:14px}
+.wgo{display:block;text-align:right;font-weight:700;color:var(--blue);font-size:14px}
+.wlist .wcard{margin-bottom:10px}
+
+/* 分野ボタン */
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 6px;position:sticky;top:58px;z-index:3;background:var(--bg);padding:6px 0}
+@media (max-width:600px){.chips{top:78px}}
+.chip{font:inherit;font-size:14px;border:1.5px solid var(--ink2);background:#fff;color:var(--ink);border-radius:999px;padding:3px 13px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* 日付ごと */
+.day{margin:14px 0 20px}
+.dhead{font-size:16px;margin:0 0 8px;padding:2px 0 2px 10px;border-left:5px solid var(--acc)}
+.list{display:grid;gap:10px}
+.empty{background:var(--paper);border:1px dashed var(--line);border-radius:12px;padding:14px}
+
+/* ニュースカード */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.c-top{margin:0;display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13px}
+.cat{color:#fff;background:var(--c);border-radius:4px;padding:0 8px;font-weight:700;text-decoration:none}
+.cat-service{--c:var(--service)}.cat-model{--c:var(--model)}.cat-case{--c:var(--case)}.cat-rules{--c:var(--rules)}
+.co{font-weight:700}
+.c-top time{color:var(--ink2)}
+.new{background:#ffe066;color:#5a4300;font-weight:700;border-radius:4px;padding:0 6px;font-size:12px}
+.c-title{font-size:18px;line-height:1.5;margin:6px 0 4px}
+.c-title a{color:var(--ink);text-decoration:none}
+.c-title a:hover{text-decoration:underline}
+.sum{margin:0 0 6px}
+.more{font-size:14px;font-weight:700}
+.impact{background:var(--acc2);border-radius:10px;padding:8px 12px;margin:10px 0}
+.impact b{color:#0b6e66}
+.impact p{margin:2px 0 0}
+.who{font-size:14px;margin:6px 0}
+.who b{display:inline-block;background:#eef2f5;border-radius:4px;padding:0 6px;margin-right:8px;font-size:12px}
+.src{margin:6px 0 0;font-size:13px;color:var(--ink2)}
+
+/* 週の解説ページ */
+.wmeta{font-size:14px;color:var(--ink2);margin:-6px 0 8px}
+.points{background:var(--ink);color:#fff;border-radius:12px;padding:6px 18px 10px;margin:14px 0}
+.points h2{font-size:17px;color:#a9e6df;margin:8px 0 4px}
+.points ol{margin:0;padding-left:1.3em}
+.article h2{font-size:19px}
+.article p{margin:6px 0 12px}
+
+/* 読み物 */
+.read{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:6px 18px 12px;margin:22px 0}
+.read h2{font-size:19px;border-bottom:3px solid var(--acc);padding-bottom:2px}
+.read h3{font-size:16px;margin:14px 0 2px}
+.read p{margin:4px 0 8px}
+.faq dt{font-weight:700;margin-top:10px}
+.faq dt:before{content:"Q. ";color:var(--acc)}
+.faq dd{margin:2px 0 0 1.4em}
+.tolink{text-align:right;font-weight:700}
+
+/* フッター */
+.foot{background:var(--ink);color:#d7e2ea;font-size:13px;padding:18px 0 26px}
+.foot a{color:#fff;margin-right:4px}
+.policy{border-left:4px solid var(--acc);padding-left:10px}
