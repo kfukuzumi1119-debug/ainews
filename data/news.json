@@ -1,6 +1,132 @@
 {
-  "updated": "2026-12-16T12:00",
+  "updated": "2026-12-17T07:10",
   "news": [
+    {
+      "id": "openai-skydive-2612",
+      "date": "2026-12-14",
+      "cat": "service",
+      "company": "OpenAI",
+      "title": "ChatGPTでパソコン操作を速くする「Skydive」が登場",
+      "summary": [
+        "OpenAIが、話しかけたり文字で頼んだりしてパソコンを動かす新機能「Skydive」を出しました。",
+        "ChatGPTのMac用アプリで、従来のパソコン操作機能より10倍以上速いとされています。OpenAIの試験では、1つの作業が約11分から約2分になりました。",
+        "メール送信やファイルの完全削除のような操作の前には、いったん止まって確認します。画面の映像やマイクの音声は保存しないと説明されています。"
+      ],
+      "impact": "画面を見ながらの定型作業を任せやすくなりますが、使える時間には上限があります。まずは確認が入る場面を試し、任せてよい作業を決めておくとよいでしょう。",
+      "who": "ChatGPT Pro（EEA・英国・スイスを除く）・Business Premium（全地域）のMacアプリ。Windowsは「近日」",
+      "src": "OpenAI 公式ブログ",
+      "url": "https://openai.com/index/meet-skydive/",
+      "checked": "2026-12-17",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "openai-enterprise-ai-gap-2612",
+      "date": "2026-12-15",
+      "cat": "case",
+      "company": "OpenAI",
+      "title": "企業のAI利用が拡大、先行企業との差も広がる",
+      "summary": [
+        "OpenAIが、企業でのAI利用の実態をまとめたレポートを公開しました。",
+        "一般的な企業の利用量は1年で2倍以上になりました。一方、上位10%の企業は1人あたりの出力量が一般的な企業の8.1倍で、5月の4.9倍から差が広がっています。",
+        "2026年11月末には、企業での出力の76%がエージェント型の製品によるものでした。半年前は38%です。"
+      ],
+      "impact": "自社のAI利用が「質問に答えてもらう」で止まっていないか見直すきっかけになります。先行企業はソフトの操作までAIに任せ始めています。",
+      "who": "企業全般（OpenAI自社データにもとづく調査）",
+      "src": "OpenAI 公式ブログ",
+      "url": "https://openai.com/index/enterprise-ai-in-2027/",
+      "checked": "2026-12-17",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "github-copilot-cloud-computer-use-2612",
+      "date": "2026-12-15",
+      "cat": "service",
+      "company": "GitHub",
+      "title": "GitHub Copilotがクラウド上でアプリを動かして確認できるように",
+      "summary": [
+        "GitHub Copilotのクラウド実行で、パソコン操作（computer use）が使えるようになりました。",
+        "Copilotがクラウド上の環境でアプリを動かし、ブラウザも使って動作を試せます。その様子は画面写真や動画で共有されます。",
+        "GitHub Copilotアプリ、VS Code、github.com、GitHub Mobileで使えます。料金や提供時期の記載はありません。"
+      ],
+      "impact": "自分のパソコンに環境を作らなくても、AIが変更後の見た目や動きを確かめて動画で見せてくれます。開発チームのレビューの手間を減らせる可能性があります。",
+      "who": "GitHub Copilot（クラウド実行に対応する各画面）",
+      "src": "GitHub 公式 Changelog",
+      "url": "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+      "checked": "2026-12-17",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "github-copilot-mcp-apps-2612",
+      "date": "2026-12-16",
+      "cat": "service",
+      "company": "GitHub",
+      "title": "GitHub Copilotアプリで外部ツールの画面を会話の中で操作可能に",
+      "summary": [
+        "GitHub Copilotアプリが、MCP Appsという仕組みに対応しました。",
+        "つなげた外部ツールが画面（アプリ）を返すと、会話の中でそのまま操作でき、横のパネルに開いたままにもできます。グラフの確認やダッシュボードの確認、フォーム入力などが例です。",
+        "公開プレビューで、公式の例にはDatadogのグラフやExcalidrawの図があります。"
+      ],
+      "impact": "文字のやり取りだけでなく、グラフや図を見ながらAIと作業を進められます。使うには対応する外部サーバーをつなぐ必要があり、対応していないツールは従来どおりです。",
+      "who": "GitHub Copilotアプリ（公開プレビュー）",
+      "src": "GitHub 公式 Changelog",
+      "url": "https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "checked": "2026-12-17",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "anthropic-arm-model-hardware-standard-2612",
+      "date": "2026-12-16",
+      "cat": "service",
+      "company": "Anthropic",
+      "title": "AIが機器を安全に動かす共通規格「MHS」をArmなどと推進",
+      "summary": [
+        "Anthropic、HHMIのJaneliaキャンパス、Armが、AIエージェントがロボットなどの機器を操作するための共通規格「Model Hardware Standard（MHS）」の進み具合を発表しました。",
+        "機器ごとに安全の上限を決めたうえで、同じ方法で操作できるようにするものです。研究プレビュー中で、AnthropicとArmは公開（オープンソース化）する予定ですが、時期は示されていません。",
+        "インフィニオンが対応を進め、Universal Robotsのロボットアーム、AWSのStrands Agentsも利用・対応を進めています。"
+      ],
+      "impact": "工場や研究所など、機器を扱う仕事ではAIが機械を動かす場面が増えそうです。今すぐ使えるものではないので、動きを見守る段階です。",
+      "who": "機器メーカー・製造・研究機関など（研究プレビュー）",
+      "src": "Anthropic 公式ニュース",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "checked": "2026-12-17",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "anthropic-russia-recruitment-disrupt-2612",
+      "date": "2026-12-15",
+      "cat": "rules",
+      "company": "Anthropic",
+      "title": "Claudeが戦争の人材募集の偽装作戦に悪用、アカウントを停止",
+      "summary": [
+        "Anthropicは、ロシアの軍隊への外国人の勧誘にClaudeが使われていた作戦を止めたと発表しました。",
+        "作戦は、非戦闘の仕事と偽って低所得国の人を募り、名簿管理や勧誘の台本づくり、アプリ作成などにClaudeを使っていました。Claudeは銀行明細の偽造などを断りました。",
+        "AnthropicはOpenAIやMetaとともに同じ日に報告を公表し、アカウントの停止と、この種の悪用に対する新しい禁止方針を設けました。"
+      ],
+      "impact": "AI各社は悪用の監視を強めています。自社でAIを使う際も、利用規約に反する使い方がないか、社内ルールを確認しておくと安心です。",
+      "who": "全利用者（利用規約の運用に関する話）",
+      "src": "Anthropic 公式ニュース",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "checked": "2026-12-17",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "digital-agency-ai-reform-interim-2612",
+      "date": "2026-12-07",
+      "cat": "rules",
+      "company": "デジタル庁",
+      "title": "政府が「AI・デジタル改革」の中間整理を決定、AI法の改正も視野",
+      "summary": [
+        "政府のAI・デジタル改革推進会議が、12月7日の第2回会合で中間整理を決め、デジタル庁が議事概要を公開しました。",
+        "制度をAI活用を前提に見直す原則を示し、1万6000以上の法令等を点検して、来年3月までに各業法でAIが補助・代替できるようにする方針をつくります。AIによる事故の責任の扱いは、来年6月ごろまでに整理する予定です。",
+        "高性能で広く使われるAIの事業者には、安全対策と重大な被害の迅速な報告を求める方向です。中小企業40万社への伴走支援も含まれます。"
+      ],
+      "impact": "AIを使う業務のルールが、今後1年ほどで見直されていきます。自分の業界の業法がどう変わるかを追っておくとよいでしょう。",
+      "who": "日本の事業者・行政（中小企業向け支援を含む）",
+      "src": "デジタル庁 公式サイト",
+      "url": "https://www.digital.go.jp/councils/ai_digital/030f4a66-ed3d-44f6-88db-4108b394e5cd",
+      "checked": "2026-12-17",
+      "added": "2026-12-17"
+    },
     {
       "id": "openai-chatgpt-dots-email-2612",
       "date": "2026-12-15",
