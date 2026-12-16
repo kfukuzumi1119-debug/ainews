@@ -17,7 +17,8 @@
       "src": "OpenAI 公式ブログ",
       "url": "https://openai.com/index/meet-skydive/",
       "checked": "2026-12-17",
-      "added": "2026-12-17"
+      "added": "2026-12-17",
+      "photo": "work2"
     },
     {
       "id": "openai-enterprise-ai-gap-2612",
@@ -35,7 +36,8 @@
       "src": "OpenAI 公式ブログ",
       "url": "https://openai.com/index/enterprise-ai-in-2027/",
       "checked": "2026-12-17",
-      "added": "2026-12-17"
+      "added": "2026-12-17",
+      "photo": "chart"
     },
     {
       "id": "github-copilot-cloud-computer-use-2612",
@@ -53,7 +55,8 @@
       "src": "GitHub 公式 Changelog",
       "url": "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
       "checked": "2026-12-17",
-      "added": "2026-12-17"
+      "added": "2026-12-17",
+      "photo": "dc2"
     },
     {
       "id": "github-copilot-mcp-apps-2612",
@@ -71,7 +74,8 @@
       "src": "GitHub 公式 Changelog",
       "url": "https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
       "checked": "2026-12-17",
-      "added": "2026-12-17"
+      "added": "2026-12-17",
+      "photo": "code"
     },
     {
       "id": "anthropic-arm-model-hardware-standard-2612",
@@ -89,7 +93,8 @@
       "src": "Anthropic 公式ニュース",
       "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
       "checked": "2026-12-17",
-      "added": "2026-12-17"
+      "added": "2026-12-17",
+      "photo": "robot"
     },
     {
       "id": "anthropic-russia-recruitment-disrupt-2612",
@@ -107,7 +112,8 @@
       "src": "Anthropic 公式ニュース",
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "checked": "2026-12-17",
-      "added": "2026-12-17"
+      "added": "2026-12-17",
+      "photo": "sec"
     },
     {
       "id": "digital-agency-ai-reform-interim-2612",
@@ -125,7 +131,8 @@
       "src": "デジタル庁 公式サイト",
       "url": "https://www.digital.go.jp/councils/ai_digital/030f4a66-ed3d-44f6-88db-4108b394e5cd",
       "checked": "2026-12-17",
-      "added": "2026-12-17"
+      "added": "2026-12-17",
+      "photo": "japan"
     },
     {
       "id": "openai-chatgpt-dots-email-2612",
@@ -143,7 +150,8 @@
       "src": "OpenAI ChatGPT リリースノート",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "checked": "2026-12-16",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "photo": "chat"
     },
     {
       "id": "openai-chatgpt-chat-work-merge-2612",
@@ -161,7 +169,8 @@
       "src": "OpenAI ChatGPT リリースノート",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "checked": "2026-12-16",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "photo": "work"
     },
     {
       "id": "github-copilot-decision-models-2612",
@@ -179,7 +188,8 @@
       "src": "GitHub Changelog",
       "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
       "checked": "2026-12-16",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "photo": "code"
     },
     {
       "id": "openai-gpt-6-3-astra-2612",
@@ -197,7 +207,8 @@
       "src": "OpenAI 公式ブログ",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "checked": "2026-12-16",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "photo": "ai"
     },
     {
       "id": "deepmind-canos-power-grid-2612",
@@ -215,7 +226,8 @@
       "src": "Google DeepMind ブログ",
       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
       "checked": "2026-12-16",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "photo": "power"
     },
     {
       "id": "google-gemini-agent-minis-workspace-2612",
@@ -233,7 +245,8 @@
       "src": "Google Workspace 公式ブログ",
       "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
       "checked": "2026-12-16",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "photo": "team"
     },
     {
       "id": "google-gemini-transcribe-1-2612",
@@ -251,7 +264,8 @@
       "src": "Google 公式ブログ",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
       "checked": "2026-12-16",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "photo": "phone"
     },
     {
       "id": "anthropic-claude-duet-ga-2612",
@@ -269,7 +283,8 @@
       "src": "Claude 公式サイト",
       "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
       "checked": "2026-12-16",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "photo": "work2"
     },
     {
       "id": "openai-mazda-astra-design-2612",
@@ -287,7 +302,8 @@
       "src": "OpenAI 公式ブログ",
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
       "checked": "2026-12-16",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "photo": "factory"
     },
     {
       "id": "openai-ai-energy-water-2612",
@@ -305,7 +321,8 @@
       "src": "OpenAI 公式ブログ",
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
       "checked": "2026-12-16",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "photo": "dc"
     },
     {
       "id": "openai-violence-interventions-2612",
@@ -323,7 +340,8 @@
       "src": "OpenAI 公式ブログ",
       "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
       "checked": "2026-12-16",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "photo": "sec"
     },
     {
       "id": "anthropic-claude-explore-artifacts-2612",
@@ -341,7 +359,8 @@
       "src": "Claude 公式サイト",
       "url": "https://claude.com/resources/articles/explore-artifacts",
       "checked": "2026-12-16",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "photo": "meet2"
     },
     {
       "id": "perplexity-multiplayer-teammates-2612",
@@ -359,7 +378,8 @@
       "src": "Perplexity 公式ブログ",
       "url": "https://www.perplexity.ai/hub/blog/multiplayer-teammates",
       "checked": "2026-12-16",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "photo": "team"
     },
     {
       "id": "anthropic-claude-tag-slack-ga-2612",
@@ -377,7 +397,8 @@
       "src": "Claude 公式サイト",
       "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
       "checked": "2026-12-16",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "photo": "chat"
     },
     {
       "id": "microsoft-ai-safety-cant-wait-2612",
@@ -395,7 +416,8 @@
       "src": "Microsoft 公式ブログ",
       "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
       "checked": "2026-12-16",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "photo": "hand"
     }
   ]
 }

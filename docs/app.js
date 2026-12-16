@@ -2,13 +2,13 @@
 (function () {
   // 発表が昨日か今日のニュースに NEW
   var today = Math.floor((Date.now() + 9 * 3600e3) / 864e5);
-  document.querySelectorAll(".card[data-added]").forEach(function (el) {
+  document.querySelectorAll(".card, .lead-story").forEach(function (el) {
     var t = el.querySelector("time"), a = t && t.getAttribute("datetime"); if (!a) return;
     var d = Math.floor((Date.parse(a + "T00:00:00+09:00") + 9 * 3600e3) / 864e5);
     if (today - d <= 1) { var b = el.querySelector(".new"); if (b) b.hidden = false; }
   });
 
-  // トップの分野ボタン
+  // トップの分野しぼり込み
   var chips = document.querySelector("[data-chips]");
   if (!chips) return;
   var KEY = "ainews-cat";
