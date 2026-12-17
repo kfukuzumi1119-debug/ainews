@@ -1,6 +1,82 @@
 {
-  "updated": "2026-12-17T07:10",
+  "updated": "2026-12-17T18:00",
   "news": [
+    {
+      "id": "anthropic-claude-reseller-japan-2612",
+      "date": "2026-12-14",
+      "cat": "case",
+      "company": "Anthropic",
+      "title": "Claude、日本と韓国で販売代理店の仕組みを開始",
+      "summary": [
+        "Anthropicが、Claudeを販売・サポートする代理店の仕組みを日本と韓国で始めました。",
+        "日本はクラスメソッド、KDDI iret、NEC、野村総合研究所、サーバーワークスの5社が最初の代理店です。",
+        "日本円での契約と請求書の一本化、日本語での技術サポートが受けられ、Amazon Bedrock経由で買う道もあります。"
+      ],
+      "impact": "Claudeを会社で使いたいとき、すでに取引のあるIT企業を通して契約・支払い・相談ができるようになります。社内の購買ルールに合わせやすいので、導入の相談先として候補に入れておくとよいでしょう。",
+      "who": "日本・韓国の法人（Anthropicへの直接契約やクラウド経由も引き続き可能）",
+      "src": "Anthropic（Claude）公式",
+      "url": "https://claude.com/resources/articles/introducing-reseller-program",
+      "checked": "2026-12-17",
+      "added": "2026-12-17",
+      "photo": "meet2"
+    },
+    {
+      "id": "github-copilot-xcode-ga-2612",
+      "date": "2026-12-16",
+      "cat": "service",
+      "company": "GitHub",
+      "title": "GitHub CopilotがXcodeに標準で入り、正式提供に",
+      "summary": [
+        "GitHub Copilotが、Xcode 27.3の組み込みのコーディング支援として正式提供（GA）になりました。",
+        "ベータ版のXcodeを入れなくても使え、コードを読む・複数のファイルをまたいで直すといった作業をAIに任せられます。",
+        "対象はすべてのCopilotプランで、Xcodeの設定の「Intelligence」から設定します。"
+      ],
+      "impact": "iPhoneやMac向けのアプリを作っているチームは、Copilotをそのまま開発画面で使えます。まずXcodeを27.3に更新して試せます。",
+      "who": "すべてのGitHub Copilotプラン（Xcode 27.3以上）",
+      "src": "GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+      "checked": "2026-12-17",
+      "added": "2026-12-17",
+      "photo": "code"
+    },
+    {
+      "id": "github-ai-scan-weekly-2612",
+      "date": "2026-12-16",
+      "cat": "service",
+      "company": "GitHub",
+      "title": "AIによるコード点検を毎週自動で実行できるように",
+      "summary": [
+        "GitHubのAIによるリポジトリ全体の点検（AI Scan）を、毎週自動で走らせる設定が公開プレビューになりました。",
+        "既定のブランチが対象で、リポジトリの設定かAPIでオンにでき、手動実行もこれまでどおり使えます。",
+        "点検のたびにCode SecurityのAIクレジットとGitHub Actionsの実行時間を使います。"
+      ],
+      "impact": "セキュリティの見直しを人が思い出さなくても続けられます。ただし費用がかかるため、管理者は対象リポジトリを選んでからオンにするのが安心です。",
+      "who": "GitHub Team・Enterprise Cloud（Enterprise Serverは対象外）",
+      "src": "GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
+      "checked": "2026-12-17",
+      "added": "2026-12-17",
+      "photo": "sec"
+    },
+    {
+      "id": "anthropic-independent-evaluators-2612",
+      "date": "2026-12-15",
+      "cat": "rules",
+      "company": "Anthropic",
+      "title": "AI企業に外部の評価者を置く法律を、Anthropicが提案",
+      "summary": [
+        "Anthropicが、高性能なAIを作る企業に、独立した第三者の評価組織を社内に受け入れさせる法律を2027年に作るよう提案しました。",
+        "評価者は、制御不能・AIによるAI開発の自動化・生物兵器・攻撃的なサイバー作戦・モデルの盗難といった重大なリスクを見ます。",
+        "報告書は企業が編集せずに公開し、問題があれば政府が改善を求めたり罰金を科したりできる案です。"
+      ],
+      "impact": "すぐ仕事で使う機能が変わる話ではありません。ただ、AIの安全確認のしくみが今後ルール化されていく流れの一つとして、会社のAI利用方針を考えるときの参考になります。",
+      "who": "提案段階（特定の国の法律ではありません）",
+      "src": "Anthropic 公式",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "checked": "2026-12-17",
+      "added": "2026-12-17",
+      "photo": "sec"
+    },
     {
       "id": "openai-skydive-2612",
       "date": "2026-12-14",
