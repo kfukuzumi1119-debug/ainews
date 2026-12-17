@@ -1,6 +1,82 @@
 {
-  "updated": "2026-12-17T18:00",
+  "updated": "2026-12-18T07:10",
   "news": [
+    {
+      "id": "anthropic-claude-conjectures-2612",
+      "date": "2026-12-17",
+      "cat": "case",
+      "company": "Anthropic",
+      "title": "Claude、生物データから「仮説」数百件を公開し研究に最大1億ドル助成",
+      "summary": [
+        "Anthropicが、Claudeのエージェントに公開された遺伝子・タンパク質のデータを調べさせ、有望な仮説を集めた「Claude Conjectures」を公開しました。",
+        "数万件の候補のうち、人の科学者が磨いた数百件を、誰でも見られる一覧にしています。実験でまだ確かめられていない仮説なので、間違いも含まれると説明しています。",
+        "あわせて、確かめる研究者向けに最大1億ドルの助成を用意しました。1件あたり現金12万ドルとClaudeのクレジット10万ドルです。"
+      ],
+      "impact": "仕事で直接使う機能ではありませんが、AIが大量のデータから「調べる価値のある問い」を出す使い方が実例になりました。自社でもデータから仮説を出す用途を考えるときの参考になります。",
+      "who": "大学・非営利機関の研究者（Claude EnterpriseまたはTeamプランが必要）。一覧の閲覧は誰でも可",
+      "src": "Anthropic 公式",
+      "url": "https://www.anthropic.com/conjectures",
+      "checked": "2026-12-18",
+      "added": "2026-12-18",
+      "photo": "ai2"
+    },
+    {
+      "id": "github-copilot-cloud-dotfiles-2612",
+      "date": "2026-12-17",
+      "cat": "service",
+      "company": "GitHub",
+      "title": "Copilotのクラウド版に、自分用のスキルや指示を持ち込めるように",
+      "summary": [
+        "GitHubが、自分用に作ったCopilotのスキル・カスタムエージェント・指示を、クラウド上のCopilotでも使えるようにしました。",
+        "dotfilesリポジトリの.copilotフォルダに置くと、github.comやGitHub Mobileから始めた作業にも反映されます。これまではパソコン内だけで使えました。",
+        "Copilotのクラウドエージェントの設定で「Sync your customizations to the cloud」を選び、リポジトリを指定すると使えます。"
+      ],
+      "impact": "手元とクラウドで同じ設定を使えるので、自分流の指示を作り直す手間が減ります。よく使う指示をdotfilesにまとめておくと便利です。",
+      "who": "github.comとGitHub Enterprise Cloud（Enterprise Serverは3.25で対応予定）",
+      "src": "GitHub 公式 changelog",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "checked": "2026-12-18",
+      "added": "2026-12-18",
+      "photo": "code"
+    },
+    {
+      "id": "github-cli-expiring-tokens-2612",
+      "date": "2026-12-16",
+      "cat": "rules",
+      "company": "GitHub",
+      "title": "GitHub CLI、新しいログインでは期限つきトークンが標準に",
+      "summary": [
+        "GitHub CLIのバージョン2.108から、ブラウザでのログイン時に短い期限つきのトークンが標準で発行されるようになりました。",
+        "期限が来るとCLIが自動で更新します。すでにあるログイン情報は自動では変わらず、新しくログインしたときから対象です。",
+        "トークンを保存して使っているスクリプトや拡張機能は、期限切れで動かなくなることがあります。"
+      ],
+      "impact": "自動化で gh のトークンを保存している場合は、使うたびに gh auth token で取る形に直しておきましょう。切り替えは gh auth logout のあと gh auth login です。",
+      "who": "GitHub CLIを使う人（github.com・ghe.com・GHES 3.23以降）",
+      "src": "GitHub 公式 changelog",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+      "checked": "2026-12-18",
+      "added": "2026-12-18",
+      "photo": "sec"
+    },
+    {
+      "id": "microsoft-copilot-nov-update-2612",
+      "date": "2026-12-10",
+      "cat": "service",
+      "company": "Microsoft",
+      "title": "Microsoft Copilot、11月はアプリ内でOffice編集やCowork強化",
+      "summary": [
+        "Microsoftが、Copilotの11月の更新をまとめました。Copilotアプリの中でWord・Excel・PowerPointを直接編集でき、変更は通常のOfficeアプリにも反映されます。",
+        "Copilot Coworkは、複雑な依頼を複数のサブエージェントに分けて進められるようになり、メールや会議からの作業の提案も始まりました（Frontierプログラム）。",
+        "Teamsの会議には、順番に訳す「逐次通訳」モードが加わりました。Copilot Workspacesなど一部は12月に全世界へ広がる予定で、日程は変わることがあります。"
+      ],
+      "impact": "Officeを毎日使う人は、資料づくりの流れをCopilot上で完結できるか試す価値があります。管理者は、機能ごとの提供時期（Frontier先行か全世界か）を確かめてから社内に案内するとよいでしょう。",
+      "who": "Microsoft 365 Copilotの利用者（機能により先行提供のFrontierや管理者向け）",
+      "src": "Microsoft 公式（Windows Blog Japan）",
+      "url": "https://blogs.windows.com/japan/2026/12/10/whats-new-in-microsoft-copilot-november-2026-4576395/",
+      "checked": "2026-12-18",
+      "added": "2026-12-18",
+      "photo": "team"
+    },
     {
       "id": "anthropic-claude-reseller-japan-2612",
       "date": "2026-12-14",
