@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ainews.hibitool.com/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://ainews.hibitool.com/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ainews.hibitool.com/c/service/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://ainews.hibitool.com/c/model/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://ainews.hibitool.com/c/case/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://ainews.hibitool.com/c/rules/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://ainews.hibitool.com/n/github-copilot-models-deprecated-2612.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ainews.hibitool.com/n/openai-intelligent-ui-2612.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ainews.hibitool.com/n/google-gemini-helium-2612.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://ainews.hibitool.com/n/openai-chatgpt-marketing-plugin-2612.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://ainews.hibitool.com/n/anthropic-research-safeguards-2612.html</loc><lastmod>2026-12-19</lastmod></url>
@@ -22,6 +24,7 @@
   <url><loc>https://ainews.hibitool.com/n/github-ai-scan-weekly-2612.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://ainews.hibitool.com/n/github-copilot-mcp-apps-2612.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://ainews.hibitool.com/n/anthropic-arm-model-hardware-standard-2612.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://ainews.hibitool.com/n/anthropic-russia-recruitment-disrupt-2612.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ainews.hibitool.com/n/microsoft-365-copilot-release-notes-1215-2612.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://ainews.hibitool.com/n/anthropic-claude-salesforce-plugin-ga-2612.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://ainews.hibitool.com/n/anthropic-independent-evaluators-2612.html</loc><lastmod>2026-12-17</lastmod></url>
@@ -52,5 +55,5 @@
   <url><loc>https://ainews.hibitool.com/n/digital-agency-ai-reform-interim-2612.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://ainews.hibitool.com/weekly/2026-12-07/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://ainews.hibitool.com/weekly/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://ainews.hibitool.com/about/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://ainews.hibitool.com/about/</loc><lastmod>2026-12-20</lastmod></url>
 </urlset>

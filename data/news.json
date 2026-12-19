@@ -1,6 +1,63 @@
 {
-  "updated": "2026-12-19T18:00",
+  "updated": "2026-12-20T07:00",
   "news": [
+    {
+      "id": "github-copilot-models-deprecated-2612",
+      "date": "2026-12-18",
+      "cat": "service",
+      "company": "GitHub",
+      "title": "Copilotの2つのモデルが終了、後継への切り替えを",
+      "summary": [
+        "GitHubは12月18日、Copilotで使えるAIモデルのうち「Kimi K3」と「MAI-Code-1.1-Flash」の提供を終了しました。",
+        "後継として「Kimi K3.1 Pro」と「MAI Code 2 Flash」が案内されています。終了はチャット、コード補完、エージェント機能など、Copilotのすべての場面に及びます。",
+        "終了のための操作は不要ですが、これらのモデルに頼った設定や連携は見直しが必要です。"
+      ],
+      "impact": "社内でモデルを指定して使っている人は、後継モデルへ切り替えておくと安心です。BusinessやEnterpriseでは、管理者が設定で後継モデルを有効にしないと選べない場合があります。",
+      "who": "GitHub Copilot 利用者（BusinessとEnterpriseは管理者の設定が必要な場合あり）",
+      "src": "GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "checked": "2026-12-20",
+      "added": "2026-12-20",
+      "photo": "code"
+    },
+    {
+      "id": "anthropic-russia-recruitment-disrupt-2612",
+      "date": "2026-12-15",
+      "cat": "rules",
+      "company": "Anthropic",
+      "title": "Claudeを悪用した偽の求人勧誘網を遮断と公表",
+      "summary": [
+        "Anthropicは12月15日、ロシアの戦争に向けて外国人をだまして勧誘する活動にClaudeが使われていたとして、見つけて止めた経緯を報告しました。",
+        "活動は9月に見つかり、少なくとも12のアカウントが関わっていました。Claudeは勧誘の台本づくり、顧客管理の仕組みや移動計画の作成などに使われ、銀行明細の偽造など一部の依頼は断ったとされています。",
+        "AnthropicはOpenAIやMetaも同じ活動を止めたと述べ、アカウント停止、新しい検知方法、専用の利用ルールの追加を行ったとしています。"
+      ],
+      "impact": "AIが悪用される手口と、各社が対策を強めていることが分かる事例です。会社としては、AIで作った文面が詐欺や偽の求人に使われうることを、社内の注意喚起に入れておくとよいでしょう。",
+      "who": "AI各社の利用者全般（特定のプラン限定ではありません）",
+      "src": "Anthropic 公式サイト",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "checked": "2026-12-20",
+      "added": "2026-12-20",
+      "photo": "sec"
+    },
+    {
+      "id": "openai-intelligent-ui-2612",
+      "date": "2026-12-18",
+      "cat": "service",
+      "company": "OpenAI",
+      "title": "ChatGPTの答えに専用の画面を作る仕組みを公開",
+      "summary": [
+        "OpenAIは12月18日、ChatGPTが質問ごとに専用の画面を作って答える「Intelligent UI」の作り方を技術ブログで公開しました。",
+        "文字だけでなく、図、比較表、計算機、シミュレーションのような操作できる画面を、答えに合わせてその場で出します。スマホでは専用の部品として表示され、安全のため隔離された環境で動きます。",
+        "この記事は仕組みの解説で、どのプランにいつ届くかは書かれていません。"
+      ],
+      "impact": "比較や試算のような仕事の質問で、表だけでなく触って確かめられる答えが返る方向に進んでいます。提供範囲は未発表なので、使えるようになるかはChatGPTの画面で確かめてください。",
+      "who": "提供対象は記事に記載なし",
+      "src": "OpenAI 公式ブログ（エンジニアリング）",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+      "checked": "2026-12-20",
+      "added": "2026-12-20",
+      "photo": "work"
+    },
     {
       "id": "google-gemini-helium-2612",
       "date": "2026-12-18",
