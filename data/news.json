@@ -1,6 +1,101 @@
 {
-  "updated": "2026-12-19T07:10",
+  "updated": "2026-12-19T18:00",
   "news": [
+    {
+      "id": "google-gemini-helium-2612",
+      "date": "2026-12-18",
+      "cat": "model",
+      "company": "Google",
+      "title": "新モデル「Gemini Helium」、速さと低コストを重視",
+      "summary": [
+        "Googleが、速さとコストの低さを重視した新しいAIモデル「Gemini Helium」を12月18日から順次出し始めました。",
+        "前のモデル「Hydrogen」と同じ水準の賢さを、出力の量を4割以上へらして出せるとしています。開発者向けの料金は入力100万トークンあたり1.5ドル、出力7.5ドルです。",
+        "Geminiアプリでは全員が使え、無料ユーザーは内容に合うとき自動で選ばれます。"
+      ],
+      "impact": "普段のGeminiの返事が速く安くなる可能性があります。社内で自動化にAPIを使っている場合は、Hydrogenとの費用・速さの比較を試す価値があります。数字はGoogle自身の測定です。",
+      "who": "Geminiアプリ全ユーザー、AIモード（AI Pro・Ultra）、Gemini API、Workspaceの一部機能",
+      "src": "Google 公式ブログ",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "checked": "2026-12-19",
+      "added": "2026-12-19",
+      "photo": "ai"
+    },
+    {
+      "id": "google-gemini-agent-app-2612",
+      "date": "2026-12-14",
+      "cat": "service",
+      "company": "Google",
+      "title": "Geminiアプリに新しい「エージェント」タブ、用事を代わりに進める",
+      "summary": [
+        "GoogleがGeminiアプリに「Agent」タブを加え、予定の整理、重要なメールの見分け、店への電話などを裏で進めるアシスタントを出しました。",
+        "メッセージの送信や購入など大事な操作は、声か1回のタップで確認してから実行されます。進み具合はActivityで見られ、いつでも画面を引き継げます。",
+        "対象は米国・カナダ・オーストラリア・韓国で無料。来年はじめに国を増やす予定です。"
+      ],
+      "impact": "メールや予定の整理を任せる使い方が個人でも試せます。日本が対象かは公式ページに書かれていないため、使えるようになるまでは様子見になります。",
+      "who": "米国・カナダ・オーストラリア・韓国の対象ユーザー（無料）。日本は記載なし",
+      "src": "Google 公式ブログ",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "checked": "2026-12-19",
+      "added": "2026-12-19",
+      "photo": "team"
+    },
+    {
+      "id": "google-gemini-live-duplex-2612",
+      "date": "2026-12-16",
+      "cat": "model",
+      "company": "Google",
+      "title": "音声AI「Gemini Live Duplex 1」、聞きながら同時に話せる",
+      "summary": [
+        "Googleが、会話用の新しい音声モデル「Gemini Live 1」と、聞く・見る・話すを同時にできる「Gemini Live Duplex 1」を発表しました。",
+        "Live 1は70以上の言語に対応し、モバイルのGeminiアプリで順次使えるようになります。Duplex 1は主に英語向けです。",
+        "開発者はGoogle AI Studioや APIで試せます。音声には見分けのつく透かし（SynthID）が入ります。"
+      ],
+      "impact": "電話応対やお客様窓口などの音声AIを作る会社には、割り込みに強い会話の選択肢が増えます。一般の方はGeminiアプリの音声会話が自然になることを期待できます。",
+      "who": "Geminiアプリ（モバイル、18歳以上）、開発者（Live Interactions API）",
+      "src": "Google 公式ブログ",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "checked": "2026-12-19",
+      "added": "2026-12-19",
+      "photo": "phone"
+    },
+    {
+      "id": "openai-chatgpt-marketing-plugin-2612",
+      "date": "2026-12-18",
+      "cat": "service",
+      "company": "OpenAI",
+      "title": "「ChatGPT for Marketing」、自社の資料を読んで広告や調査を支援",
+      "summary": [
+        "OpenAIが、マーケティング向けのプラグイン「ChatGPT for Marketing」を発表しました。",
+        "ブランドの指針や過去の施策、調査資料のある場所を教えると、その内容をふまえて調査、企画書、メールや広告案、効果の振り返りまで手伝います。",
+        "Dropbox・Notion・Canva・Figma・HubSpot・Salesforce Marketing Cloudなど多くのツールとつなげられます。"
+      ],
+      "impact": "自社の文章の書き方や過去の資料を読ませて、トーンのそろった案を出させる使い方ができます。料金やプランごとの提供状況は公式ページに書かれていないため、ヘルプセンターで確認してください。",
+      "who": "プラン・地域・ワークスペース設定により異なる（公式に詳細記載なし）",
+      "src": "OpenAI 公式ブログ",
+      "url": "https://openai.com/index/market-beyond-your-means/",
+      "checked": "2026-12-19",
+      "added": "2026-12-19",
+      "photo": "work2"
+    },
+    {
+      "id": "anthropic-research-safeguards-2612",
+      "date": "2026-12-18",
+      "cat": "rules",
+      "company": "Anthropic",
+      "title": "Claudeで「LLMの事前学習」作業をブロックへ、次のOpusから",
+      "summary": [
+        "Anthropicが、AI研究へのClaudeの使い方に制限を広げると発表しました。次のOpusから、大規模言語モデルの事前学習に関わる作業（データ、トークナイザー、構造、最適化など）をブロックします。",
+        "ブロックされたときは、アプリでは前のClaudeモデルに自動で切り替わり、API利用者は同じ切り替えを選べます。公開済みの新モデルは、学習のしかたも変えて、LLM開発の力が伸びにくくしているとのことです。",
+        "LLM以外の機械学習（需要予測や不正検知など）や一般的なコーディングは対象外です。"
+      ],
+      "impact": "ふつうの業務での利用にはほぼ影響しませんが、LLMそのものを作る・研究する仕事では、誤ってブロックされる場合があると公式も認めています。該当する人は前のモデルへの切り替えを前提にしておくとよいです。",
+      "who": "全ユーザー（次のOpusから）。対象はLLMの事前学習の研究作業",
+      "src": "Anthropic 公式ブログ",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "checked": "2026-12-19",
+      "added": "2026-12-19",
+      "photo": "sec"
+    },
     {
       "id": "openai-gpt-live-1-2-2612",
       "date": "2026-12-18",
