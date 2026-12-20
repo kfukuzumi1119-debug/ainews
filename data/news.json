@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-20T07:00",
+  "updated": "2026-12-21T07:00",
   "news": [
+    {
+      "cat": "service",
+      "company": "GitHub",
+      "src": "GitHub 公式 changelog",
+      "checked": "2026-12-21",
+      "added": "2026-12-21",
+      "photo": "chat",
+      "date": "2026-12-18",
+      "id": "github-copilot-mobile-policy-2612",
+      "title": "Copilot のスマホアプリ利用を管理者が別に設定可能に",
+      "summary": [
+        "GitHub が、企業向けの設定に「GitHub モバイルアプリでの Copilot」を単独で切り替える項目を加えました。",
+        "これまでは GitHub.com とスマホアプリが同じ設定でまとめて管理されていました。",
+        "新しい項目は親の設定を引き継ぎ、管理者がオフにするとスマホだけ使えなくできます。"
+      ],
+      "impact": "社内ルールでスマホでの AI 利用を分けたい会社は、管理者が設定を見直しておくと安心です。使う側は特に操作は要りません。",
+      "who": "GitHub Copilot Business・Enterprise の管理者",
+      "url": "https://github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/"
+    },
+    {
+      "cat": "rules",
+      "company": "GitHub",
+      "src": "GitHub 公式 changelog",
+      "checked": "2026-12-21",
+      "added": "2026-12-21",
+      "photo": "sec",
+      "date": "2026-12-18",
+      "id": "github-apps-actions-oidc-2612",
+      "title": "GitHub Apps が秘密鍵なしで Actions から使える（プレビュー）",
+      "summary": [
+        "GitHub Apps が、Actions の自動処理から秘密鍵を保存せずに認証できる機能が公開プレビューになりました。",
+        "Actions が出す一時的な証明を使い、短時間だけ有効な権限と交換する仕組みです。",
+        "対象は、同じ組織内にある非公開の GitHub App と、その組織のワークフローに限られます。"
+      ],
+      "impact": "鍵の保管や入れ替えの手間と漏えいの心配が減ります。開発チームは、対応する設定へ移したあと古い秘密情報を削除するとよいです。",
+      "who": "GitHub の組織オーナー・開発チーム",
+      "url": "https://github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
+    },
     {
       "id": "github-copilot-models-deprecated-2612",
       "date": "2026-12-18",
