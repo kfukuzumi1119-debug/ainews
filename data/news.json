@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-21T07:00",
+  "updated": "2026-12-21T18:00",
   "news": [
+    {
+      "id": "adobe-genai-off-switch-2612",
+      "date": "2026-12-16",
+      "cat": "service",
+      "company": "Adobe",
+      "title": "Photoshop・Lightroomで生成AI機能をまとめてオフに",
+      "summary": [
+        "Adobeが、PhotoshopとLightroomで生成AI機能をすべて切れる設定を始めました。",
+        "設定画面のチェックを外すと、生成塗りつぶしなど生成AIを使う機能が使えなくなります。選択範囲の自動指定のような、生成AIではないAI機能はそのまま使えます。",
+        "初期設定ではオンのままです。IllustratorとInDesignは1月、PremiereとAfter Effectsは春に対応する予定です。"
+      ],
+      "impact": "社内ルールや取引先の事情で生成AIを使えない職場でも、画像編集ソフトのまま運用しやすくなります。会社の管理者向けの設定は予定とされ、時期は出ていません。",
+      "who": "Photoshop 28.1・Lightroom Classic 16.1・Lightroom 10.1 以降（日本の対象外の記載なし）",
+      "src": "Adobe 公式ブログ",
+      "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+      "checked": "2026-12-21",
+      "added": "2026-12-21",
+      "photo": "video"
+    },
+    {
+      "id": "digital-agency-ai-driven-dev-guidebook-2612",
+      "date": "2026-12-17",
+      "cat": "rules",
+      "company": "デジタル庁",
+      "title": "デジタル庁が「AI駆動開発実践ガイドブック」を公表",
+      "summary": [
+        "デジタル庁が、AIを使って政府のシステムを作るときの進め方をまとめたガイドブック（DS-930）を12月17日に公表しました。",
+        "AIに作業の多くを任せても、判断と責任は人が持つ考え方です。AIに入力してよい情報の分け方、役割分担、AI利用の記録、テストの進め方、セキュリティ対策を示しています。",
+        "工程ごとのプロンプト例22件、設定のひな形、チェックリスト5種類もついています。特定の製品をすすめる内容ではありません。"
+      ],
+      "impact": "行政向けの資料ですが、社内でAIにコードやシステム作りを任せるときのルールづくりの参考になります。入力してよい情報の線引きや利用記録の取り方は、民間でもそのまま見本にできます。",
+      "who": "行政機関の職員・受託事業者（民間も参照可）",
+      "src": "デジタル庁 公式発表",
+      "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+      "checked": "2026-12-21",
+      "added": "2026-12-21",
+      "photo": "japan"
+    },
     {
       "cat": "service",
       "company": "GitHub",
