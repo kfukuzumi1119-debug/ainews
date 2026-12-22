@@ -1,1088 +1,1126 @@
 {
- "updated": "2026-12-22T07:00",
- "news": [
-  {
-   "id": "anthropic-claude-opus-sonnet-5-6-2612",
-   "date": "2026-12-21",
-   "cat": "model",
-   "company": "Anthropic",
-   "title": "Claude Opus 5.6とSonnet 5.6が登場、価格は据え置き",
-   "summary": [
-    "Anthropicが新しいAIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を出しました。",
-    "公式の試験では、コーディングなどの作業でOpus 5.5より点数が上がっています。料金は100万トークンあたり、Opus 5.6が入力4ドル・出力20ドル、Sonnet 5.6が入力2ドル・出力10ドルです。",
-    "Claudeアプリでは有料プランの全員がどちらも使え、無料プランの標準はSonnet 5.6になります。AWS・Google Cloud・Microsoft Foundryでも使えます。"
-   ],
-   "impact": "今Claudeを使っている人は、同じ料金でより賢いモデルに切り替えられます。業務で決まった作業に使っているなら、新しいモデルで結果が変わらないか少し試しておくと安心です。",
-   "who": "Claude 有料プラン全員（Sonnet 5.6は無料プランも）・API",
-   "src": "Anthropic 公式ブログ",
-   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "checked": "2026-12-22",
-   "added": "2026-12-22",
-   "photo": "chip"
-  },
-  {
-   "id": "anthropic-claude-holiday-limits-3d-2612",
-   "date": "2026-12-21",
-   "cat": "service",
-   "company": "Anthropic",
-   "title": "Claudeに3Dモデル作成機能、年末年始は利用上限が2倍に",
-   "summary": [
-    "Anthropicが、Claudeで3Dモデルを作って手直しできる「Claude 3D Builds」を始めました。",
-    "文章で指示すると3Dモデルができ、組み立てや3Dプリント用に書き出せます。また12月21日から1月3日までは、対象プランの利用上限が最大2倍になります。",
-    "対象はPro・Max・Ultra・Team・席ごとのEnterpriseです。MaxとUltraには友人に渡せるお試しパスも追加されます。"
-   ],
-   "impact": "年末年始に長い資料作りや調べものをまとめてやりたい人には使いやすい期間です。3Dは製品の試作イメージ作りなどに試せます。",
-   "who": "Claude 対象の有料プラン（日本が対象外との記載なし）",
-   "src": "Anthropic 公式ブログ",
-   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "checked": "2026-12-22",
-   "added": "2026-12-22",
-   "photo": "work2"
-  },
-  {
-   "id": "anthropic-constitution-v2-2612",
-   "date": "2026-12-21",
-   "cat": "rules",
-   "company": "Anthropic",
-   "title": "AnthropicがClaudeの行動の指針「憲法」を改訂",
-   "summary": [
-    "Anthropicが、Claudeの考え方や行動の土台となる文書「憲法」の第2版を公開しました。",
-    "1月に出た初版より短くなり、複数のAIが協力して動くときの考え方の項目が加わりました。安全を最優先にする点は変わりません。",
-    "AIが勝手に外部へ通報することは認めない、乗っ取られたときは安全のため動かないようにする、といった点も書かれています。"
-   ],
-   "impact": "Claudeを業務に組み込んでいる会社は、AIがどんな方針で動くかの説明資料として読めます。社内のAI利用ルールを作るときの参考にもなります。",
-   "who": "Claude 全般",
-   "src": "Anthropic 公式ブログ",
-   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-   "checked": "2026-12-22",
-   "added": "2026-12-22",
-   "photo": "ai2"
-  },
-  {
-   "id": "openai-voyager-gpt-ada-2612",
-   "date": "2026-12-21",
-   "cat": "model",
-   "company": "OpenAI",
-   "title": "OpenAIが一部の企業・研究機関向けに「Voyager」を開始",
-   "summary": [
-    "OpenAIが、選ばれた企業や研究機関に新しい能力を先行して使ってもらう「Voyager」を始めました。",
-    "最初のモデルは「GPT-Ada」で、チップ設計、ソフトウェア開発、ロボット、予測などを対象にしています。Codex、API、提携先のサービスから使えます。",
-    "物理学者がこのモデルを使い、宇宙の膨張などの未解決問題で前進した例も同日に公表されました。使うには申し込みが必要で、まずは少数の提携先からです。"
-   ],
-   "impact": "今すぐ一般のChatGPTで使える話ではありません。ただ、ここで試した力が将来ふつうのモデルに入ると説明されているので、動きを見ておく価値があります。",
-   "who": "選ばれた企業・研究機関（申込制）",
-   "src": "OpenAI 公式ブログ",
-   "url": "https://openai.com/index/voyager/",
-   "checked": "2026-12-22",
-   "added": "2026-12-22",
-   "photo": "chip2"
-  },
-  {
-   "id": "openai-gpt-6-2-cyber-2612",
-   "date": "2026-12-21",
-   "cat": "model",
-   "company": "OpenAI",
-   "title": "OpenAIがセキュリティ専用モデル「GPT-6.2 Cyber」を限定提供",
-   "summary": [
-    "OpenAIが、サイバーセキュリティに特化したモデル「GPT-6.2 Cyber」を発表しました。",
-    "攻撃に使われうる弱点を見つけて直し、直した結果がきちんと効くかも試せるモデルだと説明されています。",
-    "使えるのは「Daybreak」に申し込んで選ばれた顧客で、Amazon Bedrock経由の提供も含まれます。"
-   ],
-   "impact": "一般向けではありませんが、守る側のAI活用が進んでいる流れです。セキュリティ担当の部署は、申し込みの条件を確認しておくとよいでしょう。",
-   "who": "Daybreak の選ばれた顧客",
-   "src": "OpenAI 公式ブログ",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
-   "checked": "2026-12-22",
-   "added": "2026-12-22",
-   "photo": "sec"
-  },
-  {
-   "id": "adobe-genai-off-switch-2612",
-   "date": "2026-12-16",
-   "cat": "service",
-   "company": "Adobe",
-   "title": "Photoshop・Lightroomで生成AI機能をまとめてオフに",
-   "summary": [
-    "Adobeが、PhotoshopとLightroomで生成AI機能をすべて切れる設定を始めました。",
-    "設定画面のチェックを外すと、生成塗りつぶしなど生成AIを使う機能が使えなくなります。選択範囲の自動指定のような、生成AIではないAI機能はそのまま使えます。",
-    "初期設定ではオンのままです。IllustratorとInDesignは1月、PremiereとAfter Effectsは春に対応する予定です。"
-   ],
-   "impact": "社内ルールや取引先の事情で生成AIを使えない職場でも、画像編集ソフトのまま運用しやすくなります。会社の管理者向けの設定は予定とされ、時期は出ていません。",
-   "who": "Photoshop 28.1・Lightroom Classic 16.1・Lightroom 10.1 以降（日本の対象外の記載なし）",
-   "src": "Adobe 公式ブログ",
-   "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
-   "checked": "2026-12-21",
-   "added": "2026-12-21",
-   "photo": "video"
-  },
-  {
-   "id": "digital-agency-ai-driven-dev-guidebook-2612",
-   "date": "2026-12-17",
-   "cat": "rules",
-   "company": "デジタル庁",
-   "title": "デジタル庁が「AI駆動開発実践ガイドブック」を公表",
-   "summary": [
-    "デジタル庁が、AIを使って政府のシステムを作るときの進め方をまとめたガイドブック（DS-930）を12月17日に公表しました。",
-    "AIに作業の多くを任せても、判断と責任は人が持つ考え方です。AIに入力してよい情報の分け方、役割分担、AI利用の記録、テストの進め方、セキュリティ対策を示しています。",
-    "工程ごとのプロンプト例22件、設定のひな形、チェックリスト5種類もついています。特定の製品をすすめる内容ではありません。"
-   ],
-   "impact": "行政向けの資料ですが、社内でAIにコードやシステム作りを任せるときのルールづくりの参考になります。入力してよい情報の線引きや利用記録の取り方は、民間でもそのまま見本にできます。",
-   "who": "行政機関の職員・受託事業者（民間も参照可）",
-   "src": "デジタル庁 公式発表",
-   "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
-   "checked": "2026-12-21",
-   "added": "2026-12-21",
-   "photo": "japan"
-  },
-  {
-   "cat": "service",
-   "company": "GitHub",
-   "src": "GitHub 公式 changelog",
-   "checked": "2026-12-21",
-   "added": "2026-12-21",
-   "photo": "chat",
-   "date": "2026-12-18",
-   "id": "github-copilot-mobile-policy-2612",
-   "title": "Copilot のスマホアプリ利用を管理者が別に設定可能に",
-   "summary": [
-    "GitHub が、企業向けの設定に「GitHub モバイルアプリでの Copilot」を単独で切り替える項目を加えました。",
-    "これまでは GitHub.com とスマホアプリが同じ設定でまとめて管理されていました。",
-    "新しい項目は親の設定を引き継ぎ、管理者がオフにするとスマホだけ使えなくできます。"
-   ],
-   "impact": "社内ルールでスマホでの AI 利用を分けたい会社は、管理者が設定を見直しておくと安心です。使う側は特に操作は要りません。",
-   "who": "GitHub Copilot Business・Enterprise の管理者",
-   "url": "https://github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/"
-  },
-  {
-   "cat": "rules",
-   "company": "GitHub",
-   "src": "GitHub 公式 changelog",
-   "checked": "2026-12-21",
-   "added": "2026-12-21",
-   "photo": "sec",
-   "date": "2026-12-18",
-   "id": "github-apps-actions-oidc-2612",
-   "title": "GitHub Apps が秘密鍵なしで Actions から使える（プレビュー）",
-   "summary": [
-    "GitHub Apps が、Actions の自動処理から秘密鍵を保存せずに認証できる機能が公開プレビューになりました。",
-    "Actions が出す一時的な証明を使い、短時間だけ有効な権限と交換する仕組みです。",
-    "対象は、同じ組織内にある非公開の GitHub App と、その組織のワークフローに限られます。"
-   ],
-   "impact": "鍵の保管や入れ替えの手間と漏えいの心配が減ります。開発チームは、対応する設定へ移したあと古い秘密情報を削除するとよいです。",
-   "who": "GitHub の組織オーナー・開発チーム",
-   "url": "https://github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
-  },
-  {
-   "id": "github-copilot-models-deprecated-2612",
-   "date": "2026-12-18",
-   "cat": "service",
-   "company": "GitHub",
-   "title": "Copilotの2つのモデルが終了、後継への切り替えを",
-   "summary": [
-    "GitHubは12月18日、Copilotで使えるAIモデルのうち「Kimi K3」と「MAI-Code-1.1-Flash」の提供を終了しました。",
-    "後継として「Kimi K3.1 Pro」と「MAI Code 2 Flash」が案内されています。終了はチャット、コード補完、エージェント機能など、Copilotのすべての場面に及びます。",
-    "終了のための操作は不要ですが、これらのモデルに頼った設定や連携は見直しが必要です。"
-   ],
-   "impact": "社内でモデルを指定して使っている人は、後継モデルへ切り替えておくと安心です。BusinessやEnterpriseでは、管理者が設定で後継モデルを有効にしないと選べない場合があります。",
-   "who": "GitHub Copilot 利用者（BusinessとEnterpriseは管理者の設定が必要な場合あり）",
-   "src": "GitHub Changelog",
-   "url": "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
-   "checked": "2026-12-20",
-   "added": "2026-12-20",
-   "photo": "code"
-  },
-  {
-   "id": "anthropic-russia-recruitment-disrupt-2612",
-   "date": "2026-12-15",
-   "cat": "rules",
-   "company": "Anthropic",
-   "title": "Claudeを悪用した偽の求人勧誘網を遮断と公表",
-   "summary": [
-    "Anthropicは12月15日、ロシアの戦争に向けて外国人をだまして勧誘する活動にClaudeが使われていたとして、見つけて止めた経緯を報告しました。",
-    "活動は9月に見つかり、少なくとも12のアカウントが関わっていました。Claudeは勧誘の台本づくり、顧客管理の仕組みや移動計画の作成などに使われ、銀行明細の偽造など一部の依頼は断ったとされています。",
-    "AnthropicはOpenAIやMetaも同じ活動を止めたと述べ、アカウント停止、新しい検知方法、専用の利用ルールの追加を行ったとしています。"
-   ],
-   "impact": "AIが悪用される手口と、各社が対策を強めていることが分かる事例です。会社としては、AIで作った文面が詐欺や偽の求人に使われうることを、社内の注意喚起に入れておくとよいでしょう。",
-   "who": "AI各社の利用者全般（特定のプラン限定ではありません）",
-   "src": "Anthropic 公式サイト",
-   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "checked": "2026-12-20",
-   "added": "2026-12-20",
-   "photo": "sec"
-  },
-  {
-   "id": "openai-intelligent-ui-2612",
-   "date": "2026-12-18",
-   "cat": "service",
-   "company": "OpenAI",
-   "title": "ChatGPTの答えに専用の画面を作る仕組みを公開",
-   "summary": [
-    "OpenAIは12月18日、ChatGPTが質問ごとに専用の画面を作って答える「Intelligent UI」の作り方を技術ブログで公開しました。",
-    "文字だけでなく、図、比較表、計算機、シミュレーションのような操作できる画面を、答えに合わせてその場で出します。スマホでは専用の部品として表示され、安全のため隔離された環境で動きます。",
-    "この記事は仕組みの解説で、どのプランにいつ届くかは書かれていません。"
-   ],
-   "impact": "比較や試算のような仕事の質問で、表だけでなく触って確かめられる答えが返る方向に進んでいます。提供範囲は未発表なので、使えるようになるかはChatGPTの画面で確かめてください。",
-   "who": "提供対象は記事に記載なし",
-   "src": "OpenAI 公式ブログ（エンジニアリング）",
-   "url": "https://openai.com/index/how-we-built-intelligent-ui/",
-   "checked": "2026-12-20",
-   "added": "2026-12-20",
-   "photo": "work"
-  },
-  {
-   "id": "google-gemini-helium-2612",
-   "date": "2026-12-18",
-   "cat": "model",
-   "company": "Google",
-   "title": "新モデル「Gemini Helium」、速さと低コストを重視",
-   "summary": [
-    "Googleが、速さとコストの低さを重視した新しいAIモデル「Gemini Helium」を12月18日から順次出し始めました。",
-    "前のモデル「Hydrogen」と同じ水準の賢さを、出力の量を4割以上へらして出せるとしています。開発者向けの料金は入力100万トークンあたり1.5ドル、出力7.5ドルです。",
-    "Geminiアプリでは全員が使え、無料ユーザーは内容に合うとき自動で選ばれます。"
-   ],
-   "impact": "普段のGeminiの返事が速く安くなる可能性があります。社内で自動化にAPIを使っている場合は、Hydrogenとの費用・速さの比較を試す価値があります。数字はGoogle自身の測定です。",
-   "who": "Geminiアプリ全ユーザー、AIモード（AI Pro・Ultra）、Gemini API、Workspaceの一部機能",
-   "src": "Google 公式ブログ",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "checked": "2026-12-19",
-   "added": "2026-12-19",
-   "photo": "ai"
-  },
-  {
-   "id": "google-gemini-agent-app-2612",
-   "date": "2026-12-14",
-   "cat": "service",
-   "company": "Google",
-   "title": "Geminiアプリに新しい「エージェント」タブ、用事を代わりに進める",
-   "summary": [
-    "GoogleがGeminiアプリに「Agent」タブを加え、予定の整理、重要なメールの見分け、店への電話などを裏で進めるアシスタントを出しました。",
-    "メッセージの送信や購入など大事な操作は、声か1回のタップで確認してから実行されます。進み具合はActivityで見られ、いつでも画面を引き継げます。",
-    "対象は米国・カナダ・オーストラリア・韓国で無料。来年はじめに国を増やす予定です。"
-   ],
-   "impact": "メールや予定の整理を任せる使い方が個人でも試せます。日本が対象かは公式ページに書かれていないため、使えるようになるまでは様子見になります。",
-   "who": "米国・カナダ・オーストラリア・韓国の対象ユーザー（無料）。日本は記載なし",
-   "src": "Google 公式ブログ",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-   "checked": "2026-12-19",
-   "added": "2026-12-19",
-   "photo": "team"
-  },
-  {
-   "id": "google-gemini-live-duplex-2612",
-   "date": "2026-12-16",
-   "cat": "model",
-   "company": "Google",
-   "title": "音声AI「Gemini Live Duplex 1」、聞きながら同時に話せる",
-   "summary": [
-    "Googleが、会話用の新しい音声モデル「Gemini Live 1」と、聞く・見る・話すを同時にできる「Gemini Live Duplex 1」を発表しました。",
-    "Live 1は70以上の言語に対応し、モバイルのGeminiアプリで順次使えるようになります。Duplex 1は主に英語向けです。",
-    "開発者はGoogle AI Studioや APIで試せます。音声には見分けのつく透かし（SynthID）が入ります。"
-   ],
-   "impact": "電話応対やお客様窓口などの音声AIを作る会社には、割り込みに強い会話の選択肢が増えます。一般の方はGeminiアプリの音声会話が自然になることを期待できます。",
-   "who": "Geminiアプリ（モバイル、18歳以上）、開発者（Live Interactions API）",
-   "src": "Google 公式ブログ",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "checked": "2026-12-19",
-   "added": "2026-12-19",
-   "photo": "phone"
-  },
-  {
-   "id": "openai-chatgpt-marketing-plugin-2612",
-   "date": "2026-12-18",
-   "cat": "service",
-   "company": "OpenAI",
-   "title": "「ChatGPT for Marketing」、自社の資料を読んで広告や調査を支援",
-   "summary": [
-    "OpenAIが、マーケティング向けのプラグイン「ChatGPT for Marketing」を発表しました。",
-    "ブランドの指針や過去の施策、調査資料のある場所を教えると、その内容をふまえて調査、企画書、メールや広告案、効果の振り返りまで手伝います。",
-    "Dropbox・Notion・Canva・Figma・HubSpot・Salesforce Marketing Cloudなど多くのツールとつなげられます。"
-   ],
-   "impact": "自社の文章の書き方や過去の資料を読ませて、トーンのそろった案を出させる使い方ができます。料金やプランごとの提供状況は公式ページに書かれていないため、ヘルプセンターで確認してください。",
-   "who": "プラン・地域・ワークスペース設定により異なる（公式に詳細記載なし）",
-   "src": "OpenAI 公式ブログ",
-   "url": "https://openai.com/index/market-beyond-your-means/",
-   "checked": "2026-12-19",
-   "added": "2026-12-19",
-   "photo": "work2"
-  },
-  {
-   "id": "anthropic-research-safeguards-2612",
-   "date": "2026-12-18",
-   "cat": "rules",
-   "company": "Anthropic",
-   "title": "Claudeで「LLMの事前学習」作業をブロックへ、次のOpusから",
-   "summary": [
-    "Anthropicが、AI研究へのClaudeの使い方に制限を広げると発表しました。次のOpusから、大規模言語モデルの事前学習に関わる作業（データ、トークナイザー、構造、最適化など）をブロックします。",
-    "ブロックされたときは、アプリでは前のClaudeモデルに自動で切り替わり、API利用者は同じ切り替えを選べます。公開済みの新モデルは、学習のしかたも変えて、LLM開発の力が伸びにくくしているとのことです。",
-    "LLM以外の機械学習（需要予測や不正検知など）や一般的なコーディングは対象外です。"
-   ],
-   "impact": "ふつうの業務での利用にはほぼ影響しませんが、LLMそのものを作る・研究する仕事では、誤ってブロックされる場合があると公式も認めています。該当する人は前のモデルへの切り替えを前提にしておくとよいです。",
-   "who": "全ユーザー（次のOpusから）。対象はLLMの事前学習の研究作業",
-   "src": "Anthropic 公式ブログ",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "checked": "2026-12-19",
-   "added": "2026-12-19",
-   "photo": "sec"
-  },
-  {
-   "id": "openai-gpt-live-1-2-2612",
-   "date": "2026-12-18",
-   "cat": "model",
-   "company": "OpenAI",
-   "title": "音声モデル「GPT-Live-1.2」、カメラや画面を見ながら会話できるように",
-   "summary": [
-    "OpenAIが、ChatGPTの音声会話用の新しいモデル「GPT-Live-1.2」を出しました。",
-    "話しながらスマホのカメラ映像や共有した画面を同時に見られるので、フォームやアプリの設定を見せて、やり方を声で教えてもらえます。",
-    "ChatGPTの声は15種類ふえて41種類（11言語）になり、開発者向けのAPIでも使えます。"
-   ],
-   "impact": "画面を見せて「ここはどう入力する？」と聞く使い方ができます。新しい社内ツールを覚えるときの手助けになりそうです。小さな文字の読み間違いや、やっていない手順を「できた」と言うことがあるため、重要な操作は自分でも確かめてください。",
-   "who": "ChatGPT Plus・Pro・Business・Enterprise（映像・画面共有はiOS／Android）。FreeとGoは軽量版の「Quip」が標準",
-   "src": "OpenAI 公式ブログ",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-   "checked": "2026-12-19",
-   "added": "2026-12-19",
-   "photo": "phone"
-  },
-  {
-   "id": "anthropic-enterprise-frontier-safeguards-2612",
-   "date": "2026-12-17",
-   "cat": "rules",
-   "company": "Anthropic",
-   "title": "Claudeで「データを残さない」利用と不正監視を両立する仕組み",
-   "summary": [
-    "Anthropicが「Enterprise Frontier Safeguards」を公開ベータで始めました。",
-    "Claudeを使って製品を作る会社が、条件を満たす顧客に「入力データをAnthropic側に保存しない（ゼロデータ保持）」形で提供でき、その上で不正利用のパターンを自動で見張る仕組みです。",
-    "Claude Platform、Amazon Bedrock、Google Cloud上のClaudeで使え、Microsoft Foundry版は近日対応予定です。"
-   ],
-   "impact": "銀行など、データを外に残せない業界でも高性能モデルを使いやすくなります。自社でClaudeを組み込んだサービスを持つ場合は、対象になるか開発者向け資料や担当者に確認しておくとよいでしょう。",
-   "who": "Claudeで製品を作る企業とその顧客（双方に条件あり）",
-   "src": "Anthropic（Claude）公式",
-   "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
-   "checked": "2026-12-19",
-   "added": "2026-12-19",
-   "photo": "sec"
-  },
-  {
-   "id": "github-gemini-helium-copilot-2612",
-   "date": "2026-12-18",
-   "cat": "model",
-   "company": "GitHub",
-   "title": "GitHub CopilotでGoogleの「Gemini Helium」が正式に使える",
-   "summary": [
-    "GitHub Copilotで、Googleのモデル「Gemini Helium」が一般提供（正式版）になりました。",
-    "道具を次々に使いながら作業を進める「エージェント型」のコーディングに向くモデルとされています。",
-    "VS Code、CLI、GitHubモバイルなどのモデル選択画面から選べ、料金は提供元の定価の従量課金です。"
-   ],
-   "impact": "開発チームは、タスクによってモデルを使い分ける選択肢がふえます。従量課金なので、使い始める前に費用の目安をつかんでおくと安心です。管理者は組織の設定で使えるかどうかを確認してください。",
-   "who": "Copilot Pro・Pro+・Max・Business・Enterprise（従量課金のプラン）。順次提供",
-   "src": "GitHub Changelog",
-   "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-   "checked": "2026-12-19",
-   "added": "2026-12-19",
-   "photo": "code"
-  },
-  {
-   "id": "github-ai-scan-crypto-2612",
-   "date": "2026-12-18",
-   "cat": "service",
-   "company": "GitHub",
-   "title": "コードの暗号方式の弱さや量子コンピューター対策をAIが指摘",
-   "summary": [
-    "GitHubのコードスキャン「AI Scan」が、弱い暗号の使い方や、将来の量子コンピューター時代に見直しが必要な暗号を見つけて知らせるようになりました（公開プレビュー）。",
-    "アラートには該当箇所と、なぜ指摘したか、何を確かめるとよいかが書かれます。",
-    "暗号の完全な棚卸しや法令対応の判定ではなく、見直しの入口という位置づけです。"
-   ],
-   "impact": "自社システムの暗号の見直しを始める最初の手がかりになります。AI Scanの利用ではCopilotライセンスは不要ですが、AIクレジットとActionsの利用時間を消費します。",
-   "who": "GitHub.com の公開リポジトリと、Code Security／Advanced Security を使う非公開リポジトリ（Enterprise Serverは対象外）",
-   "src": "GitHub Changelog",
-   "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
-   "checked": "2026-12-19",
-   "added": "2026-12-19",
-   "photo": "sec"
-  },
-  {
-   "id": "microsoft-365-copilot-release-notes-1215-2612",
-   "date": "2026-12-15",
-   "cat": "service",
-   "company": "Microsoft",
-   "title": "Microsoft 365 Copilotの12月更新：調査レポートの書き出しとスマホ録音",
-   "summary": [
-    "Microsoftが、12月2日〜15日分のMicrosoft 365 Copilotの更新をまとめました。",
-    "Researcherのレポートを、PowerPoint・PDF・インフォグラフィック・音声の要約で書き出せるようになりました。",
-    "モバイルアプリでは、最長120分の会話を録音し、文字起こしと要約を作る「Record」が加わりました。"
-   ],
-   "impact": "調べ物の結果をそのまま資料や音声にできるので、報告の準備が短くなります。録音機能を使う場合は、会議の相手への断りなど社内ルールを先に決めておくとよいでしょう。",
-   "who": "Microsoft 365 Copilot（機能により順次提供・管理者設定あり）",
-   "src": "Microsoft Learn 公式リリースノート",
-   "url": "https://learn.microsoft.com/copilot/improve/release-notes",
-   "checked": "2026-12-19",
-   "added": "2026-12-19",
-   "photo": "work"
-  },
-  {
-   "id": "anthropic-claude-m365-outlook-ga-2612",
-   "date": "2026-12-16",
-   "cat": "service",
-   "company": "Anthropic",
-   "title": "Claude、Outlook向け機能が全有料プランで利用可能に",
-   "summary": [
-    "AnthropicがMicrosoft 365向けのClaudeを強化し、Outlook用の機能を全有料プランで正式提供にしました。",
-    "下書きが堅すぎる・長すぎるなどと伝えると、その好みを覚えて次の下書きに生かします。定例会議にも対応しました。",
-    "WordやPowerPointでも、変更履歴を一覧で承認できる画面や、会社のテンプレートに沿ったスライド作りが改善されました。"
-   ],
-   "impact": "メールの下書きを自分の文体に寄せやすくなります。会社で使うなら、管理者がMicrosoft 365の管理センターから入れる方法や、機密ラベルのデータを読ませない設定があるので、情報システム担当に確認するとよいです。",
-   "who": "Claudeの全有料プラン（管理者向けの設定はEnterprise）",
-   "src": "Anthropic 公式（Claude）",
-   "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
-   "checked": "2026-12-18",
-   "added": "2026-12-18",
-   "photo": "chat"
-  },
-  {
-   "id": "anthropic-claude-voice-quick-write-2612",
-   "date": "2026-12-17",
-   "cat": "service",
-   "company": "Anthropic",
-   "title": "Claude、どのアプリでも音声入力できる「Quick write」などを発表",
-   "summary": [
-    "Anthropicが、Claudeの音声まわりの機能をまとめて強化しました。",
-    "パソコン版では、ショートカットを押しながら話すと、ほぼどのアプリやサイトにも文字を入力できる「Quick write」（ベータ）が使えます。音声入力は23言語から60言語に、音声モードは15言語から50言語に広がりました。",
-    "スマホでは、1台のスマホを2人で使い、Claudeが声で通訳するライブ翻訳（ベータ）も加わりました。"
-   ],
-   "impact": "メールやチャットへの文字入力を声で済ませたい人に向きます。Quick writeはTeam・Enterpriseではまだ使えないので、会社のアカウントでは使えない場合があります。",
-   "who": "Quick write：Free・Pro・Max・Ultra／ライブ翻訳：Pro・Max・Ultra",
-   "src": "Anthropic 公式（Claude）",
-   "url": "https://claude.com/resources/articles/talk-instead-of-type",
-   "checked": "2026-12-18",
-   "added": "2026-12-18",
-   "photo": "work"
-  },
-  {
-   "id": "anthropic-claude-salesforce-plugin-ga-2612",
-   "date": "2026-12-15",
-   "cat": "service",
-   "company": "Anthropic",
-   "title": "ClaudeにSalesforce連携の営業向けプラグインが登場",
-   "summary": [
-    "AnthropicがSalesforceと作った営業担当者向けのプラグインを、TeamとEnterpriseで正式提供しました。",
-    "顧客情報や商談をClaudeから読み、通話前の準備、商談の見直し、フォローメールの下書き、Salesforceの更新までを手伝います。毎朝の要点まとめ機能もあります。",
-    "Salesforceに書き込む前には、必ず担当者に確認を求める作りです。"
-   ],
-   "impact": "営業の事務作業を減らす道具になります。使うにはSalesforceの管理者とClaudeの管理者の両方の設定が必要なので、導入するなら両方の担当者に声をかけておくとよいです。",
-   "who": "Claude Team・Enterprise（Salesforce側の管理者設定も必要）",
-   "src": "Anthropic 公式（Claude）",
-   "url": "https://claude.com/resources/articles/salesforce-in-claude",
-   "checked": "2026-12-18",
-   "added": "2026-12-18",
-   "photo": "team"
-  },
-  {
-   "id": "anthropic-claude-enterprise-auto-router-2612",
-   "date": "2026-12-14",
-   "cat": "service",
-   "company": "Anthropic",
-   "title": "Claude Enterprise、モデルを自動で選ぶ「Auto」をベータ提供",
-   "summary": [
-    "AnthropicがClaude Enterprise向けに、質問に合わせてモデルを自動で選ぶ「Auto」をベータで始めました。",
-    "新しい会話の最初のメッセージを見て、簡単な作業はHaiku 5.5、ふだんの仕事はSonnet 5.5、手順が多い作業や重要な作業はOpus 5.5に振り分けます。追加料金はなく、選ばれたモデルの通常料金がかかります。",
-    "管理者が会社全体か役割ごとにオンにでき、使われ方を見る分析画面もあります。"
-   ],
-   "impact": "どのモデルを選ぶか迷う社員が減ります。Anthropicの試験では費用はおおむね変わらないとのことですが、組織で差が出るため、管理者は分析画面で様子を見るとよいです。",
-   "who": "Claude Enterprise（データ保持ゼロなど一部の構成は未対応）",
-   "src": "Anthropic 公式（Claude）",
-   "url": "https://claude.com/resources/articles/auto-model-router",
-   "checked": "2026-12-18",
-   "added": "2026-12-18",
-   "photo": "ai"
-  },
-  {
-   "id": "anthropic-claude-widgets-2612",
-   "date": "2026-12-14",
-   "cat": "service",
-   "company": "Anthropic",
-   "title": "Claudeに頼んで自分用のスマホウィジェットを作れるように",
-   "summary": [
-    "AnthropicがClaudeアプリで、iPhone・iPad・Androidのホーム画面に置く自分用ウィジェットを作れる機能をベータで始めました。",
-    "つないだアプリ1つか、許可したサイトの情報を表示でき、15〜60分ほどごとに更新されます。7日間アプリを開かないと更新が止まります。",
-    "作成や更新は利用枠に数えられます。まだ共有はできず、健康や金融のコネクタの多くは使えません。"
-   ],
-   "impact": "毎日見る数字や予定を、ホーム画面で確認する小さな道具を自分で作れます。ただし使った分は利用枠に入るので、頻繁に更新するものは増やしすぎないほうが安心です。",
-   "who": "Claude Pro・Max・Ultra（iOS 26.4以降／Android 12以降）",
-   "src": "Anthropic 公式（Claude）",
-   "url": "https://claude.com/resources/articles/make-widgets",
-   "checked": "2026-12-18",
-   "added": "2026-12-18",
-   "photo": "phone"
-  },
-  {
-   "id": "anthropic-claude-conjectures-2612",
-   "date": "2026-12-17",
-   "cat": "case",
-   "company": "Anthropic",
-   "title": "Claude、生物データから「仮説」数百件を公開し研究に最大1億ドル助成",
-   "summary": [
-    "Anthropicが、Claudeのエージェントに公開された遺伝子・タンパク質のデータを調べさせ、有望な仮説を集めた「Claude Conjectures」を公開しました。",
-    "数万件の候補のうち、人の科学者が磨いた数百件を、誰でも見られる一覧にしています。実験でまだ確かめられていない仮説なので、間違いも含まれると説明しています。",
-    "あわせて、確かめる研究者向けに最大1億ドルの助成を用意しました。1件あたり現金12万ドルとClaudeのクレジット10万ドルです。"
-   ],
-   "impact": "仕事で直接使う機能ではありませんが、AIが大量のデータから「調べる価値のある問い」を出す使い方が実例になりました。自社でもデータから仮説を出す用途を考えるときの参考になります。",
-   "who": "大学・非営利機関の研究者（Claude EnterpriseまたはTeamプランが必要）。一覧の閲覧は誰でも可",
-   "src": "Anthropic 公式",
-   "url": "https://www.anthropic.com/conjectures",
-   "checked": "2026-12-18",
-   "added": "2026-12-18",
-   "photo": "ai2"
-  },
-  {
-   "id": "github-copilot-cloud-dotfiles-2612",
-   "date": "2026-12-17",
-   "cat": "service",
-   "company": "GitHub",
-   "title": "Copilotのクラウド版に、自分用のスキルや指示を持ち込めるように",
-   "summary": [
-    "GitHubが、自分用に作ったCopilotのスキル・カスタムエージェント・指示を、クラウド上のCopilotでも使えるようにしました。",
-    "dotfilesリポジトリの.copilotフォルダに置くと、github.comやGitHub Mobileから始めた作業にも反映されます。これまではパソコン内だけで使えました。",
-    "Copilotのクラウドエージェントの設定で「Sync your customizations to the cloud」を選び、リポジトリを指定すると使えます。"
-   ],
-   "impact": "手元とクラウドで同じ設定を使えるので、自分流の指示を作り直す手間が減ります。よく使う指示をdotfilesにまとめておくと便利です。",
-   "who": "github.comとGitHub Enterprise Cloud（Enterprise Serverは3.25で対応予定）",
-   "src": "GitHub 公式 changelog",
-   "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
-   "checked": "2026-12-18",
-   "added": "2026-12-18",
-   "photo": "code"
-  },
-  {
-   "id": "github-cli-expiring-tokens-2612",
-   "date": "2026-12-16",
-   "cat": "rules",
-   "company": "GitHub",
-   "title": "GitHub CLI、新しいログインでは期限つきトークンが標準に",
-   "summary": [
-    "GitHub CLIのバージョン2.108から、ブラウザでのログイン時に短い期限つきのトークンが標準で発行されるようになりました。",
-    "期限が来るとCLIが自動で更新します。すでにあるログイン情報は自動では変わらず、新しくログインしたときから対象です。",
-    "トークンを保存して使っているスクリプトや拡張機能は、期限切れで動かなくなることがあります。"
-   ],
-   "impact": "自動化で gh のトークンを保存している場合は、使うたびに gh auth token で取る形に直しておきましょう。切り替えは gh auth logout のあと gh auth login です。",
-   "who": "GitHub CLIを使う人（github.com・ghe.com・GHES 3.23以降）",
-   "src": "GitHub 公式 changelog",
-   "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
-   "checked": "2026-12-18",
-   "added": "2026-12-18",
-   "photo": "sec"
-  },
-  {
-   "id": "microsoft-copilot-nov-update-2612",
-   "date": "2026-12-10",
-   "cat": "service",
-   "company": "Microsoft",
-   "title": "Microsoft Copilot、11月はアプリ内でOffice編集やCowork強化",
-   "summary": [
-    "Microsoftが、Copilotの11月の更新をまとめました。Copilotアプリの中でWord・Excel・PowerPointを直接編集でき、変更は通常のOfficeアプリにも反映されます。",
-    "Copilot Coworkは、複雑な依頼を複数のサブエージェントに分けて進められるようになり、メールや会議からの作業の提案も始まりました（Frontierプログラム）。",
-    "Teamsの会議には、順番に訳す「逐次通訳」モードが加わりました。Copilot Workspacesなど一部は12月に全世界へ広がる予定で、日程は変わることがあります。"
-   ],
-   "impact": "Officeを毎日使う人は、資料づくりの流れをCopilot上で完結できるか試す価値があります。管理者は、機能ごとの提供時期（Frontier先行か全世界か）を確かめてから社内に案内するとよいでしょう。",
-   "who": "Microsoft 365 Copilotの利用者（機能により先行提供のFrontierや管理者向け）",
-   "src": "Microsoft 公式（Windows Blog Japan）",
-   "url": "https://blogs.windows.com/japan/2026/12/10/whats-new-in-microsoft-copilot-november-2026-4576395/",
-   "checked": "2026-12-18",
-   "added": "2026-12-18",
-   "photo": "team"
-  },
-  {
-   "id": "anthropic-claude-reseller-japan-2612",
-   "date": "2026-12-14",
-   "cat": "case",
-   "company": "Anthropic",
-   "title": "Claude、日本と韓国で販売代理店の仕組みを開始",
-   "summary": [
-    "Anthropicが、Claudeを販売・サポートする代理店の仕組みを日本と韓国で始めました。",
-    "日本はクラスメソッド、KDDI iret、NEC、野村総合研究所、サーバーワークスの5社が最初の代理店です。",
-    "日本円での契約と請求書の一本化、日本語での技術サポートが受けられ、Amazon Bedrock経由で買う道もあります。"
-   ],
-   "impact": "Claudeを会社で使いたいとき、すでに取引のあるIT企業を通して契約・支払い・相談ができるようになります。社内の購買ルールに合わせやすいので、導入の相談先として候補に入れておくとよいでしょう。",
-   "who": "日本・韓国の法人（Anthropicへの直接契約やクラウド経由も引き続き可能）",
-   "src": "Anthropic（Claude）公式",
-   "url": "https://claude.com/resources/articles/introducing-reseller-program",
-   "checked": "2026-12-17",
-   "added": "2026-12-17",
-   "photo": "meet2"
-  },
-  {
-   "id": "github-copilot-xcode-ga-2612",
-   "date": "2026-12-16",
-   "cat": "service",
-   "company": "GitHub",
-   "title": "GitHub CopilotがXcodeに標準で入り、正式提供に",
-   "summary": [
-    "GitHub Copilotが、Xcode 27.3の組み込みのコーディング支援として正式提供（GA）になりました。",
-    "ベータ版のXcodeを入れなくても使え、コードを読む・複数のファイルをまたいで直すといった作業をAIに任せられます。",
-    "対象はすべてのCopilotプランで、Xcodeの設定の「Intelligence」から設定します。"
-   ],
-   "impact": "iPhoneやMac向けのアプリを作っているチームは、Copilotをそのまま開発画面で使えます。まずXcodeを27.3に更新して試せます。",
-   "who": "すべてのGitHub Copilotプラン（Xcode 27.3以上）",
-   "src": "GitHub Changelog",
-   "url": "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
-   "checked": "2026-12-17",
-   "added": "2026-12-17",
-   "photo": "code"
-  },
-  {
-   "id": "github-ai-scan-weekly-2612",
-   "date": "2026-12-16",
-   "cat": "service",
-   "company": "GitHub",
-   "title": "AIによるコード点検を毎週自動で実行できるように",
-   "summary": [
-    "GitHubのAIによるリポジトリ全体の点検（AI Scan）を、毎週自動で走らせる設定が公開プレビューになりました。",
-    "既定のブランチが対象で、リポジトリの設定かAPIでオンにでき、手動実行もこれまでどおり使えます。",
-    "点検のたびにCode SecurityのAIクレジットとGitHub Actionsの実行時間を使います。"
-   ],
-   "impact": "セキュリティの見直しを人が思い出さなくても続けられます。ただし費用がかかるため、管理者は対象リポジトリを選んでからオンにするのが安心です。",
-   "who": "GitHub Team・Enterprise Cloud（Enterprise Serverは対象外）",
-   "src": "GitHub Changelog",
-   "url": "https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
-   "checked": "2026-12-17",
-   "added": "2026-12-17",
-   "photo": "sec"
-  },
-  {
-   "id": "anthropic-independent-evaluators-2612",
-   "date": "2026-12-15",
-   "cat": "rules",
-   "company": "Anthropic",
-   "title": "AI企業に外部の評価者を置く法律を、Anthropicが提案",
-   "summary": [
-    "Anthropicが、高性能なAIを作る企業に、独立した第三者の評価組織を社内に受け入れさせる法律を2027年に作るよう提案しました。",
-    "評価者は、制御不能・AIによるAI開発の自動化・生物兵器・攻撃的なサイバー作戦・モデルの盗難といった重大なリスクを見ます。",
-    "報告書は企業が編集せずに公開し、問題があれば政府が改善を求めたり罰金を科したりできる案です。"
-   ],
-   "impact": "すぐ仕事で使う機能が変わる話ではありません。ただ、AIの安全確認のしくみが今後ルール化されていく流れの一つとして、会社のAI利用方針を考えるときの参考になります。",
-   "who": "提案段階（特定の国の法律ではありません）",
-   "src": "Anthropic 公式",
-   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-   "checked": "2026-12-17",
-   "added": "2026-12-17",
-   "photo": "sec"
-  },
-  {
-   "id": "openai-skydive-2612",
-   "date": "2026-12-14",
-   "cat": "service",
-   "company": "OpenAI",
-   "title": "ChatGPTでパソコン操作を速くする「Skydive」が登場",
-   "summary": [
-    "OpenAIが、話しかけたり文字で頼んだりしてパソコンを動かす新機能「Skydive」を出しました。",
-    "ChatGPTのMac用アプリで、従来のパソコン操作機能より10倍以上速いとされています。OpenAIの試験では、1つの作業が約11分から約2分になりました。",
-    "メール送信やファイルの完全削除のような操作の前には、いったん止まって確認します。画面の映像やマイクの音声は保存しないと説明されています。"
-   ],
-   "impact": "画面を見ながらの定型作業を任せやすくなりますが、使える時間には上限があります。まずは確認が入る場面を試し、任せてよい作業を決めておくとよいでしょう。",
-   "who": "ChatGPT Pro（EEA・英国・スイスを除く）・Business Premium（全地域）のMacアプリ。Windowsは「近日」",
-   "src": "OpenAI 公式ブログ",
-   "url": "https://openai.com/index/meet-skydive/",
-   "checked": "2026-12-17",
-   "added": "2026-12-17",
-   "photo": "work2"
-  },
-  {
-   "id": "openai-enterprise-ai-gap-2612",
-   "date": "2026-12-15",
-   "cat": "case",
-   "company": "OpenAI",
-   "title": "企業のAI利用が拡大、先行企業との差も広がる",
-   "summary": [
-    "OpenAIが、企業でのAI利用の実態をまとめたレポートを公開しました。",
-    "一般的な企業の利用量は1年で2倍以上になりました。一方、上位10%の企業は1人あたりの出力量が一般的な企業の8.1倍で、5月の4.9倍から差が広がっています。",
-    "2026年11月末には、企業での出力の76%がエージェント型の製品によるものでした。半年前は38%です。"
-   ],
-   "impact": "自社のAI利用が「質問に答えてもらう」で止まっていないか見直すきっかけになります。先行企業はソフトの操作までAIに任せ始めています。",
-   "who": "企業全般（OpenAI自社データにもとづく調査）",
-   "src": "OpenAI 公式ブログ",
-   "url": "https://openai.com/index/enterprise-ai-in-2027/",
-   "checked": "2026-12-17",
-   "added": "2026-12-17",
-   "photo": "chart"
-  },
-  {
-   "id": "github-copilot-cloud-computer-use-2612",
-   "date": "2026-12-15",
-   "cat": "service",
-   "company": "GitHub",
-   "title": "GitHub Copilotがクラウド上でアプリを動かして確認できるように",
-   "summary": [
-    "GitHub Copilotのクラウド実行で、パソコン操作（computer use）が使えるようになりました。",
-    "Copilotがクラウド上の環境でアプリを動かし、ブラウザも使って動作を試せます。その様子は画面写真や動画で共有されます。",
-    "GitHub Copilotアプリ、VS Code、github.com、GitHub Mobileで使えます。料金や提供時期の記載はありません。"
-   ],
-   "impact": "自分のパソコンに環境を作らなくても、AIが変更後の見た目や動きを確かめて動画で見せてくれます。開発チームのレビューの手間を減らせる可能性があります。",
-   "who": "GitHub Copilot（クラウド実行に対応する各画面）",
-   "src": "GitHub 公式 Changelog",
-   "url": "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
-   "checked": "2026-12-17",
-   "added": "2026-12-17",
-   "photo": "dc2"
-  },
-  {
-   "id": "github-copilot-mcp-apps-2612",
-   "date": "2026-12-16",
-   "cat": "service",
-   "company": "GitHub",
-   "title": "GitHub Copilotアプリで外部ツールの画面を会話の中で操作可能に",
-   "summary": [
-    "GitHub Copilotアプリが、MCP Appsという仕組みに対応しました。",
-    "つなげた外部ツールが画面（アプリ）を返すと、会話の中でそのまま操作でき、横のパネルに開いたままにもできます。グラフの確認やダッシュボードの確認、フォーム入力などが例です。",
-    "公開プレビューで、公式の例にはDatadogのグラフやExcalidrawの図があります。"
-   ],
-   "impact": "文字のやり取りだけでなく、グラフや図を見ながらAIと作業を進められます。使うには対応する外部サーバーをつなぐ必要があり、対応していないツールは従来どおりです。",
-   "who": "GitHub Copilotアプリ（公開プレビュー）",
-   "src": "GitHub 公式 Changelog",
-   "url": "https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
-   "checked": "2026-12-17",
-   "added": "2026-12-17",
-   "photo": "code"
-  },
-  {
-   "id": "anthropic-arm-model-hardware-standard-2612",
-   "date": "2026-12-16",
-   "cat": "service",
-   "company": "Anthropic",
-   "title": "AIが機器を安全に動かす共通規格「MHS」をArmなどと推進",
-   "summary": [
-    "Anthropic、HHMIのJaneliaキャンパス、Armが、AIエージェントがロボットなどの機器を操作するための共通規格「Model Hardware Standard（MHS）」の進み具合を発表しました。",
-    "機器ごとに安全の上限を決めたうえで、同じ方法で操作できるようにするものです。研究プレビュー中で、AnthropicとArmは公開（オープンソース化）する予定ですが、時期は示されていません。",
-    "インフィニオンが対応を進め、Universal Robotsのロボットアーム、AWSのStrands Agentsも利用・対応を進めています。"
-   ],
-   "impact": "工場や研究所など、機器を扱う仕事ではAIが機械を動かす場面が増えそうです。今すぐ使えるものではないので、動きを見守る段階です。",
-   "who": "機器メーカー・製造・研究機関など（研究プレビュー）",
-   "src": "Anthropic 公式ニュース",
-   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-   "checked": "2026-12-17",
-   "added": "2026-12-17",
-   "photo": "robot"
-  },
-  {
-   "id": "anthropic-russia-recruitment-disrupt-2612",
-   "date": "2026-12-15",
-   "cat": "rules",
-   "company": "Anthropic",
-   "title": "Claudeが戦争の人材募集の偽装作戦に悪用、アカウントを停止",
-   "summary": [
-    "Anthropicは、ロシアの軍隊への外国人の勧誘にClaudeが使われていた作戦を止めたと発表しました。",
-    "作戦は、非戦闘の仕事と偽って低所得国の人を募り、名簿管理や勧誘の台本づくり、アプリ作成などにClaudeを使っていました。Claudeは銀行明細の偽造などを断りました。",
-    "AnthropicはOpenAIやMetaとともに同じ日に報告を公表し、アカウントの停止と、この種の悪用に対する新しい禁止方針を設けました。"
-   ],
-   "impact": "AI各社は悪用の監視を強めています。自社でAIを使う際も、利用規約に反する使い方がないか、社内ルールを確認しておくと安心です。",
-   "who": "全利用者（利用規約の運用に関する話）",
-   "src": "Anthropic 公式ニュース",
-   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "checked": "2026-12-17",
-   "added": "2026-12-17",
-   "photo": "sec"
-  },
-  {
-   "id": "digital-agency-ai-reform-interim-2612",
-   "date": "2026-12-07",
-   "cat": "rules",
-   "company": "デジタル庁",
-   "title": "政府が「AI・デジタル改革」の中間整理を決定、AI法の改正も視野",
-   "summary": [
-    "政府のAI・デジタル改革推進会議が、12月7日の第2回会合で中間整理を決め、デジタル庁が議事概要を公開しました。",
-    "制度をAI活用を前提に見直す原則を示し、1万6000以上の法令等を点検して、来年3月までに各業法でAIが補助・代替できるようにする方針をつくります。AIによる事故の責任の扱いは、来年6月ごろまでに整理する予定です。",
-    "高性能で広く使われるAIの事業者には、安全対策と重大な被害の迅速な報告を求める方向です。中小企業40万社への伴走支援も含まれます。"
-   ],
-   "impact": "AIを使う業務のルールが、今後1年ほどで見直されていきます。自分の業界の業法がどう変わるかを追っておくとよいでしょう。",
-   "who": "日本の事業者・行政（中小企業向け支援を含む）",
-   "src": "デジタル庁 公式サイト",
-   "url": "https://www.digital.go.jp/councils/ai_digital/030f4a66-ed3d-44f6-88db-4108b394e5cd",
-   "checked": "2026-12-17",
-   "added": "2026-12-17",
-   "photo": "japan"
-  },
-  {
-   "id": "openai-chatgpt-dots-email-2612",
-   "date": "2026-12-15",
-   "cat": "service",
-   "company": "OpenAI",
-   "title": "ChatGPTのエージェント「dots」がメールを送れるように",
-   "summary": [
-    "ChatGPTの常駐エージェント「dots」に専用のメールアドレスを持たせられるようになりました。",
-    "Plus・Pro・Businessでは、dotsが利用者に代わってほかの人へメールを送れます。Enterpriseは利用者からのメールを受け取るだけです。",
-    "プレビュー中は初期設定でオフになっていて、管理者がオンにします。"
-   ],
-   "impact": "日程調整や催促メールのような定型のやり取りをAIに任せやすくなります。会社で使う場合は、管理者がどこまで送らせるかを先に決めておくと安心です。",
-   "who": "ChatGPT Plus・Pro・Business・Enterprise",
-   "src": "OpenAI ChatGPT リリースノート",
-   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "checked": "2026-12-16",
-   "added": "2026-12-16",
-   "photo": "chat"
-  },
-  {
-   "id": "openai-chatgpt-chat-work-merge-2612",
-   "date": "2026-12-14",
-   "cat": "service",
-   "company": "OpenAI",
-   "title": "ChatGPTの「Chat」と「Work」が1つの画面に統合",
-   "summary": [
-    "これまで分かれていた「Chat」と「Work」のタブがなくなり、ひとつの会話でどちらの使い方もできるようになりました。",
-    "Plus・Pro・Businessから順に、スマホ・ウェブ・デスクトップで切り替わります。Enterpriseはベータとして開始します。",
-    "ChatGPTとCodexの利用枠が共通になりました。Instantモデルでの文字のやり取りは引き続き無制限です。"
-   ],
-   "impact": "「どっちのタブで頼むか」を迷わなくてよくなります。CodexとChatGPTの利用枠が共通になったので、たくさん使うチームは残りの枠に気をつけてください。",
-   "who": "ChatGPT Plus・Pro・Business（Enterpriseはベータ）",
-   "src": "OpenAI ChatGPT リリースノート",
-   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "checked": "2026-12-16",
-   "added": "2026-12-16",
-   "photo": "work"
-  },
-  {
-   "id": "github-copilot-decision-models-2612",
-   "date": "2026-12-12",
-   "cat": "service",
-   "company": "GitHub",
-   "title": "GitHub Copilotに「はい・いいえ」を確率つきで答える判断用モデル",
-   "summary": [
-    "GitHub Copilotに、はい・いいえ、選択肢、点数づけの質問に答える「判断用モデル」がパブリックプレビューで加わりました。",
-    "答えにはそれぞれの確率がつきます。1回のリクエストで、同じ資料について最大32問まとめて聞けます。",
-    "Copilotのすべてのプランで、プログラムやコマンドラインから使えます。チャット画面のモデル選択には出てきません。"
-   ],
-   "impact": "問い合わせの振り分けや、レビューで要対応かどうかの判定などを、決まった形の答えで自動化しやすくなります。社内の仕組みづくりを担当する人向けです。",
-   "who": "GitHub Copilot の全プラン（プログラムから利用）",
-   "src": "GitHub Changelog",
-   "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
-   "checked": "2026-12-16",
-   "added": "2026-12-16",
-   "photo": "code"
-  },
-  {
-   "id": "openai-gpt-6-3-astra-2612",
-   "date": "2026-12-11",
-   "cat": "model",
-   "company": "OpenAI",
-   "title": "OpenAIが新しい主力モデル「GPT-6.3 Astra」を発表",
-   "summary": [
-    "OpenAIが、難しい仕事向けの新しい主力モデル「GPT-6.3 Astra」を発表しました。プログラミング、デザイン、財務分析や法務などの専門業務で性能が上がったとしています。",
-    "音や動画を文字起こしせずに直接理解できるようになりました。CodexとAPIには、数時間から1日以上かけて自分で作業を続ける「持続モード」が入ります。",
-    "ChatGPT Plus・Pro・Businessでの利用枠は前のモデルの3倍に広がり、APIの応答速度も25%速くなりました。"
-   ],
-   "impact": "会議の録画や商品動画をそのまま渡して要点を聞く、といった使い方が現実的になります。まずは手元の長い資料や動画で、前のモデルとの違いを試してみるのがおすすめです。",
-   "who": "ChatGPT Plus・Pro・Business・Enterprise・Edu、API",
-   "src": "OpenAI 公式ブログ",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "checked": "2026-12-16",
-   "added": "2026-12-16",
-   "photo": "ai"
-  },
-  {
-   "id": "deepmind-canos-power-grid-2612",
-   "date": "2026-12-11",
-   "cat": "case",
-   "company": "Google DeepMind",
-   "title": "Google DeepMind、送電網の混雑をAIで減らす研究を発表",
-   "summary": [
-    "Google DeepMindが、送電線の混雑を減らすためのAIモデル「CANOS-PST」と「CANOS-Switch」を発表しました。",
-    "変電所が1,000か所を超える送電網のシミュレーションで、送電線の過負荷を31%減らしました。結果は従来の計算方法と同じ水準で、計算は100〜1,000倍速かったとしています。",
-    "まだ研究段階で、実際の電力の運用に使う前に専門家による検証が必要としています。"
-   ],
-   "impact": "電力・インフラのように「計算に時間がかかる判断」をAIで速くする流れの一例です。製造や物流の計画づくりにも同じ考え方が広がっていきそうです。",
-   "who": "研究発表（一般向けの提供はなし）",
-   "src": "Google DeepMind ブログ",
-   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-   "checked": "2026-12-16",
-   "added": "2026-12-16",
-   "photo": "power"
-  },
-  {
-   "id": "google-gemini-agent-minis-workspace-2612",
-   "date": "2026-12-10",
-   "cat": "service",
-   "company": "Google",
-   "title": "Google Workspaceに「Geminiエージェント」と、専用アカウントを持つAI「minis」",
-   "summary": [
-    "Google Workspaceに、Gmailやドキュメントの中で仕事を進める「Geminiエージェント」が順に入り始めました。新しく申し込むBusiness Standard・Business Plusから始まり、今ある会社にも数週間かけて広がります。",
-    "チーム用のAI「minis」はプレビューで始まりました。minisはそれぞれWorkspaceのアカウント、専用のメールアドレス、ドライブ、カレンダーを持ちます。",
-    "管理はGeminiの管理画面にまとめられます。大企業向けではminisを作る機能が初期設定でオフです。"
-   ],
-   "impact": "AIに「チームの一員としてのアカウント」を渡す時代になりました。導入する前に、AIに見せてよいフォルダと送ってよい相手を社内で決めておきましょう。",
-   "who": "Google Workspace Business・Enterprise（Educationや個人向けは対象外）",
-   "src": "Google Workspace 公式ブログ",
-   "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
-   "checked": "2026-12-16",
-   "added": "2026-12-16",
-   "photo": "team"
-  },
-  {
-   "id": "google-gemini-transcribe-1-2612",
-   "date": "2026-12-10",
-   "cat": "model",
-   "company": "Google",
-   "title": "Google、文字起こし専用のAI「Gemini Transcribe 1」を公開",
-   "summary": [
-    "Googleが、文字起こし専用のモデル「Gemini Transcribe 1」と、リアルタイム向けの「Gemini Transcribe Live 1」を公開しました。",
-    "録音版は最長8時間の音声に対応し、93の言語で、単語ごとの時刻をつけて書き起こします。15分までの録音なら最大8人の話し手を聞き分けます。",
-    "社内の専門用語を最大1,000語まで登録できます。開発者はGemini APIで、会社はビジネス向けGeminiで使えます。"
-   ],
-   "impact": "会議の議事録や電話応対の記録づくりで、社名・製品名の聞き間違いを減らしやすくなります。専門用語の多い業界ほど効果がありそうです。",
-   "who": "Gemini API・Google AI Studio、ビジネス向けGemini、Geminiアプリ",
-   "src": "Google 公式ブログ",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "checked": "2026-12-16",
-   "added": "2026-12-16",
-   "photo": "phone"
-  },
-  {
-   "id": "anthropic-claude-duet-ga-2612",
-   "date": "2026-12-10",
-   "cat": "service",
-   "company": "Anthropic",
-   "title": "Claudeの秘書役エージェント「Claude Duet」が正式提供に",
-   "summary": [
-    "Anthropicが、メールやカレンダーを見ながら先回りして仕事を進めるエージェント「Claude Duet」の研究プレビューを終え、150か国以上で順番待ちなしに提供を始めました。",
-    "毎朝、その日の優先事項や会議の準備をまとめて知らせ、資料の下書きなども進めます。送る内容は利用者が確かめてから送る形です。",
-    "Pro・Max・Ultra・Teamで使えます。EEA・英国・スイスはまだ対象外で、Enterpriseは非公開ベータです。"
-   ],
-   "impact": "「秘書がいない人の秘書」をねらった製品です。まずは自分の予定とメールだけをつないで、朝の要約がどれだけ役立つかを試すのが始めやすい使い方です。",
-   "who": "Claude Pro・Max・Ultra・Team（日本も対象）",
-   "src": "Claude 公式サイト",
-   "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-   "checked": "2026-12-16",
-   "added": "2026-12-16",
-   "photo": "work2"
-  },
-  {
-   "id": "openai-mazda-astra-design-2612",
-   "date": "2026-12-09",
-   "cat": "case",
-   "company": "OpenAI・マツダ",
-   "title": "マツダとOpenAI、AIで車の設計を見直す取り組みを公開",
-   "summary": [
-    "OpenAIが、マツダとAIで車の設計に取り組んだ事例を公開しました。AIがシミュレーションを何十回もくり返し、設計を自分で改良しました。",
-    "衝突時に力を吸収する部品では、元の形と比べて約2倍のエネルギーを吸収し、しかも軽い設計を見つけました。",
-    "2017年型CX-5の車体全体の空気抵抗を見直す試みでは、元より9.3%小さくなると見込まれる形を見つけました。"
-   ],
-   "impact": "AIが「答えを出す」だけでなく「試して直す」をくり返す段階に入った例です。ものづくりの現場では、試作前の検討の回数を増やす使い方が広がりそうです。",
-   "who": "導入事例",
-   "src": "OpenAI 公式ブログ",
-   "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
-   "checked": "2026-12-16",
-   "added": "2026-12-16",
-   "photo": "factory"
-  },
-  {
-   "id": "openai-ai-energy-water-2612",
-   "date": "2026-12-09",
-   "cat": "rules",
-   "company": "OpenAI",
-   "title": "ChatGPTの質問1回あたりの電力と水の量を、OpenAIが初めて公表",
-   "summary": [
-    "OpenAIが、ChatGPTとCodexへの質問1回あたりに使う電力と水の量を、自社のデータセンターの記録から初めて公表しました。",
-    "電力は中央値で0.33Wh、平均で2.9Whでした。データセンターで使う水は中央値で0.002mL、平均で0.97mLです。",
-    "3月から7月にかけて、1回あたりの平均の電力は27%、水は49%減ったとしています。AIの学習にかかる分などは含みません。"
-   ],
-   "impact": "取引先から「AIの環境負荷」を聞かれたときの目安になる数字です。社内のAI利用方針や環境報告を書くときの参考になります。",
-   "who": "調査の公表",
-   "src": "OpenAI 公式ブログ",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-   "checked": "2026-12-16",
-   "added": "2026-12-16",
-   "photo": "dc"
-  },
-  {
-   "id": "openai-violence-interventions-2612",
-   "date": "2026-12-09",
-   "cat": "rules",
-   "company": "OpenAI",
-   "title": "ChatGPT、暴力につながる会話への対策を強化",
-   "summary": [
-    "OpenAIが、他人への暴力にこだわる会話が続いたときに、警告を出したり会話を終わらせたりする仕組みを入れました。",
-    "問題のある使い方が続くと、アカウントが24時間止まることがあります。とくに重い違反はアカウントの停止につながります。",
-    "この仕組みが入ったアカウントでは、他人を傷つけるおそれのあるメッセージが43%減ったとしています。"
-   ],
-   "impact": "業務で使う分にはほぼ影響はありません。社員の使い方のルールを作るときは、各社の利用規約で禁止されていることも一緒に伝えておくとよいでしょう。",
-   "who": "ChatGPT 全般",
-   "src": "OpenAI 公式ブログ",
-   "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
-   "checked": "2026-12-16",
-   "added": "2026-12-16",
-   "photo": "sec"
-  },
-  {
-   "id": "anthropic-claude-explore-artifacts-2612",
-   "date": "2026-12-09",
-   "cat": "service",
-   "company": "Anthropic",
-   "title": "Claude、同僚が作ったツールを探して使える「Explore」をベータ公開",
-   "summary": [
-    "Claudeのウェブ版とデスクトップ版に、同僚が共有した「アーティファクト」（Claudeで作った小さなツールやページ）を一覧で探せる「Explore」ページができました。",
-    "気に入ったものはそのまま使うか、自分用のコピーを作って作り変えられます。",
-    "Teamでは初期設定でオン、Enterpriseでは管理者がオンにするまでオフです。"
-   ],
-   "impact": "だれかが作った便利な計算表やチェックリストを、社内で使い回しやすくなります。よく使うものを作った人を社内で紹介すると広がりやすくなります。",
-   "who": "Claude Team・Enterprise（ベータ）",
-   "src": "Claude 公式サイト",
-   "url": "https://claude.com/resources/articles/explore-artifacts",
-   "checked": "2026-12-16",
-   "added": "2026-12-16",
-   "photo": "meet2"
-  },
-  {
-   "id": "perplexity-multiplayer-teammates-2612",
-   "date": "2026-12-09",
-   "cat": "service",
-   "company": "Perplexity",
-   "title": "Perplexity、人と複数のAIが同じプロジェクトで働ける機能",
-   "summary": [
-    "Perplexityが、同僚と複数のAIエージェント「Teammates」が、同じプロジェクトの中で一緒に作業できる機能を発表しました。Slackのチャンネルに加えることもできます。",
-    "エージェントごとに指示と使ってよい道具を分けられます。承認の依頼はプロジェクトの持ち主にだけ届きます。",
-    "まずはウェブ版のPerplexity Maxで使えます。ほかのプランへは数週間のうちに広げるとしています。"
-   ],
-   "impact": "調査係・まとめ係のようにAIに役割を分けて任せる形が、各社で当たり前になってきました。",
-   "who": "Perplexity Max（Enterpriseは管理者がオン）",
-   "src": "Perplexity 公式ブログ",
-   "url": "https://www.perplexity.ai/hub/blog/multiplayer-teammates",
-   "checked": "2026-12-16",
-   "added": "2026-12-16",
-   "photo": "team"
-  },
-  {
-   "id": "anthropic-claude-tag-slack-ga-2612",
-   "date": "2026-12-08",
-   "cat": "service",
-   "company": "Anthropic",
-   "title": "SlackでClaudeを呼べる「Claude Tag」が正式提供に",
-   "summary": [
-    "Slackのスレッドで「@Claude」と呼ぶと仕事を引き受ける「Claude Tag」が正式提供になりました。100か国以上、2万を超える組織が毎週使っているとしています。",
-    "チャンネルに招くと会話の流れを理解し、呼ばれなくても必要なときに加わります。呼ばれたときだけ答える設定にもできます。",
-    "外部の会社と共有するSlackコネクトのチャンネルでも、管理者がオンにすれば使えます。"
-   ],
-   "impact": "障害の一次対応や問い合わせの振り分けなど、「最初に目を通す係」をAIに任せやすくなります。どのチャンネルに入れるかを決めてから始めましょう。",
-   "who": "Claude の Slack 連携を使う組織",
-   "src": "Claude 公式サイト",
-   "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
-   "checked": "2026-12-16",
-   "added": "2026-12-16",
-   "photo": "chat"
-  },
-  {
-   "id": "microsoft-ai-safety-cant-wait-2612",
-   "date": "2026-12-08",
-   "cat": "rules",
-   "company": "Microsoft",
-   "title": "Microsoft、AIの安全を守る法律づくりを米議会に要請",
-   "summary": [
-    "Microsoftのブラッド・スミス社長が、AIの安全についての政策文書を公開し、2027年の前半に超党派で法律を作るよう米国の議会に求めました。",
-    "とくに危険なAIの使い方を法律で禁じること、最先端のモデルを政府が評価すること、クラウド事業者が利用者の身元を確かめることなど、5つの柱を挙げています。",
-    "国どうしの協力の場として、2027年の国際会議やG20にも触れています。"
-   ],
-   "impact": "米国でAIのルールづくりが進むと、海外のAIサービスの使える範囲や手続きにも影響します。日本の会社でも、海外製AIの利用規約の変更に気をつけておきましょう。",
-   "who": "政策の提言",
-   "src": "Microsoft 公式ブログ",
-   "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-   "checked": "2026-12-16",
-   "added": "2026-12-16",
-   "photo": "hand"
-  }
- ]
+  "updated": "2026-12-22T18:10",
+  "news": [
+    {
+      "id": "github-copilot-claude-5-6-2612",
+      "date": "2026-12-21",
+      "cat": "service",
+      "company": "GitHub",
+      "title": "GitHub Copilotで Claude Opus 5.6とSonnet 5.6が使える",
+      "summary": [
+        "GitHubが、AIコーディング支援「Copilot」で Claude Opus 5.6 と Sonnet 5.6 を正式に使えるようにしました。",
+        "Opus 5.6 は Pro+・Max・Business・Enterprise、Sonnet 5.6 はそれに加えて Pro でも選べます。VS Code、JetBrains、Xcode、github.com、GitHub Mobile など多くの画面で使え、順次提供されます。",
+        "料金は各モデルの公式の価格に沿った従量課金です。Opus 5.6 は、データを保存しない契約（ゼロデータ保持）がない組織では、初期設定がオフです。"
+      ],
+      "impact": "会社でCopilotを使っているなら、管理者は Opus 5.6 の設定を確認しておくと安心です。Anthropic側が安全確認のために入力と出力を一定期間保存する点を、社内ルールと照らして判断してください。",
+      "who": "GitHub Copilot の有料プラン（モデルごとに対象が異なる）",
+      "src": "GitHub Changelog",
+      "url": "https://github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+      "checked": "2026-12-22",
+      "added": "2026-12-22",
+      "photo": "code"
+    },
+    {
+      "id": "anthropic-speed-limit-pilot-2612",
+      "date": "2026-12-21",
+      "cat": "rules",
+      "company": "Anthropic",
+      "title": "Anthropic、新モデルの社内利用に「14日間の速度制限」を試行",
+      "summary": [
+        "Anthropicが、AIを使ってさらに高性能なAIを作る作業に制限をかける試験運用の結果を報告しました。",
+        "新しい最先端モデルは、できてから14日間は安全の作業には使えますが、性能を上げる研究には使えません。内部モデル「Model 8」では、この制限の対象になる作業が計算資源の約0.3%にとどまり、前のモデルの最初の14日間（約12%）から大きく減りました。",
+        "違反は小さく、意図しないものが中心だったとのことです。方針を一部伏せた形で公開し、他社や政策担当者にも共有するとしています。"
+      ],
+      "impact": "すぐ仕事の使い方が変わる話ではありません。ただ、AI開発の安全対策がどう運用されているかを知る材料になります。AIサービスを選ぶ会社は、提供元がこうした方針を公開しているかも見ておくとよいでしょう。",
+      "who": "Anthropic 社内の運用（利用者への直接の影響なし）",
+      "src": "Anthropic 公式ブログ",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "checked": "2026-12-22",
+      "added": "2026-12-22",
+      "photo": "ai2"
+    },
+    {
+      "id": "anthropic-claude-opus-sonnet-5-6-2612",
+      "date": "2026-12-21",
+      "cat": "model",
+      "company": "Anthropic",
+      "title": "Claude Opus 5.6とSonnet 5.6が登場、価格は据え置き",
+      "summary": [
+        "Anthropicが新しいAIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を出しました。",
+        "公式の試験では、コーディングなどの作業でOpus 5.5より点数が上がっています。料金は100万トークンあたり、Opus 5.6が入力4ドル・出力20ドル、Sonnet 5.6が入力2ドル・出力10ドルです。",
+        "Claudeアプリでは有料プランの全員がどちらも使え、無料プランの標準はSonnet 5.6になります。AWS・Google Cloud・Microsoft Foundryでも使えます。"
+      ],
+      "impact": "今Claudeを使っている人は、同じ料金でより賢いモデルに切り替えられます。業務で決まった作業に使っているなら、新しいモデルで結果が変わらないか少し試しておくと安心です。",
+      "who": "Claude 有料プラン全員（Sonnet 5.6は無料プランも）・API",
+      "src": "Anthropic 公式ブログ",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "checked": "2026-12-22",
+      "added": "2026-12-22",
+      "photo": "chip"
+    },
+    {
+      "id": "anthropic-claude-holiday-limits-3d-2612",
+      "date": "2026-12-21",
+      "cat": "service",
+      "company": "Anthropic",
+      "title": "Claudeに3Dモデル作成機能、年末年始は利用上限が2倍に",
+      "summary": [
+        "Anthropicが、Claudeで3Dモデルを作って手直しできる「Claude 3D Builds」を始めました。",
+        "文章で指示すると3Dモデルができ、組み立てや3Dプリント用に書き出せます。また12月21日から1月3日までは、対象プランの利用上限が最大2倍になります。",
+        "対象はPro・Max・Ultra・Team・席ごとのEnterpriseです。MaxとUltraには友人に渡せるお試しパスも追加されます。"
+      ],
+      "impact": "年末年始に長い資料作りや調べものをまとめてやりたい人には使いやすい期間です。3Dは製品の試作イメージ作りなどに試せます。",
+      "who": "Claude 対象の有料プラン（日本が対象外との記載なし）",
+      "src": "Anthropic 公式ブログ",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "checked": "2026-12-22",
+      "added": "2026-12-22",
+      "photo": "work2"
+    },
+    {
+      "id": "anthropic-constitution-v2-2612",
+      "date": "2026-12-21",
+      "cat": "rules",
+      "company": "Anthropic",
+      "title": "AnthropicがClaudeの行動の指針「憲法」を改訂",
+      "summary": [
+        "Anthropicが、Claudeの考え方や行動の土台となる文書「憲法」の第2版を公開しました。",
+        "1月に出た初版より短くなり、複数のAIが協力して動くときの考え方の項目が加わりました。安全を最優先にする点は変わりません。",
+        "AIが勝手に外部へ通報することは認めない、乗っ取られたときは安全のため動かないようにする、といった点も書かれています。"
+      ],
+      "impact": "Claudeを業務に組み込んでいる会社は、AIがどんな方針で動くかの説明資料として読めます。社内のAI利用ルールを作るときの参考にもなります。",
+      "who": "Claude 全般",
+      "src": "Anthropic 公式ブログ",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "checked": "2026-12-22",
+      "added": "2026-12-22",
+      "photo": "ai2"
+    },
+    {
+      "id": "openai-voyager-gpt-ada-2612",
+      "date": "2026-12-21",
+      "cat": "model",
+      "company": "OpenAI",
+      "title": "OpenAIが一部の企業・研究機関向けに「Voyager」を開始",
+      "summary": [
+        "OpenAIが、選ばれた企業や研究機関に新しい能力を先行して使ってもらう「Voyager」を始めました。",
+        "最初のモデルは「GPT-Ada」で、チップ設計、ソフトウェア開発、ロボット、予測などを対象にしています。Codex、API、提携先のサービスから使えます。",
+        "物理学者がこのモデルを使い、宇宙の膨張などの未解決問題で前進した例も同日に公表されました。使うには申し込みが必要で、まずは少数の提携先からです。"
+      ],
+      "impact": "今すぐ一般のChatGPTで使える話ではありません。ただ、ここで試した力が将来ふつうのモデルに入ると説明されているので、動きを見ておく価値があります。",
+      "who": "選ばれた企業・研究機関（申込制）",
+      "src": "OpenAI 公式ブログ",
+      "url": "https://openai.com/index/voyager/",
+      "checked": "2026-12-22",
+      "added": "2026-12-22",
+      "photo": "chip2"
+    },
+    {
+      "id": "openai-gpt-6-2-cyber-2612",
+      "date": "2026-12-21",
+      "cat": "model",
+      "company": "OpenAI",
+      "title": "OpenAIがセキュリティ専用モデル「GPT-6.2 Cyber」を限定提供",
+      "summary": [
+        "OpenAIが、サイバーセキュリティに特化したモデル「GPT-6.2 Cyber」を発表しました。",
+        "攻撃に使われうる弱点を見つけて直し、直した結果がきちんと効くかも試せるモデルだと説明されています。",
+        "使えるのは「Daybreak」に申し込んで選ばれた顧客で、Amazon Bedrock経由の提供も含まれます。"
+      ],
+      "impact": "一般向けではありませんが、守る側のAI活用が進んでいる流れです。セキュリティ担当の部署は、申し込みの条件を確認しておくとよいでしょう。",
+      "who": "Daybreak の選ばれた顧客",
+      "src": "OpenAI 公式ブログ",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "checked": "2026-12-22",
+      "added": "2026-12-22",
+      "photo": "sec"
+    },
+    {
+      "id": "adobe-genai-off-switch-2612",
+      "date": "2026-12-16",
+      "cat": "service",
+      "company": "Adobe",
+      "title": "Photoshop・Lightroomで生成AI機能をまとめてオフに",
+      "summary": [
+        "Adobeが、PhotoshopとLightroomで生成AI機能をすべて切れる設定を始めました。",
+        "設定画面のチェックを外すと、生成塗りつぶしなど生成AIを使う機能が使えなくなります。選択範囲の自動指定のような、生成AIではないAI機能はそのまま使えます。",
+        "初期設定ではオンのままです。IllustratorとInDesignは1月、PremiereとAfter Effectsは春に対応する予定です。"
+      ],
+      "impact": "社内ルールや取引先の事情で生成AIを使えない職場でも、画像編集ソフトのまま運用しやすくなります。会社の管理者向けの設定は予定とされ、時期は出ていません。",
+      "who": "Photoshop 28.1・Lightroom Classic 16.1・Lightroom 10.1 以降（日本の対象外の記載なし）",
+      "src": "Adobe 公式ブログ",
+      "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+      "checked": "2026-12-21",
+      "added": "2026-12-21",
+      "photo": "video"
+    },
+    {
+      "id": "digital-agency-ai-driven-dev-guidebook-2612",
+      "date": "2026-12-17",
+      "cat": "rules",
+      "company": "デジタル庁",
+      "title": "デジタル庁が「AI駆動開発実践ガイドブック」を公表",
+      "summary": [
+        "デジタル庁が、AIを使って政府のシステムを作るときの進め方をまとめたガイドブック（DS-930）を12月17日に公表しました。",
+        "AIに作業の多くを任せても、判断と責任は人が持つ考え方です。AIに入力してよい情報の分け方、役割分担、AI利用の記録、テストの進め方、セキュリティ対策を示しています。",
+        "工程ごとのプロンプト例22件、設定のひな形、チェックリスト5種類もついています。特定の製品をすすめる内容ではありません。"
+      ],
+      "impact": "行政向けの資料ですが、社内でAIにコードやシステム作りを任せるときのルールづくりの参考になります。入力してよい情報の線引きや利用記録の取り方は、民間でもそのまま見本にできます。",
+      "who": "行政機関の職員・受託事業者（民間も参照可）",
+      "src": "デジタル庁 公式発表",
+      "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+      "checked": "2026-12-21",
+      "added": "2026-12-21",
+      "photo": "japan"
+    },
+    {
+      "cat": "service",
+      "company": "GitHub",
+      "src": "GitHub 公式 changelog",
+      "checked": "2026-12-21",
+      "added": "2026-12-21",
+      "photo": "chat",
+      "date": "2026-12-18",
+      "id": "github-copilot-mobile-policy-2612",
+      "title": "Copilot のスマホアプリ利用を管理者が別に設定可能に",
+      "summary": [
+        "GitHub が、企業向けの設定に「GitHub モバイルアプリでの Copilot」を単独で切り替える項目を加えました。",
+        "これまでは GitHub.com とスマホアプリが同じ設定でまとめて管理されていました。",
+        "新しい項目は親の設定を引き継ぎ、管理者がオフにするとスマホだけ使えなくできます。"
+      ],
+      "impact": "社内ルールでスマホでの AI 利用を分けたい会社は、管理者が設定を見直しておくと安心です。使う側は特に操作は要りません。",
+      "who": "GitHub Copilot Business・Enterprise の管理者",
+      "url": "https://github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/"
+    },
+    {
+      "cat": "rules",
+      "company": "GitHub",
+      "src": "GitHub 公式 changelog",
+      "checked": "2026-12-21",
+      "added": "2026-12-21",
+      "photo": "sec",
+      "date": "2026-12-18",
+      "id": "github-apps-actions-oidc-2612",
+      "title": "GitHub Apps が秘密鍵なしで Actions から使える（プレビュー）",
+      "summary": [
+        "GitHub Apps が、Actions の自動処理から秘密鍵を保存せずに認証できる機能が公開プレビューになりました。",
+        "Actions が出す一時的な証明を使い、短時間だけ有効な権限と交換する仕組みです。",
+        "対象は、同じ組織内にある非公開の GitHub App と、その組織のワークフローに限られます。"
+      ],
+      "impact": "鍵の保管や入れ替えの手間と漏えいの心配が減ります。開発チームは、対応する設定へ移したあと古い秘密情報を削除するとよいです。",
+      "who": "GitHub の組織オーナー・開発チーム",
+      "url": "https://github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
+    },
+    {
+      "id": "github-copilot-models-deprecated-2612",
+      "date": "2026-12-18",
+      "cat": "service",
+      "company": "GitHub",
+      "title": "Copilotの2つのモデルが終了、後継への切り替えを",
+      "summary": [
+        "GitHubは12月18日、Copilotで使えるAIモデルのうち「Kimi K3」と「MAI-Code-1.1-Flash」の提供を終了しました。",
+        "後継として「Kimi K3.1 Pro」と「MAI Code 2 Flash」が案内されています。終了はチャット、コード補完、エージェント機能など、Copilotのすべての場面に及びます。",
+        "終了のための操作は不要ですが、これらのモデルに頼った設定や連携は見直しが必要です。"
+      ],
+      "impact": "社内でモデルを指定して使っている人は、後継モデルへ切り替えておくと安心です。BusinessやEnterpriseでは、管理者が設定で後継モデルを有効にしないと選べない場合があります。",
+      "who": "GitHub Copilot 利用者（BusinessとEnterpriseは管理者の設定が必要な場合あり）",
+      "src": "GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "checked": "2026-12-20",
+      "added": "2026-12-20",
+      "photo": "code"
+    },
+    {
+      "id": "anthropic-russia-recruitment-disrupt-2612",
+      "date": "2026-12-15",
+      "cat": "rules",
+      "company": "Anthropic",
+      "title": "Claudeを悪用した偽の求人勧誘網を遮断と公表",
+      "summary": [
+        "Anthropicは12月15日、ロシアの戦争に向けて外国人をだまして勧誘する活動にClaudeが使われていたとして、見つけて止めた経緯を報告しました。",
+        "活動は9月に見つかり、少なくとも12のアカウントが関わっていました。Claudeは勧誘の台本づくり、顧客管理の仕組みや移動計画の作成などに使われ、銀行明細の偽造など一部の依頼は断ったとされています。",
+        "AnthropicはOpenAIやMetaも同じ活動を止めたと述べ、アカウント停止、新しい検知方法、専用の利用ルールの追加を行ったとしています。"
+      ],
+      "impact": "AIが悪用される手口と、各社が対策を強めていることが分かる事例です。会社としては、AIで作った文面が詐欺や偽の求人に使われうることを、社内の注意喚起に入れておくとよいでしょう。",
+      "who": "AI各社の利用者全般（特定のプラン限定ではありません）",
+      "src": "Anthropic 公式サイト",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "checked": "2026-12-20",
+      "added": "2026-12-20",
+      "photo": "sec"
+    },
+    {
+      "id": "openai-intelligent-ui-2612",
+      "date": "2026-12-18",
+      "cat": "service",
+      "company": "OpenAI",
+      "title": "ChatGPTの答えに専用の画面を作る仕組みを公開",
+      "summary": [
+        "OpenAIは12月18日、ChatGPTが質問ごとに専用の画面を作って答える「Intelligent UI」の作り方を技術ブログで公開しました。",
+        "文字だけでなく、図、比較表、計算機、シミュレーションのような操作できる画面を、答えに合わせてその場で出します。スマホでは専用の部品として表示され、安全のため隔離された環境で動きます。",
+        "この記事は仕組みの解説で、どのプランにいつ届くかは書かれていません。"
+      ],
+      "impact": "比較や試算のような仕事の質問で、表だけでなく触って確かめられる答えが返る方向に進んでいます。提供範囲は未発表なので、使えるようになるかはChatGPTの画面で確かめてください。",
+      "who": "提供対象は記事に記載なし",
+      "src": "OpenAI 公式ブログ（エンジニアリング）",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+      "checked": "2026-12-20",
+      "added": "2026-12-20",
+      "photo": "work"
+    },
+    {
+      "id": "google-gemini-helium-2612",
+      "date": "2026-12-18",
+      "cat": "model",
+      "company": "Google",
+      "title": "新モデル「Gemini Helium」、速さと低コストを重視",
+      "summary": [
+        "Googleが、速さとコストの低さを重視した新しいAIモデル「Gemini Helium」を12月18日から順次出し始めました。",
+        "前のモデル「Hydrogen」と同じ水準の賢さを、出力の量を4割以上へらして出せるとしています。開発者向けの料金は入力100万トークンあたり1.5ドル、出力7.5ドルです。",
+        "Geminiアプリでは全員が使え、無料ユーザーは内容に合うとき自動で選ばれます。"
+      ],
+      "impact": "普段のGeminiの返事が速く安くなる可能性があります。社内で自動化にAPIを使っている場合は、Hydrogenとの費用・速さの比較を試す価値があります。数字はGoogle自身の測定です。",
+      "who": "Geminiアプリ全ユーザー、AIモード（AI Pro・Ultra）、Gemini API、Workspaceの一部機能",
+      "src": "Google 公式ブログ",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "checked": "2026-12-19",
+      "added": "2026-12-19",
+      "photo": "ai"
+    },
+    {
+      "id": "google-gemini-agent-app-2612",
+      "date": "2026-12-14",
+      "cat": "service",
+      "company": "Google",
+      "title": "Geminiアプリに新しい「エージェント」タブ、用事を代わりに進める",
+      "summary": [
+        "GoogleがGeminiアプリに「Agent」タブを加え、予定の整理、重要なメールの見分け、店への電話などを裏で進めるアシスタントを出しました。",
+        "メッセージの送信や購入など大事な操作は、声か1回のタップで確認してから実行されます。進み具合はActivityで見られ、いつでも画面を引き継げます。",
+        "対象は米国・カナダ・オーストラリア・韓国で無料。来年はじめに国を増やす予定です。"
+      ],
+      "impact": "メールや予定の整理を任せる使い方が個人でも試せます。日本が対象かは公式ページに書かれていないため、使えるようになるまでは様子見になります。",
+      "who": "米国・カナダ・オーストラリア・韓国の対象ユーザー（無料）。日本は記載なし",
+      "src": "Google 公式ブログ",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "checked": "2026-12-19",
+      "added": "2026-12-19",
+      "photo": "team"
+    },
+    {
+      "id": "google-gemini-live-duplex-2612",
+      "date": "2026-12-16",
+      "cat": "model",
+      "company": "Google",
+      "title": "音声AI「Gemini Live Duplex 1」、聞きながら同時に話せる",
+      "summary": [
+        "Googleが、会話用の新しい音声モデル「Gemini Live 1」と、聞く・見る・話すを同時にできる「Gemini Live Duplex 1」を発表しました。",
+        "Live 1は70以上の言語に対応し、モバイルのGeminiアプリで順次使えるようになります。Duplex 1は主に英語向けです。",
+        "開発者はGoogle AI Studioや APIで試せます。音声には見分けのつく透かし（SynthID）が入ります。"
+      ],
+      "impact": "電話応対やお客様窓口などの音声AIを作る会社には、割り込みに強い会話の選択肢が増えます。一般の方はGeminiアプリの音声会話が自然になることを期待できます。",
+      "who": "Geminiアプリ（モバイル、18歳以上）、開発者（Live Interactions API）",
+      "src": "Google 公式ブログ",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "checked": "2026-12-19",
+      "added": "2026-12-19",
+      "photo": "phone"
+    },
+    {
+      "id": "openai-chatgpt-marketing-plugin-2612",
+      "date": "2026-12-18",
+      "cat": "service",
+      "company": "OpenAI",
+      "title": "「ChatGPT for Marketing」、自社の資料を読んで広告や調査を支援",
+      "summary": [
+        "OpenAIが、マーケティング向けのプラグイン「ChatGPT for Marketing」を発表しました。",
+        "ブランドの指針や過去の施策、調査資料のある場所を教えると、その内容をふまえて調査、企画書、メールや広告案、効果の振り返りまで手伝います。",
+        "Dropbox・Notion・Canva・Figma・HubSpot・Salesforce Marketing Cloudなど多くのツールとつなげられます。"
+      ],
+      "impact": "自社の文章の書き方や過去の資料を読ませて、トーンのそろった案を出させる使い方ができます。料金やプランごとの提供状況は公式ページに書かれていないため、ヘルプセンターで確認してください。",
+      "who": "プラン・地域・ワークスペース設定により異なる（公式に詳細記載なし）",
+      "src": "OpenAI 公式ブログ",
+      "url": "https://openai.com/index/market-beyond-your-means/",
+      "checked": "2026-12-19",
+      "added": "2026-12-19",
+      "photo": "work2"
+    },
+    {
+      "id": "anthropic-research-safeguards-2612",
+      "date": "2026-12-18",
+      "cat": "rules",
+      "company": "Anthropic",
+      "title": "Claudeで「LLMの事前学習」作業をブロックへ、次のOpusから",
+      "summary": [
+        "Anthropicが、AI研究へのClaudeの使い方に制限を広げると発表しました。次のOpusから、大規模言語モデルの事前学習に関わる作業（データ、トークナイザー、構造、最適化など）をブロックします。",
+        "ブロックされたときは、アプリでは前のClaudeモデルに自動で切り替わり、API利用者は同じ切り替えを選べます。公開済みの新モデルは、学習のしかたも変えて、LLM開発の力が伸びにくくしているとのことです。",
+        "LLM以外の機械学習（需要予測や不正検知など）や一般的なコーディングは対象外です。"
+      ],
+      "impact": "ふつうの業務での利用にはほぼ影響しませんが、LLMそのものを作る・研究する仕事では、誤ってブロックされる場合があると公式も認めています。該当する人は前のモデルへの切り替えを前提にしておくとよいです。",
+      "who": "全ユーザー（次のOpusから）。対象はLLMの事前学習の研究作業",
+      "src": "Anthropic 公式ブログ",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "checked": "2026-12-19",
+      "added": "2026-12-19",
+      "photo": "sec"
+    },
+    {
+      "id": "openai-gpt-live-1-2-2612",
+      "date": "2026-12-18",
+      "cat": "model",
+      "company": "OpenAI",
+      "title": "音声モデル「GPT-Live-1.2」、カメラや画面を見ながら会話できるように",
+      "summary": [
+        "OpenAIが、ChatGPTの音声会話用の新しいモデル「GPT-Live-1.2」を出しました。",
+        "話しながらスマホのカメラ映像や共有した画面を同時に見られるので、フォームやアプリの設定を見せて、やり方を声で教えてもらえます。",
+        "ChatGPTの声は15種類ふえて41種類（11言語）になり、開発者向けのAPIでも使えます。"
+      ],
+      "impact": "画面を見せて「ここはどう入力する？」と聞く使い方ができます。新しい社内ツールを覚えるときの手助けになりそうです。小さな文字の読み間違いや、やっていない手順を「できた」と言うことがあるため、重要な操作は自分でも確かめてください。",
+      "who": "ChatGPT Plus・Pro・Business・Enterprise（映像・画面共有はiOS／Android）。FreeとGoは軽量版の「Quip」が標準",
+      "src": "OpenAI 公式ブログ",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "checked": "2026-12-19",
+      "added": "2026-12-19",
+      "photo": "phone"
+    },
+    {
+      "id": "anthropic-enterprise-frontier-safeguards-2612",
+      "date": "2026-12-17",
+      "cat": "rules",
+      "company": "Anthropic",
+      "title": "Claudeで「データを残さない」利用と不正監視を両立する仕組み",
+      "summary": [
+        "Anthropicが「Enterprise Frontier Safeguards」を公開ベータで始めました。",
+        "Claudeを使って製品を作る会社が、条件を満たす顧客に「入力データをAnthropic側に保存しない（ゼロデータ保持）」形で提供でき、その上で不正利用のパターンを自動で見張る仕組みです。",
+        "Claude Platform、Amazon Bedrock、Google Cloud上のClaudeで使え、Microsoft Foundry版は近日対応予定です。"
+      ],
+      "impact": "銀行など、データを外に残せない業界でも高性能モデルを使いやすくなります。自社でClaudeを組み込んだサービスを持つ場合は、対象になるか開発者向け資料や担当者に確認しておくとよいでしょう。",
+      "who": "Claudeで製品を作る企業とその顧客（双方に条件あり）",
+      "src": "Anthropic（Claude）公式",
+      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "checked": "2026-12-19",
+      "added": "2026-12-19",
+      "photo": "sec"
+    },
+    {
+      "id": "github-gemini-helium-copilot-2612",
+      "date": "2026-12-18",
+      "cat": "model",
+      "company": "GitHub",
+      "title": "GitHub CopilotでGoogleの「Gemini Helium」が正式に使える",
+      "summary": [
+        "GitHub Copilotで、Googleのモデル「Gemini Helium」が一般提供（正式版）になりました。",
+        "道具を次々に使いながら作業を進める「エージェント型」のコーディングに向くモデルとされています。",
+        "VS Code、CLI、GitHubモバイルなどのモデル選択画面から選べ、料金は提供元の定価の従量課金です。"
+      ],
+      "impact": "開発チームは、タスクによってモデルを使い分ける選択肢がふえます。従量課金なので、使い始める前に費用の目安をつかんでおくと安心です。管理者は組織の設定で使えるかどうかを確認してください。",
+      "who": "Copilot Pro・Pro+・Max・Business・Enterprise（従量課金のプラン）。順次提供",
+      "src": "GitHub Changelog",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+      "checked": "2026-12-19",
+      "added": "2026-12-19",
+      "photo": "code"
+    },
+    {
+      "id": "github-ai-scan-crypto-2612",
+      "date": "2026-12-18",
+      "cat": "service",
+      "company": "GitHub",
+      "title": "コードの暗号方式の弱さや量子コンピューター対策をAIが指摘",
+      "summary": [
+        "GitHubのコードスキャン「AI Scan」が、弱い暗号の使い方や、将来の量子コンピューター時代に見直しが必要な暗号を見つけて知らせるようになりました（公開プレビュー）。",
+        "アラートには該当箇所と、なぜ指摘したか、何を確かめるとよいかが書かれます。",
+        "暗号の完全な棚卸しや法令対応の判定ではなく、見直しの入口という位置づけです。"
+      ],
+      "impact": "自社システムの暗号の見直しを始める最初の手がかりになります。AI Scanの利用ではCopilotライセンスは不要ですが、AIクレジットとActionsの利用時間を消費します。",
+      "who": "GitHub.com の公開リポジトリと、Code Security／Advanced Security を使う非公開リポジトリ（Enterprise Serverは対象外）",
+      "src": "GitHub Changelog",
+      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+      "checked": "2026-12-19",
+      "added": "2026-12-19",
+      "photo": "sec"
+    },
+    {
+      "id": "microsoft-365-copilot-release-notes-1215-2612",
+      "date": "2026-12-15",
+      "cat": "service",
+      "company": "Microsoft",
+      "title": "Microsoft 365 Copilotの12月更新：調査レポートの書き出しとスマホ録音",
+      "summary": [
+        "Microsoftが、12月2日〜15日分のMicrosoft 365 Copilotの更新をまとめました。",
+        "Researcherのレポートを、PowerPoint・PDF・インフォグラフィック・音声の要約で書き出せるようになりました。",
+        "モバイルアプリでは、最長120分の会話を録音し、文字起こしと要約を作る「Record」が加わりました。"
+      ],
+      "impact": "調べ物の結果をそのまま資料や音声にできるので、報告の準備が短くなります。録音機能を使う場合は、会議の相手への断りなど社内ルールを先に決めておくとよいでしょう。",
+      "who": "Microsoft 365 Copilot（機能により順次提供・管理者設定あり）",
+      "src": "Microsoft Learn 公式リリースノート",
+      "url": "https://learn.microsoft.com/copilot/improve/release-notes",
+      "checked": "2026-12-19",
+      "added": "2026-12-19",
+      "photo": "work"
+    },
+    {
+      "id": "anthropic-claude-m365-outlook-ga-2612",
+      "date": "2026-12-16",
+      "cat": "service",
+      "company": "Anthropic",
+      "title": "Claude、Outlook向け機能が全有料プランで利用可能に",
+      "summary": [
+        "AnthropicがMicrosoft 365向けのClaudeを強化し、Outlook用の機能を全有料プランで正式提供にしました。",
+        "下書きが堅すぎる・長すぎるなどと伝えると、その好みを覚えて次の下書きに生かします。定例会議にも対応しました。",
+        "WordやPowerPointでも、変更履歴を一覧で承認できる画面や、会社のテンプレートに沿ったスライド作りが改善されました。"
+      ],
+      "impact": "メールの下書きを自分の文体に寄せやすくなります。会社で使うなら、管理者がMicrosoft 365の管理センターから入れる方法や、機密ラベルのデータを読ませない設定があるので、情報システム担当に確認するとよいです。",
+      "who": "Claudeの全有料プラン（管理者向けの設定はEnterprise）",
+      "src": "Anthropic 公式（Claude）",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "checked": "2026-12-18",
+      "added": "2026-12-18",
+      "photo": "chat"
+    },
+    {
+      "id": "anthropic-claude-voice-quick-write-2612",
+      "date": "2026-12-17",
+      "cat": "service",
+      "company": "Anthropic",
+      "title": "Claude、どのアプリでも音声入力できる「Quick write」などを発表",
+      "summary": [
+        "Anthropicが、Claudeの音声まわりの機能をまとめて強化しました。",
+        "パソコン版では、ショートカットを押しながら話すと、ほぼどのアプリやサイトにも文字を入力できる「Quick write」（ベータ）が使えます。音声入力は23言語から60言語に、音声モードは15言語から50言語に広がりました。",
+        "スマホでは、1台のスマホを2人で使い、Claudeが声で通訳するライブ翻訳（ベータ）も加わりました。"
+      ],
+      "impact": "メールやチャットへの文字入力を声で済ませたい人に向きます。Quick writeはTeam・Enterpriseではまだ使えないので、会社のアカウントでは使えない場合があります。",
+      "who": "Quick write：Free・Pro・Max・Ultra／ライブ翻訳：Pro・Max・Ultra",
+      "src": "Anthropic 公式（Claude）",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "checked": "2026-12-18",
+      "added": "2026-12-18",
+      "photo": "work"
+    },
+    {
+      "id": "anthropic-claude-salesforce-plugin-ga-2612",
+      "date": "2026-12-15",
+      "cat": "service",
+      "company": "Anthropic",
+      "title": "ClaudeにSalesforce連携の営業向けプラグインが登場",
+      "summary": [
+        "AnthropicがSalesforceと作った営業担当者向けのプラグインを、TeamとEnterpriseで正式提供しました。",
+        "顧客情報や商談をClaudeから読み、通話前の準備、商談の見直し、フォローメールの下書き、Salesforceの更新までを手伝います。毎朝の要点まとめ機能もあります。",
+        "Salesforceに書き込む前には、必ず担当者に確認を求める作りです。"
+      ],
+      "impact": "営業の事務作業を減らす道具になります。使うにはSalesforceの管理者とClaudeの管理者の両方の設定が必要なので、導入するなら両方の担当者に声をかけておくとよいです。",
+      "who": "Claude Team・Enterprise（Salesforce側の管理者設定も必要）",
+      "src": "Anthropic 公式（Claude）",
+      "url": "https://claude.com/resources/articles/salesforce-in-claude",
+      "checked": "2026-12-18",
+      "added": "2026-12-18",
+      "photo": "team"
+    },
+    {
+      "id": "anthropic-claude-enterprise-auto-router-2612",
+      "date": "2026-12-14",
+      "cat": "service",
+      "company": "Anthropic",
+      "title": "Claude Enterprise、モデルを自動で選ぶ「Auto」をベータ提供",
+      "summary": [
+        "AnthropicがClaude Enterprise向けに、質問に合わせてモデルを自動で選ぶ「Auto」をベータで始めました。",
+        "新しい会話の最初のメッセージを見て、簡単な作業はHaiku 5.5、ふだんの仕事はSonnet 5.5、手順が多い作業や重要な作業はOpus 5.5に振り分けます。追加料金はなく、選ばれたモデルの通常料金がかかります。",
+        "管理者が会社全体か役割ごとにオンにでき、使われ方を見る分析画面もあります。"
+      ],
+      "impact": "どのモデルを選ぶか迷う社員が減ります。Anthropicの試験では費用はおおむね変わらないとのことですが、組織で差が出るため、管理者は分析画面で様子を見るとよいです。",
+      "who": "Claude Enterprise（データ保持ゼロなど一部の構成は未対応）",
+      "src": "Anthropic 公式（Claude）",
+      "url": "https://claude.com/resources/articles/auto-model-router",
+      "checked": "2026-12-18",
+      "added": "2026-12-18",
+      "photo": "ai"
+    },
+    {
+      "id": "anthropic-claude-widgets-2612",
+      "date": "2026-12-14",
+      "cat": "service",
+      "company": "Anthropic",
+      "title": "Claudeに頼んで自分用のスマホウィジェットを作れるように",
+      "summary": [
+        "AnthropicがClaudeアプリで、iPhone・iPad・Androidのホーム画面に置く自分用ウィジェットを作れる機能をベータで始めました。",
+        "つないだアプリ1つか、許可したサイトの情報を表示でき、15〜60分ほどごとに更新されます。7日間アプリを開かないと更新が止まります。",
+        "作成や更新は利用枠に数えられます。まだ共有はできず、健康や金融のコネクタの多くは使えません。"
+      ],
+      "impact": "毎日見る数字や予定を、ホーム画面で確認する小さな道具を自分で作れます。ただし使った分は利用枠に入るので、頻繁に更新するものは増やしすぎないほうが安心です。",
+      "who": "Claude Pro・Max・Ultra（iOS 26.4以降／Android 12以降）",
+      "src": "Anthropic 公式（Claude）",
+      "url": "https://claude.com/resources/articles/make-widgets",
+      "checked": "2026-12-18",
+      "added": "2026-12-18",
+      "photo": "phone"
+    },
+    {
+      "id": "anthropic-claude-conjectures-2612",
+      "date": "2026-12-17",
+      "cat": "case",
+      "company": "Anthropic",
+      "title": "Claude、生物データから「仮説」数百件を公開し研究に最大1億ドル助成",
+      "summary": [
+        "Anthropicが、Claudeのエージェントに公開された遺伝子・タンパク質のデータを調べさせ、有望な仮説を集めた「Claude Conjectures」を公開しました。",
+        "数万件の候補のうち、人の科学者が磨いた数百件を、誰でも見られる一覧にしています。実験でまだ確かめられていない仮説なので、間違いも含まれると説明しています。",
+        "あわせて、確かめる研究者向けに最大1億ドルの助成を用意しました。1件あたり現金12万ドルとClaudeのクレジット10万ドルです。"
+      ],
+      "impact": "仕事で直接使う機能ではありませんが、AIが大量のデータから「調べる価値のある問い」を出す使い方が実例になりました。自社でもデータから仮説を出す用途を考えるときの参考になります。",
+      "who": "大学・非営利機関の研究者（Claude EnterpriseまたはTeamプランが必要）。一覧の閲覧は誰でも可",
+      "src": "Anthropic 公式",
+      "url": "https://www.anthropic.com/conjectures",
+      "checked": "2026-12-18",
+      "added": "2026-12-18",
+      "photo": "ai2"
+    },
+    {
+      "id": "github-copilot-cloud-dotfiles-2612",
+      "date": "2026-12-17",
+      "cat": "service",
+      "company": "GitHub",
+      "title": "Copilotのクラウド版に、自分用のスキルや指示を持ち込めるように",
+      "summary": [
+        "GitHubが、自分用に作ったCopilotのスキル・カスタムエージェント・指示を、クラウド上のCopilotでも使えるようにしました。",
+        "dotfilesリポジトリの.copilotフォルダに置くと、github.comやGitHub Mobileから始めた作業にも反映されます。これまではパソコン内だけで使えました。",
+        "Copilotのクラウドエージェントの設定で「Sync your customizations to the cloud」を選び、リポジトリを指定すると使えます。"
+      ],
+      "impact": "手元とクラウドで同じ設定を使えるので、自分流の指示を作り直す手間が減ります。よく使う指示をdotfilesにまとめておくと便利です。",
+      "who": "github.comとGitHub Enterprise Cloud（Enterprise Serverは3.25で対応予定）",
+      "src": "GitHub 公式 changelog",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "checked": "2026-12-18",
+      "added": "2026-12-18",
+      "photo": "code"
+    },
+    {
+      "id": "github-cli-expiring-tokens-2612",
+      "date": "2026-12-16",
+      "cat": "rules",
+      "company": "GitHub",
+      "title": "GitHub CLI、新しいログインでは期限つきトークンが標準に",
+      "summary": [
+        "GitHub CLIのバージョン2.108から、ブラウザでのログイン時に短い期限つきのトークンが標準で発行されるようになりました。",
+        "期限が来るとCLIが自動で更新します。すでにあるログイン情報は自動では変わらず、新しくログインしたときから対象です。",
+        "トークンを保存して使っているスクリプトや拡張機能は、期限切れで動かなくなることがあります。"
+      ],
+      "impact": "自動化で gh のトークンを保存している場合は、使うたびに gh auth token で取る形に直しておきましょう。切り替えは gh auth logout のあと gh auth login です。",
+      "who": "GitHub CLIを使う人（github.com・ghe.com・GHES 3.23以降）",
+      "src": "GitHub 公式 changelog",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+      "checked": "2026-12-18",
+      "added": "2026-12-18",
+      "photo": "sec"
+    },
+    {
+      "id": "microsoft-copilot-nov-update-2612",
+      "date": "2026-12-10",
+      "cat": "service",
+      "company": "Microsoft",
+      "title": "Microsoft Copilot、11月はアプリ内でOffice編集やCowork強化",
+      "summary": [
+        "Microsoftが、Copilotの11月の更新をまとめました。Copilotアプリの中でWord・Excel・PowerPointを直接編集でき、変更は通常のOfficeアプリにも反映されます。",
+        "Copilot Coworkは、複雑な依頼を複数のサブエージェントに分けて進められるようになり、メールや会議からの作業の提案も始まりました（Frontierプログラム）。",
+        "Teamsの会議には、順番に訳す「逐次通訳」モードが加わりました。Copilot Workspacesなど一部は12月に全世界へ広がる予定で、日程は変わることがあります。"
+      ],
+      "impact": "Officeを毎日使う人は、資料づくりの流れをCopilot上で完結できるか試す価値があります。管理者は、機能ごとの提供時期（Frontier先行か全世界か）を確かめてから社内に案内するとよいでしょう。",
+      "who": "Microsoft 365 Copilotの利用者（機能により先行提供のFrontierや管理者向け）",
+      "src": "Microsoft 公式（Windows Blog Japan）",
+      "url": "https://blogs.windows.com/japan/2026/12/10/whats-new-in-microsoft-copilot-november-2026-4576395/",
+      "checked": "2026-12-18",
+      "added": "2026-12-18",
+      "photo": "team"
+    },
+    {
+      "id": "anthropic-claude-reseller-japan-2612",
+      "date": "2026-12-14",
+      "cat": "case",
+      "company": "Anthropic",
+      "title": "Claude、日本と韓国で販売代理店の仕組みを開始",
+      "summary": [
+        "Anthropicが、Claudeを販売・サポートする代理店の仕組みを日本と韓国で始めました。",
+        "日本はクラスメソッド、KDDI iret、NEC、野村総合研究所、サーバーワークスの5社が最初の代理店です。",
+        "日本円での契約と請求書の一本化、日本語での技術サポートが受けられ、Amazon Bedrock経由で買う道もあります。"
+      ],
+      "impact": "Claudeを会社で使いたいとき、すでに取引のあるIT企業を通して契約・支払い・相談ができるようになります。社内の購買ルールに合わせやすいので、導入の相談先として候補に入れておくとよいでしょう。",
+      "who": "日本・韓国の法人（Anthropicへの直接契約やクラウド経由も引き続き可能）",
+      "src": "Anthropic（Claude）公式",
+      "url": "https://claude.com/resources/articles/introducing-reseller-program",
+      "checked": "2026-12-17",
+      "added": "2026-12-17",
+      "photo": "meet2"
+    },
+    {
+      "id": "github-copilot-xcode-ga-2612",
+      "date": "2026-12-16",
+      "cat": "service",
+      "company": "GitHub",
+      "title": "GitHub CopilotがXcodeに標準で入り、正式提供に",
+      "summary": [
+        "GitHub Copilotが、Xcode 27.3の組み込みのコーディング支援として正式提供（GA）になりました。",
+        "ベータ版のXcodeを入れなくても使え、コードを読む・複数のファイルをまたいで直すといった作業をAIに任せられます。",
+        "対象はすべてのCopilotプランで、Xcodeの設定の「Intelligence」から設定します。"
+      ],
+      "impact": "iPhoneやMac向けのアプリを作っているチームは、Copilotをそのまま開発画面で使えます。まずXcodeを27.3に更新して試せます。",
+      "who": "すべてのGitHub Copilotプラン（Xcode 27.3以上）",
+      "src": "GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+      "checked": "2026-12-17",
+      "added": "2026-12-17",
+      "photo": "code"
+    },
+    {
+      "id": "github-ai-scan-weekly-2612",
+      "date": "2026-12-16",
+      "cat": "service",
+      "company": "GitHub",
+      "title": "AIによるコード点検を毎週自動で実行できるように",
+      "summary": [
+        "GitHubのAIによるリポジトリ全体の点検（AI Scan）を、毎週自動で走らせる設定が公開プレビューになりました。",
+        "既定のブランチが対象で、リポジトリの設定かAPIでオンにでき、手動実行もこれまでどおり使えます。",
+        "点検のたびにCode SecurityのAIクレジットとGitHub Actionsの実行時間を使います。"
+      ],
+      "impact": "セキュリティの見直しを人が思い出さなくても続けられます。ただし費用がかかるため、管理者は対象リポジトリを選んでからオンにするのが安心です。",
+      "who": "GitHub Team・Enterprise Cloud（Enterprise Serverは対象外）",
+      "src": "GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
+      "checked": "2026-12-17",
+      "added": "2026-12-17",
+      "photo": "sec"
+    },
+    {
+      "id": "anthropic-independent-evaluators-2612",
+      "date": "2026-12-15",
+      "cat": "rules",
+      "company": "Anthropic",
+      "title": "AI企業に外部の評価者を置く法律を、Anthropicが提案",
+      "summary": [
+        "Anthropicが、高性能なAIを作る企業に、独立した第三者の評価組織を社内に受け入れさせる法律を2027年に作るよう提案しました。",
+        "評価者は、制御不能・AIによるAI開発の自動化・生物兵器・攻撃的なサイバー作戦・モデルの盗難といった重大なリスクを見ます。",
+        "報告書は企業が編集せずに公開し、問題があれば政府が改善を求めたり罰金を科したりできる案です。"
+      ],
+      "impact": "すぐ仕事で使う機能が変わる話ではありません。ただ、AIの安全確認のしくみが今後ルール化されていく流れの一つとして、会社のAI利用方針を考えるときの参考になります。",
+      "who": "提案段階（特定の国の法律ではありません）",
+      "src": "Anthropic 公式",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "checked": "2026-12-17",
+      "added": "2026-12-17",
+      "photo": "sec"
+    },
+    {
+      "id": "openai-skydive-2612",
+      "date": "2026-12-14",
+      "cat": "service",
+      "company": "OpenAI",
+      "title": "ChatGPTでパソコン操作を速くする「Skydive」が登場",
+      "summary": [
+        "OpenAIが、話しかけたり文字で頼んだりしてパソコンを動かす新機能「Skydive」を出しました。",
+        "ChatGPTのMac用アプリで、従来のパソコン操作機能より10倍以上速いとされています。OpenAIの試験では、1つの作業が約11分から約2分になりました。",
+        "メール送信やファイルの完全削除のような操作の前には、いったん止まって確認します。画面の映像やマイクの音声は保存しないと説明されています。"
+      ],
+      "impact": "画面を見ながらの定型作業を任せやすくなりますが、使える時間には上限があります。まずは確認が入る場面を試し、任せてよい作業を決めておくとよいでしょう。",
+      "who": "ChatGPT Pro（EEA・英国・スイスを除く）・Business Premium（全地域）のMacアプリ。Windowsは「近日」",
+      "src": "OpenAI 公式ブログ",
+      "url": "https://openai.com/index/meet-skydive/",
+      "checked": "2026-12-17",
+      "added": "2026-12-17",
+      "photo": "work2"
+    },
+    {
+      "id": "openai-enterprise-ai-gap-2612",
+      "date": "2026-12-15",
+      "cat": "case",
+      "company": "OpenAI",
+      "title": "企業のAI利用が拡大、先行企業との差も広がる",
+      "summary": [
+        "OpenAIが、企業でのAI利用の実態をまとめたレポートを公開しました。",
+        "一般的な企業の利用量は1年で2倍以上になりました。一方、上位10%の企業は1人あたりの出力量が一般的な企業の8.1倍で、5月の4.9倍から差が広がっています。",
+        "2026年11月末には、企業での出力の76%がエージェント型の製品によるものでした。半年前は38%です。"
+      ],
+      "impact": "自社のAI利用が「質問に答えてもらう」で止まっていないか見直すきっかけになります。先行企業はソフトの操作までAIに任せ始めています。",
+      "who": "企業全般（OpenAI自社データにもとづく調査）",
+      "src": "OpenAI 公式ブログ",
+      "url": "https://openai.com/index/enterprise-ai-in-2027/",
+      "checked": "2026-12-17",
+      "added": "2026-12-17",
+      "photo": "chart"
+    },
+    {
+      "id": "github-copilot-cloud-computer-use-2612",
+      "date": "2026-12-15",
+      "cat": "service",
+      "company": "GitHub",
+      "title": "GitHub Copilotがクラウド上でアプリを動かして確認できるように",
+      "summary": [
+        "GitHub Copilotのクラウド実行で、パソコン操作（computer use）が使えるようになりました。",
+        "Copilotがクラウド上の環境でアプリを動かし、ブラウザも使って動作を試せます。その様子は画面写真や動画で共有されます。",
+        "GitHub Copilotアプリ、VS Code、github.com、GitHub Mobileで使えます。料金や提供時期の記載はありません。"
+      ],
+      "impact": "自分のパソコンに環境を作らなくても、AIが変更後の見た目や動きを確かめて動画で見せてくれます。開発チームのレビューの手間を減らせる可能性があります。",
+      "who": "GitHub Copilot（クラウド実行に対応する各画面）",
+      "src": "GitHub 公式 Changelog",
+      "url": "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+      "checked": "2026-12-17",
+      "added": "2026-12-17",
+      "photo": "dc2"
+    },
+    {
+      "id": "github-copilot-mcp-apps-2612",
+      "date": "2026-12-16",
+      "cat": "service",
+      "company": "GitHub",
+      "title": "GitHub Copilotアプリで外部ツールの画面を会話の中で操作可能に",
+      "summary": [
+        "GitHub Copilotアプリが、MCP Appsという仕組みに対応しました。",
+        "つなげた外部ツールが画面（アプリ）を返すと、会話の中でそのまま操作でき、横のパネルに開いたままにもできます。グラフの確認やダッシュボードの確認、フォーム入力などが例です。",
+        "公開プレビューで、公式の例にはDatadogのグラフやExcalidrawの図があります。"
+      ],
+      "impact": "文字のやり取りだけでなく、グラフや図を見ながらAIと作業を進められます。使うには対応する外部サーバーをつなぐ必要があり、対応していないツールは従来どおりです。",
+      "who": "GitHub Copilotアプリ（公開プレビュー）",
+      "src": "GitHub 公式 Changelog",
+      "url": "https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "checked": "2026-12-17",
+      "added": "2026-12-17",
+      "photo": "code"
+    },
+    {
+      "id": "anthropic-arm-model-hardware-standard-2612",
+      "date": "2026-12-16",
+      "cat": "service",
+      "company": "Anthropic",
+      "title": "AIが機器を安全に動かす共通規格「MHS」をArmなどと推進",
+      "summary": [
+        "Anthropic、HHMIのJaneliaキャンパス、Armが、AIエージェントがロボットなどの機器を操作するための共通規格「Model Hardware Standard（MHS）」の進み具合を発表しました。",
+        "機器ごとに安全の上限を決めたうえで、同じ方法で操作できるようにするものです。研究プレビュー中で、AnthropicとArmは公開（オープンソース化）する予定ですが、時期は示されていません。",
+        "インフィニオンが対応を進め、Universal Robotsのロボットアーム、AWSのStrands Agentsも利用・対応を進めています。"
+      ],
+      "impact": "工場や研究所など、機器を扱う仕事ではAIが機械を動かす場面が増えそうです。今すぐ使えるものではないので、動きを見守る段階です。",
+      "who": "機器メーカー・製造・研究機関など（研究プレビュー）",
+      "src": "Anthropic 公式ニュース",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "checked": "2026-12-17",
+      "added": "2026-12-17",
+      "photo": "robot"
+    },
+    {
+      "id": "anthropic-russia-recruitment-disrupt-2612",
+      "date": "2026-12-15",
+      "cat": "rules",
+      "company": "Anthropic",
+      "title": "Claudeが戦争の人材募集の偽装作戦に悪用、アカウントを停止",
+      "summary": [
+        "Anthropicは、ロシアの軍隊への外国人の勧誘にClaudeが使われていた作戦を止めたと発表しました。",
+        "作戦は、非戦闘の仕事と偽って低所得国の人を募り、名簿管理や勧誘の台本づくり、アプリ作成などにClaudeを使っていました。Claudeは銀行明細の偽造などを断りました。",
+        "AnthropicはOpenAIやMetaとともに同じ日に報告を公表し、アカウントの停止と、この種の悪用に対する新しい禁止方針を設けました。"
+      ],
+      "impact": "AI各社は悪用の監視を強めています。自社でAIを使う際も、利用規約に反する使い方がないか、社内ルールを確認しておくと安心です。",
+      "who": "全利用者（利用規約の運用に関する話）",
+      "src": "Anthropic 公式ニュース",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "checked": "2026-12-17",
+      "added": "2026-12-17",
+      "photo": "sec"
+    },
+    {
+      "id": "digital-agency-ai-reform-interim-2612",
+      "date": "2026-12-07",
+      "cat": "rules",
+      "company": "デジタル庁",
+      "title": "政府が「AI・デジタル改革」の中間整理を決定、AI法の改正も視野",
+      "summary": [
+        "政府のAI・デジタル改革推進会議が、12月7日の第2回会合で中間整理を決め、デジタル庁が議事概要を公開しました。",
+        "制度をAI活用を前提に見直す原則を示し、1万6000以上の法令等を点検して、来年3月までに各業法でAIが補助・代替できるようにする方針をつくります。AIによる事故の責任の扱いは、来年6月ごろまでに整理する予定です。",
+        "高性能で広く使われるAIの事業者には、安全対策と重大な被害の迅速な報告を求める方向です。中小企業40万社への伴走支援も含まれます。"
+      ],
+      "impact": "AIを使う業務のルールが、今後1年ほどで見直されていきます。自分の業界の業法がどう変わるかを追っておくとよいでしょう。",
+      "who": "日本の事業者・行政（中小企業向け支援を含む）",
+      "src": "デジタル庁 公式サイト",
+      "url": "https://www.digital.go.jp/councils/ai_digital/030f4a66-ed3d-44f6-88db-4108b394e5cd",
+      "checked": "2026-12-17",
+      "added": "2026-12-17",
+      "photo": "japan"
+    },
+    {
+      "id": "openai-chatgpt-dots-email-2612",
+      "date": "2026-12-15",
+      "cat": "service",
+      "company": "OpenAI",
+      "title": "ChatGPTのエージェント「dots」がメールを送れるように",
+      "summary": [
+        "ChatGPTの常駐エージェント「dots」に専用のメールアドレスを持たせられるようになりました。",
+        "Plus・Pro・Businessでは、dotsが利用者に代わってほかの人へメールを送れます。Enterpriseは利用者からのメールを受け取るだけです。",
+        "プレビュー中は初期設定でオフになっていて、管理者がオンにします。"
+      ],
+      "impact": "日程調整や催促メールのような定型のやり取りをAIに任せやすくなります。会社で使う場合は、管理者がどこまで送らせるかを先に決めておくと安心です。",
+      "who": "ChatGPT Plus・Pro・Business・Enterprise",
+      "src": "OpenAI ChatGPT リリースノート",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "checked": "2026-12-16",
+      "added": "2026-12-16",
+      "photo": "chat"
+    },
+    {
+      "id": "openai-chatgpt-chat-work-merge-2612",
+      "date": "2026-12-14",
+      "cat": "service",
+      "company": "OpenAI",
+      "title": "ChatGPTの「Chat」と「Work」が1つの画面に統合",
+      "summary": [
+        "これまで分かれていた「Chat」と「Work」のタブがなくなり、ひとつの会話でどちらの使い方もできるようになりました。",
+        "Plus・Pro・Businessから順に、スマホ・ウェブ・デスクトップで切り替わります。Enterpriseはベータとして開始します。",
+        "ChatGPTとCodexの利用枠が共通になりました。Instantモデルでの文字のやり取りは引き続き無制限です。"
+      ],
+      "impact": "「どっちのタブで頼むか」を迷わなくてよくなります。CodexとChatGPTの利用枠が共通になったので、たくさん使うチームは残りの枠に気をつけてください。",
+      "who": "ChatGPT Plus・Pro・Business（Enterpriseはベータ）",
+      "src": "OpenAI ChatGPT リリースノート",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "checked": "2026-12-16",
+      "added": "2026-12-16",
+      "photo": "work"
+    },
+    {
+      "id": "github-copilot-decision-models-2612",
+      "date": "2026-12-12",
+      "cat": "service",
+      "company": "GitHub",
+      "title": "GitHub Copilotに「はい・いいえ」を確率つきで答える判断用モデル",
+      "summary": [
+        "GitHub Copilotに、はい・いいえ、選択肢、点数づけの質問に答える「判断用モデル」がパブリックプレビューで加わりました。",
+        "答えにはそれぞれの確率がつきます。1回のリクエストで、同じ資料について最大32問まとめて聞けます。",
+        "Copilotのすべてのプランで、プログラムやコマンドラインから使えます。チャット画面のモデル選択には出てきません。"
+      ],
+      "impact": "問い合わせの振り分けや、レビューで要対応かどうかの判定などを、決まった形の答えで自動化しやすくなります。社内の仕組みづくりを担当する人向けです。",
+      "who": "GitHub Copilot の全プラン（プログラムから利用）",
+      "src": "GitHub Changelog",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "checked": "2026-12-16",
+      "added": "2026-12-16",
+      "photo": "code"
+    },
+    {
+      "id": "openai-gpt-6-3-astra-2612",
+      "date": "2026-12-11",
+      "cat": "model",
+      "company": "OpenAI",
+      "title": "OpenAIが新しい主力モデル「GPT-6.3 Astra」を発表",
+      "summary": [
+        "OpenAIが、難しい仕事向けの新しい主力モデル「GPT-6.3 Astra」を発表しました。プログラミング、デザイン、財務分析や法務などの専門業務で性能が上がったとしています。",
+        "音や動画を文字起こしせずに直接理解できるようになりました。CodexとAPIには、数時間から1日以上かけて自分で作業を続ける「持続モード」が入ります。",
+        "ChatGPT Plus・Pro・Businessでの利用枠は前のモデルの3倍に広がり、APIの応答速度も25%速くなりました。"
+      ],
+      "impact": "会議の録画や商品動画をそのまま渡して要点を聞く、といった使い方が現実的になります。まずは手元の長い資料や動画で、前のモデルとの違いを試してみるのがおすすめです。",
+      "who": "ChatGPT Plus・Pro・Business・Enterprise・Edu、API",
+      "src": "OpenAI 公式ブログ",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "checked": "2026-12-16",
+      "added": "2026-12-16",
+      "photo": "ai"
+    },
+    {
+      "id": "deepmind-canos-power-grid-2612",
+      "date": "2026-12-11",
+      "cat": "case",
+      "company": "Google DeepMind",
+      "title": "Google DeepMind、送電網の混雑をAIで減らす研究を発表",
+      "summary": [
+        "Google DeepMindが、送電線の混雑を減らすためのAIモデル「CANOS-PST」と「CANOS-Switch」を発表しました。",
+        "変電所が1,000か所を超える送電網のシミュレーションで、送電線の過負荷を31%減らしました。結果は従来の計算方法と同じ水準で、計算は100〜1,000倍速かったとしています。",
+        "まだ研究段階で、実際の電力の運用に使う前に専門家による検証が必要としています。"
+      ],
+      "impact": "電力・インフラのように「計算に時間がかかる判断」をAIで速くする流れの一例です。製造や物流の計画づくりにも同じ考え方が広がっていきそうです。",
+      "who": "研究発表（一般向けの提供はなし）",
+      "src": "Google DeepMind ブログ",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "checked": "2026-12-16",
+      "added": "2026-12-16",
+      "photo": "power"
+    },
+    {
+      "id": "google-gemini-agent-minis-workspace-2612",
+      "date": "2026-12-10",
+      "cat": "service",
+      "company": "Google",
+      "title": "Google Workspaceに「Geminiエージェント」と、専用アカウントを持つAI「minis」",
+      "summary": [
+        "Google Workspaceに、Gmailやドキュメントの中で仕事を進める「Geminiエージェント」が順に入り始めました。新しく申し込むBusiness Standard・Business Plusから始まり、今ある会社にも数週間かけて広がります。",
+        "チーム用のAI「minis」はプレビューで始まりました。minisはそれぞれWorkspaceのアカウント、専用のメールアドレス、ドライブ、カレンダーを持ちます。",
+        "管理はGeminiの管理画面にまとめられます。大企業向けではminisを作る機能が初期設定でオフです。"
+      ],
+      "impact": "AIに「チームの一員としてのアカウント」を渡す時代になりました。導入する前に、AIに見せてよいフォルダと送ってよい相手を社内で決めておきましょう。",
+      "who": "Google Workspace Business・Enterprise（Educationや個人向けは対象外）",
+      "src": "Google Workspace 公式ブログ",
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "checked": "2026-12-16",
+      "added": "2026-12-16",
+      "photo": "team"
+    },
+    {
+      "id": "google-gemini-transcribe-1-2612",
+      "date": "2026-12-10",
+      "cat": "model",
+      "company": "Google",
+      "title": "Google、文字起こし専用のAI「Gemini Transcribe 1」を公開",
+      "summary": [
+        "Googleが、文字起こし専用のモデル「Gemini Transcribe 1」と、リアルタイム向けの「Gemini Transcribe Live 1」を公開しました。",
+        "録音版は最長8時間の音声に対応し、93の言語で、単語ごとの時刻をつけて書き起こします。15分までの録音なら最大8人の話し手を聞き分けます。",
+        "社内の専門用語を最大1,000語まで登録できます。開発者はGemini APIで、会社はビジネス向けGeminiで使えます。"
+      ],
+      "impact": "会議の議事録や電話応対の記録づくりで、社名・製品名の聞き間違いを減らしやすくなります。専門用語の多い業界ほど効果がありそうです。",
+      "who": "Gemini API・Google AI Studio、ビジネス向けGemini、Geminiアプリ",
+      "src": "Google 公式ブログ",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "checked": "2026-12-16",
+      "added": "2026-12-16",
+      "photo": "phone"
+    },
+    {
+      "id": "anthropic-claude-duet-ga-2612",
+      "date": "2026-12-10",
+      "cat": "service",
+      "company": "Anthropic",
+      "title": "Claudeの秘書役エージェント「Claude Duet」が正式提供に",
+      "summary": [
+        "Anthropicが、メールやカレンダーを見ながら先回りして仕事を進めるエージェント「Claude Duet」の研究プレビューを終え、150か国以上で順番待ちなしに提供を始めました。",
+        "毎朝、その日の優先事項や会議の準備をまとめて知らせ、資料の下書きなども進めます。送る内容は利用者が確かめてから送る形です。",
+        "Pro・Max・Ultra・Teamで使えます。EEA・英国・スイスはまだ対象外で、Enterpriseは非公開ベータです。"
+      ],
+      "impact": "「秘書がいない人の秘書」をねらった製品です。まずは自分の予定とメールだけをつないで、朝の要約がどれだけ役立つかを試すのが始めやすい使い方です。",
+      "who": "Claude Pro・Max・Ultra・Team（日本も対象）",
+      "src": "Claude 公式サイト",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "checked": "2026-12-16",
+      "added": "2026-12-16",
+      "photo": "work2"
+    },
+    {
+      "id": "openai-mazda-astra-design-2612",
+      "date": "2026-12-09",
+      "cat": "case",
+      "company": "OpenAI・マツダ",
+      "title": "マツダとOpenAI、AIで車の設計を見直す取り組みを公開",
+      "summary": [
+        "OpenAIが、マツダとAIで車の設計に取り組んだ事例を公開しました。AIがシミュレーションを何十回もくり返し、設計を自分で改良しました。",
+        "衝突時に力を吸収する部品では、元の形と比べて約2倍のエネルギーを吸収し、しかも軽い設計を見つけました。",
+        "2017年型CX-5の車体全体の空気抵抗を見直す試みでは、元より9.3%小さくなると見込まれる形を見つけました。"
+      ],
+      "impact": "AIが「答えを出す」だけでなく「試して直す」をくり返す段階に入った例です。ものづくりの現場では、試作前の検討の回数を増やす使い方が広がりそうです。",
+      "who": "導入事例",
+      "src": "OpenAI 公式ブログ",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "checked": "2026-12-16",
+      "added": "2026-12-16",
+      "photo": "factory"
+    },
+    {
+      "id": "openai-ai-energy-water-2612",
+      "date": "2026-12-09",
+      "cat": "rules",
+      "company": "OpenAI",
+      "title": "ChatGPTの質問1回あたりの電力と水の量を、OpenAIが初めて公表",
+      "summary": [
+        "OpenAIが、ChatGPTとCodexへの質問1回あたりに使う電力と水の量を、自社のデータセンターの記録から初めて公表しました。",
+        "電力は中央値で0.33Wh、平均で2.9Whでした。データセンターで使う水は中央値で0.002mL、平均で0.97mLです。",
+        "3月から7月にかけて、1回あたりの平均の電力は27%、水は49%減ったとしています。AIの学習にかかる分などは含みません。"
+      ],
+      "impact": "取引先から「AIの環境負荷」を聞かれたときの目安になる数字です。社内のAI利用方針や環境報告を書くときの参考になります。",
+      "who": "調査の公表",
+      "src": "OpenAI 公式ブログ",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "checked": "2026-12-16",
+      "added": "2026-12-16",
+      "photo": "dc"
+    },
+    {
+      "id": "openai-violence-interventions-2612",
+      "date": "2026-12-09",
+      "cat": "rules",
+      "company": "OpenAI",
+      "title": "ChatGPT、暴力につながる会話への対策を強化",
+      "summary": [
+        "OpenAIが、他人への暴力にこだわる会話が続いたときに、警告を出したり会話を終わらせたりする仕組みを入れました。",
+        "問題のある使い方が続くと、アカウントが24時間止まることがあります。とくに重い違反はアカウントの停止につながります。",
+        "この仕組みが入ったアカウントでは、他人を傷つけるおそれのあるメッセージが43%減ったとしています。"
+      ],
+      "impact": "業務で使う分にはほぼ影響はありません。社員の使い方のルールを作るときは、各社の利用規約で禁止されていることも一緒に伝えておくとよいでしょう。",
+      "who": "ChatGPT 全般",
+      "src": "OpenAI 公式ブログ",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "checked": "2026-12-16",
+      "added": "2026-12-16",
+      "photo": "sec"
+    },
+    {
+      "id": "anthropic-claude-explore-artifacts-2612",
+      "date": "2026-12-09",
+      "cat": "service",
+      "company": "Anthropic",
+      "title": "Claude、同僚が作ったツールを探して使える「Explore」をベータ公開",
+      "summary": [
+        "Claudeのウェブ版とデスクトップ版に、同僚が共有した「アーティファクト」（Claudeで作った小さなツールやページ）を一覧で探せる「Explore」ページができました。",
+        "気に入ったものはそのまま使うか、自分用のコピーを作って作り変えられます。",
+        "Teamでは初期設定でオン、Enterpriseでは管理者がオンにするまでオフです。"
+      ],
+      "impact": "だれかが作った便利な計算表やチェックリストを、社内で使い回しやすくなります。よく使うものを作った人を社内で紹介すると広がりやすくなります。",
+      "who": "Claude Team・Enterprise（ベータ）",
+      "src": "Claude 公式サイト",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "checked": "2026-12-16",
+      "added": "2026-12-16",
+      "photo": "meet2"
+    },
+    {
+      "id": "perplexity-multiplayer-teammates-2612",
+      "date": "2026-12-09",
+      "cat": "service",
+      "company": "Perplexity",
+      "title": "Perplexity、人と複数のAIが同じプロジェクトで働ける機能",
+      "summary": [
+        "Perplexityが、同僚と複数のAIエージェント「Teammates」が、同じプロジェクトの中で一緒に作業できる機能を発表しました。Slackのチャンネルに加えることもできます。",
+        "エージェントごとに指示と使ってよい道具を分けられます。承認の依頼はプロジェクトの持ち主にだけ届きます。",
+        "まずはウェブ版のPerplexity Maxで使えます。ほかのプランへは数週間のうちに広げるとしています。"
+      ],
+      "impact": "調査係・まとめ係のようにAIに役割を分けて任せる形が、各社で当たり前になってきました。",
+      "who": "Perplexity Max（Enterpriseは管理者がオン）",
+      "src": "Perplexity 公式ブログ",
+      "url": "https://www.perplexity.ai/hub/blog/multiplayer-teammates",
+      "checked": "2026-12-16",
+      "added": "2026-12-16",
+      "photo": "team"
+    },
+    {
+      "id": "anthropic-claude-tag-slack-ga-2612",
+      "date": "2026-12-08",
+      "cat": "service",
+      "company": "Anthropic",
+      "title": "SlackでClaudeを呼べる「Claude Tag」が正式提供に",
+      "summary": [
+        "Slackのスレッドで「@Claude」と呼ぶと仕事を引き受ける「Claude Tag」が正式提供になりました。100か国以上、2万を超える組織が毎週使っているとしています。",
+        "チャンネルに招くと会話の流れを理解し、呼ばれなくても必要なときに加わります。呼ばれたときだけ答える設定にもできます。",
+        "外部の会社と共有するSlackコネクトのチャンネルでも、管理者がオンにすれば使えます。"
+      ],
+      "impact": "障害の一次対応や問い合わせの振り分けなど、「最初に目を通す係」をAIに任せやすくなります。どのチャンネルに入れるかを決めてから始めましょう。",
+      "who": "Claude の Slack 連携を使う組織",
+      "src": "Claude 公式サイト",
+      "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+      "checked": "2026-12-16",
+      "added": "2026-12-16",
+      "photo": "chat"
+    },
+    {
+      "id": "microsoft-ai-safety-cant-wait-2612",
+      "date": "2026-12-08",
+      "cat": "rules",
+      "company": "Microsoft",
+      "title": "Microsoft、AIの安全を守る法律づくりを米議会に要請",
+      "summary": [
+        "Microsoftのブラッド・スミス社長が、AIの安全についての政策文書を公開し、2027年の前半に超党派で法律を作るよう米国の議会に求めました。",
+        "とくに危険なAIの使い方を法律で禁じること、最先端のモデルを政府が評価すること、クラウド事業者が利用者の身元を確かめることなど、5つの柱を挙げています。",
+        "国どうしの協力の場として、2027年の国際会議やG20にも触れています。"
+      ],
+      "impact": "米国でAIのルールづくりが進むと、海外のAIサービスの使える範囲や手続きにも影響します。日本の会社でも、海外製AIの利用規約の変更に気をつけておきましょう。",
+      "who": "政策の提言",
+      "src": "Microsoft 公式ブログ",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "checked": "2026-12-16",
+      "added": "2026-12-16",
+      "photo": "hand"
+    }
+  ]
 }
