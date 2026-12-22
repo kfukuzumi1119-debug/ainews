@@ -1,6 +1,63 @@
 {
-  "updated": "2026-12-22T18:10",
+  "updated": "2026-12-23T07:10",
   "news": [
+    {
+      "id": "openai-chatgpt-finance-updates-2612",
+      "date": "2026-12-22",
+      "cat": "service",
+      "company": "OpenAI",
+      "title": "ChatGPT金融向けが強化、Officeアドインも拡充",
+      "summary": [
+        "OpenAIが、金融機関向けのChatGPTを更新し、GPT-6.3 Astraで財務の読み解きを強めたと発表しました。",
+        "決算書類を事前に要約して探しやすくした検索の仕組みや、条件に合う企業を絞り込む機能、転送した融資条件書を並べて比べるメール機能が加わりました。",
+        "Excel・Word・PowerPointのアドインでも、ChatGPTの履歴やスキルを引き継いで使えるようになります。"
+      ],
+      "impact": "金融の仕事では、書類の読み込みや比較の下準備をChatGPTに任せやすくなります。使う場合は、管理者が使えるデータやテンプレートを決められる点も確認しておくとよいです。",
+      "who": "銀行・資産運用会社などの金融機関（ChatGPT Enterpriseは担当窓口に申込み。料金・対象地域は公式に記載なし）",
+      "src": "OpenAI 公式ブログ",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "photo": "chart",
+      "checked": "2026-12-23",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "github-copilot-gpt-ada-preview-2612",
+      "date": "2026-12-21",
+      "cat": "service",
+      "company": "GitHub",
+      "title": "Copilotに新モデルGPT-Ada、限定プレビュー開始",
+      "summary": [
+        "GitHubが、OpenAIのGPT-AdaをGitHub Copilotの限定プレビューとして出し始めました。",
+        "長く続く難しいコーディング作業向けで、行き詰まったときに前提を疑ったり、大きなコードの中から細かい不具合を追ったりする使い方を想定しています。",
+        "まずは一部のCopilot BusinessとEnterpriseの顧客に出し、使いたい組織はGitHubの担当窓口に申し込みます。"
+      ],
+      "impact": "開発チームで使いたい場合は、窓口に用途を伝えて申し込む必要があります。承認後は、管理者がCopilot設定のモデル用ポリシーで誰が使えるかを決めます。",
+      "who": "Copilot Business・Enterpriseの一部顧客（申込み制）",
+      "src": "GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+      "photo": "code",
+      "checked": "2026-12-23",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "openai-safety-cases-update-2612",
+      "date": "2026-12-22",
+      "cat": "rules",
+      "company": "OpenAI",
+      "title": "OpenAI、研究の実行前に「安全の根拠」を必須に",
+      "summary": [
+        "OpenAIが、新しい種類のAI研究を動かす前に、安全だと言える根拠（セーフティケース）の承認を必須にしたと説明しました。",
+        "根拠では、モデルがどれだけ意図どおりか、外部への通信が囲い込めているか、おかしな動きを監視できるかを示す必要があります。",
+        "9〜11月に最先端モデルの学習を少なくとも41回止めたことや、一部の安全文書の黒塗り版の公開も明らかにしました。"
+      ],
+      "impact": "直接の操作は変わりませんが、AI企業が安全の確認をどう進めるかを知る材料になります。AIを社内に入れる会社は、取引先の安全への取り組みを見るときの参考にできます。",
+      "who": "全般（OpenAI社内の研究の運用についての話）",
+      "src": "OpenAI 公式ブログ",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "photo": "sec",
+      "checked": "2026-12-23",
+      "added": "2026-12-23"
+    },
     {
       "id": "github-copilot-claude-5-6-2612",
       "date": "2026-12-21",
