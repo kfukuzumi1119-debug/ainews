@@ -99,9 +99,13 @@ def card(n, root='', size='m'):
 </article>'''
 
 
-def page(path, title, desc, body, root='', side='', ld=None, og_type='website', og_img=None, wide=False):
+def page(path, title, desc, body, root='', side='', ld=None, og_type='website', og_img=None, wide=False, bc=None):
     canon = SITE + path
-    lds = ''.join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False) + '</script>\n' for x in (ld or []))
+    ld = list(ld or [])
+    if bc:   # 画面のパンくずと同じ内容を構造化データにも入れる（最後の項目はこのページ）
+        ld.append({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': canon if u is None else SITE + u.replace('./', '')} for i, (n, u) in enumerate(bc)]})
+    lds = ''.join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False) + '</script>\n' for x in ld)
     ogi = og_img or f'{SITE}og-image.png'
     today = f'{TODAY.year}年{TODAY.month}月{TODAY.day}日（{WD[TODAY.weekday()]}）'
     nav = ''.join(f'<a href="{root}c/{c}/"{" aria-current=\"page\"" if path == f"c/{c}/" else ""}>{n}</a>' for c, n, _ in CATS)
@@ -136,7 +140,7 @@ def page(path, title, desc, body, root='', side='', ld=None, og_type='website', 
 <footer class="foot"><div class="in">
   <p class="flogo">{NAME}</p>
   <p class="policy">仕事でAIを使う人のためのニュースサイトです。各社の公式発表で確かめたニュースだけを、自分たちの言葉で短くまとめ、出典を添えています。くわしい条件や最新の情報は、必ず出典の公式ページでご確認ください。写真は Unsplash の無料写真で、記事の内容を表すイメージです。</p>
-  <p class="flinks"><a href="{root}about/">このサイトについて</a><a href="{root}weekly/">週の解説</a><a href="{root}feed.xml">RSS</a><a href="https://hibitool.com/contact.html">お問い合わせ</a><a href="https://hibitool.com/privacy.html">プライバシーポリシー</a><a href="https://hibitool.com/">ひびツール</a></p>
+  <p class="flinks"><a href="{root}about/">このサイトについて</a><a href="{root}weekly/">週の解説</a><a href="{root}feed.xml">RSS</a><a href="https://hibitool.com/yomimono/">読み物</a><a href="https://hibitool.com/about.html">運営者情報</a><a href="https://hibitool.com/contact.html">お問い合わせ</a><a href="https://hibitool.com/privacy.html">プライバシーポリシー</a><a href="https://hibitool.com/">ひびツール</a></p>
 </div></footer>
 <script src="{root}app.js" defer></script>
 </body>
@@ -222,13 +226,14 @@ def main():
     # ---- 分野ページ ----
     for c, name, lead_t in CATS:
         cl = [n for n in N if n['cat'] == c]
-        body = f'''{crumbs('../../', [(NAME, './'), (name, None)])}
+        bc = [(NAME, './'), (name, None)]
+        body = f'''{crumbs('../../', bc)}
 <h1 class="ptitle"><span class="kicker k-{c}">分野</span>{H(name)}のニュース</h1>
 <p class="plead">{H(lead_t)}<span class="upd">最終更新 {upd_s}</span></p>
 {card(cl[0], '../../', 'lead') if cl else '<p class="empty">まだニュースがありません。</p>'}
 <div class="grid">{''.join(card(n, '../../') for n in cl[1:])}</div>'''
         write(f'c/{c}/index.html', page(f'c/{c}/', f'{name}のAIニュース一覧｜{NAME}', f'{lead_t}公式発表で確かめて、3行の要約と「仕事への影響」つきで毎日まとめています。', body,
-                                        root='../../', side=side('../../')))
+                                        root='../../', side=side('../../'), bc=bc))
         urls.append((f'c/{c}/', d_(cl[0]['date']) if cl else TODAY))
 
     # ---- 1件ずつ ----
@@ -239,7 +244,8 @@ def main():
         w = wk_of.get(n['id'])
         wl = f'<a class="wlink" href="../weekly/{w["id"]}/"><span>このニュースを含む週の解説</span>{H(w["title"])}</a>' if w else ''
         c = nchars(n)
-        body = f'''{crumbs('../', [(NAME, './'), (CNAME_[n['cat']], f'c/{n["cat"]}/'), (n['company'], None)])}
+        bc = [(NAME, './'), (CNAME_[n['cat']], f'c/{n["cat"]}/'), (n['company'], None)]
+        body = f'''{crumbs('../', bc)}
 <article class="story">
   <p class="kick"><a class="kicker k-{n["cat"]}" href="../c/{n["cat"]}/">{CNAME_[n["cat"]]}</a></p>
   <h1 class="st">{H(n["title"])}</h1>
@@ -254,7 +260,7 @@ def main():
               'description': n['summary'][0], 'image': f'https://images.unsplash.com/photo-{photo(ptag(n))["id"]}?auto=format&fit=crop&w=1200&q=70',
               'author': {'@type': 'Organization', 'name': NAME, 'url': SITE}, 'isBasedOn': n['url'], 'wordCount': c}
         write(f'n/{n["id"]}.html', page(f'n/{n["id"]}.html', f'{n["title"]}｜{NAME}', ''.join(n['summary'])[:120], body, root='../',
-                                        side=side('../', n['id'], n['cat']), ld=[ld], og_type='article',
+                                        side=side('../', n['id'], n['cat']), ld=[ld], bc=bc, og_type='article',
                                         og_img=f'https://images.unsplash.com/photo-{photo(ptag(n))["id"]}?auto=format&fit=crop&w=1200&h=630&q=70'))
         urls.append((f'n/{n["id"]}.html', d_(n.get('added', n['date']))))
 
@@ -263,7 +269,8 @@ def main():
         secs = ''.join(f'<h2>{H(s["h"])}</h2>' + ''.join(f'<p>{H(p)}</p>' for p in s['p']) for s in w['sections'])
         nl = ''.join(card(byid[i], '../../') for i in w.get('news', []) if i in byid)
         c = wchars(w)
-        body = f'''{crumbs('../../', [(NAME, './'), ('週の解説', 'weekly/'), (wk_range(w), None)])}
+        bc = [(NAME, './'), ('週の解説', 'weekly/'), (wk_range(w), None)]
+        body = f'''{crumbs('../../', bc)}
 <article class="story">
   <p class="kick"><span class="kicker">週の解説</span></p>
   <h1 class="st">{H(w["title"])}</h1>
@@ -277,19 +284,21 @@ def main():
         ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': w['title'], 'datePublished': w['date'], 'description': w['lead'], 'wordCount': c,
               'author': {'@type': 'Organization', 'name': NAME, 'url': SITE}}
         write(f'weekly/{w["id"]}/index.html', page(f'weekly/{w["id"]}/', f'{w["title"]}（{wk_range(w)}のAIニュース解説）｜{NAME}', w['lead'][:120], body, root='../../',
-                                                   side=side('../../'), ld=[ld], og_type='article',
+                                                   side=side('../../'), ld=[ld], bc=bc, og_type='article',
                                                    og_img=f'https://images.unsplash.com/photo-{photo(w.get("photo", "team"))["id"]}?auto=format&fit=crop&w=1200&h=630&q=70'))
         urls.append((f'weekly/{w["id"]}/', d_(w['date'])))
     wl = ''.join(f'''<article class="card"><a class="ph" href="{w["id"]}/">{img(w.get("photo", "team"), 480)}</a><div class="cb"><p class="kick"><span class="kicker">{wk_range(w)}</span></p>
 <h3 class="ct"><a href="{w["id"]}/">{H(w["title"])}</a></h3><p class="cs">{H(w["lead"])}</p><p class="meta"><span class="len">{read_label(wchars(w))}</span></p></div></article>''' for w in W)
+    bc = [(NAME, './'), ('週の解説', None)]
     write('weekly/index.html', page('weekly/', f'週の解説（1週間のAIニュースを仕事の目線でまとめ）｜{NAME}', '1週間のAIニュースから大事なものを選び、仕事でどう変わるか・何をしておくとよいかを解説します。毎週更新。',
-                                    f'''{crumbs('../', [(NAME, './'), ('週の解説', None)])}<h1 class="ptitle">週の解説</h1>
+                                    f'''{crumbs('../', bc)}<h1 class="ptitle">週の解説</h1>
 <p class="plead">1週間のAIニュースから大事なものを選び、仕事の目線で解説します。毎週はじめに公開します。</p><div class="grid">{wl}</div>''',
-                                    root='../', side=side('../')))
+                                    root='../', side=side('../'), bc=bc))
     urls.append(('weekly/', d_(W[0]['date']) if W else TODAY))
 
     # ---- このサイトについて ----
-    body = f'''{crumbs('../', [(NAME, './'), ('このサイトについて', None)])}
+    bc = [(NAME, './'), ('このサイトについて', None)]
+    body = f'''{crumbs('../', bc)}
 <article class="story"><h1 class="st">このサイトについて</h1><div class="sbody">
 <h2>仕事でAIを使う人のためのニュース</h2><p>AIの新しい機能やサービスは毎日のように発表されますが、英語の発表が多く、自分の仕事に関係あるのかも分かりにくいものです。{NAME}は、仕事でAIを使う人が「何が変わったか」「自分に関係あるか」を短い時間でつかめるようにしたニュースサイトです。</p>
 <h2>載せる基準</h2><ul>
@@ -303,7 +312,7 @@ def main():
 <h2>運営</h2><p>{NAME}は、暮らしと仕事の小さな道具を集めた<a href="https://hibitool.com/">ひびツール</a>のひとつです。内容の誤りや、取り上げてほしい話題は<a href="https://hibitool.com/contact.html">お問い合わせ</a>からお知らせください。</p>
 </div></article>'''
     write('about/index.html', page('about/', f'このサイトについて（載せる基準・更新）｜{NAME}', f'{NAME}は、仕事でAIを使う人のために、公式発表で確かめたAIニュースを毎日まとめるサイトです。載せる基準と更新のしかた。',
-                                   body, root='../', side=side('../')))
+                                   body, root='../', side=side('../'), bc=bc))
     urls.append(('about/', TODAY))
 
     # ---- RSS ----
