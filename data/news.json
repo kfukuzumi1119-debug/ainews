@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-23T07:10",
+  "updated": "2026-12-23T18:10",
   "news": [
+    {
+      "id": "openai-canada-toronto-office-2612",
+      "date": "2026-12-22",
+      "cat": "case",
+      "company": "OpenAI",
+      "title": "OpenAIがカナダのトロントに拠点、KPMGなどの活用例も",
+      "summary": [
+        "OpenAIが、カナダのトロントに新しい拠点を開くと発表しました。ロンドン、シンガポールに続く海外拠点で、トロントのチームを大きく増やす予定です。",
+        "カナダは、APIを使う開発者数で世界の上位10市場に入ると説明されています。",
+        "活用例として、KPMGカナダがChatGPT Enterpriseを3,000人以上に広げ、取引書類の確認にCodexを使っている話や、小売大手Loblawの店舗向けAIアシスタントが紹介されています。"
+      ],
+      "impact": "大手の会計・小売が、全社員向けの導入や現場向けAIを進めている例です。自社の導入の進め方を考えるときの参考になります。サービスの内容が変わる発表ではありません。",
+      "who": "カナダ（拠点の話）。サービスの対象は変わりません",
+      "src": "OpenAI 公式ブログ",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+      "checked": "2026-12-23",
+      "added": "2026-12-23",
+      "photo": "hand"
+    },
     {
       "id": "openai-chatgpt-finance-updates-2612",
       "date": "2026-12-22",
