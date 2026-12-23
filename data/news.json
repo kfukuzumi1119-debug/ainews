@@ -1,6 +1,63 @@
 {
-  "updated": "2026-12-23T18:10",
+  "updated": "2026-12-24T07:10",
   "news": [
+    {
+      "id": "google-japan-creative-synthid-2612",
+      "date": "2026-12-23",
+      "cat": "rules",
+      "company": "Google",
+      "title": "Google、日本の創作者との取り組みとAI判定の拡大",
+      "summary": [
+        "Googleが日本の日本法人トップの投稿で、2026年に日本の創作分野と進めた連携を紹介しました。",
+        "TBSのドラマ制作での動画生成AI「Veo」の利用、東京藝術大学の授業、スクウェア・エニックスとの体験づくり、福田美術館の絵画に動きをつける展示などが挙げられています。",
+        "あわせて、画像・動画・音声がAIで作られたか編集されたかをGeminiアプリで確かめられる範囲を広げたと説明しています。"
+      ],
+      "impact": "社内や取引先から届いた画像・動画がAI製かどうかを確かめたい場面で、Geminiアプリの確認機能が使える場合があります。AI素材を使う側も、権利と表示のルールを決めておくと安心です。",
+      "who": "Gemini アプリの利用者（確認機能の対象範囲は公式ページを確認）",
+      "src": "Google 公式ブログ",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+      "photo": "video",
+      "checked": "2026-12-24",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "google-deepmind-agent-security-oversight-2612",
+      "date": "2026-12-22",
+      "cat": "rules",
+      "company": "Google",
+      "title": "Google DeepMind、AIエージェントの動作を事前に点検する仕組みを報告",
+      "summary": [
+        "Google DeepMindが、AIエージェントが行動する前にその中身を点検する「セキュリティ監視エージェント」の初期評価を公表しました。",
+        "ルールに沿った検査と、必要な場面だけのAIによる判断を組み合わせています。",
+        "Gemini 3.8 Flashでの外部テストでは、悪意ある指示の混入（プロンプトインジェクション）の成功が約3分の1に減り、社内の作業の約99%は止まらずに通ったとのことです。"
+      ],
+      "impact": "AIにメールや社内データを任せる使い方が増えるほど、だまされて動くリスクが課題になります。ツール選びでは、実行前の点検の仕組みがあるかも見ておくとよいでしょう。",
+      "who": "Google 社内システムの評価報告（利用できる対象は公式ページに記載なし）",
+      "src": "Google 公式ブログ",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+      "photo": "sec",
+      "checked": "2026-12-24",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "google-cloud-gm-onstar-gemini-2612",
+      "date": "2026-12-22",
+      "cat": "case",
+      "company": "Google",
+      "title": "GM、車内AI「OnStar」をGeminiで開発 2027年型キャデラックから",
+      "summary": [
+        "Google CloudとGMが、Geminiを使った車内AIアシスタントの新しいOnStarを発表しました。",
+        "運転中に手を使わず、エアコンなど車の設定、行き先さがし、音楽などの操作ができます。電波が弱い場所でも会話を続けられる作りです。",
+        "最初に載るのは2027年型キャデラックLYRIQで、ほかのGM車にも2027年に広げる予定です。"
+      ],
+      "impact": "企業がAIを自社の製品に組み込む事例です。自社の商品やサービスにAI窓口を付けるとき、通信が不安定でも使えるかなど現場の条件を最初に考える参考になります。",
+      "who": "2027年型キャデラックLYRIQほかGM車（日本での提供は記載なし）",
+      "src": "Google 公式ブログ",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+      "photo": "chip2",
+      "checked": "2026-12-24",
+      "added": "2026-12-24"
+    },
     {
       "id": "openai-canada-toronto-office-2612",
       "date": "2026-12-22",
