@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ainews.hibitool.com/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://ainews.hibitool.com/c/service/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://ainews.hibitool.com/c/model/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://ainews.hibitool.com/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ainews.hibitool.com/c/service/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://ainews.hibitool.com/c/model/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://ainews.hibitool.com/c/case/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://ainews.hibitool.com/c/rules/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://ainews.hibitool.com/n/github-copilot-jetbrains-automations-2612.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ainews.hibitool.com/n/openai-animating-worlds-2612.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ainews.hibitool.com/n/google-japan-creative-synthid-2612.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://ainews.hibitool.com/n/google-deepmind-agent-security-oversight-2612.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://ainews.hibitool.com/n/google-cloud-gm-onstar-gemini-2612.html</loc><lastmod>2026-12-24</lastmod></url>
@@ -74,5 +76,5 @@
   <url><loc>https://ainews.hibitool.com/weekly/2026-12-14/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://ainews.hibitool.com/weekly/2026-12-07/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://ainews.hibitool.com/weekly/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://ainews.hibitool.com/about/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://ainews.hibitool.com/about/</loc><lastmod>2026-12-25</lastmod></url>
 </urlset>

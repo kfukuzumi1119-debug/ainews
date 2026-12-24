@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-24T07:10",
+  "updated": "2026-12-25T07:10",
   "news": [
+    {
+      "id": "github-copilot-jetbrains-automations-2612",
+      "date": "2026-12-24",
+      "cat": "service",
+      "company": "GitHub",
+      "title": "JetBrains版Copilotに、時刻を決めて動く自動化が登場",
+      "summary": [
+        "GitHubは12月24日、JetBrains系の開発ツールで使うCopilotの更新を公開しました。",
+        "決めた時刻にCopilotの作業を動かす自動化（プレビュー）や、実行中の作業を止める操作が加わりました。",
+        "ほかにも、チャットで作業を続ける機能、Copilotがコマンドを実行する前に確認してコメントで断る操作、承認の補助機能の正式提供が入っています。"
+      ],
+      "impact": "開発チームでは、定期的な点検などをCopilotに任せやすくなります。自動で動く範囲を広げる前に、承認の設定をチームで決めておくと安心です。",
+      "who": "JetBrains系ツールのGitHub Copilotプラグイン（対象プランは公式ページに記載なし）",
+      "src": "GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "checked": "2026-12-25",
+      "added": "2026-12-25",
+      "photo": "code"
+    },
+    {
+      "id": "openai-animating-worlds-2612",
+      "date": "2026-12-23",
+      "cat": "model",
+      "company": "OpenAI",
+      "title": "OpenAI、編集できる3Dアニメを作るモデルの先行紹介",
+      "summary": [
+        "OpenAIは12月23日、最新モデルで修正しやすいアニメーションを作る取り組みを、早期プレビューとして紹介しました。",
+        "モデルがコードや3Dツールを使って人物・背景・カメラの動きを作り、それぞれを別々に直せます。会話での修正や、音の合わせ込みもできるとしています。",
+        "使えるのは、Voyagerという取り組みを通じた一部の企業や研究機関に限られます。"
+      ],
+      "impact": "今すぐ仕事で使える機能ではありません。ただ、動画や広告の制作で「作ったあとに直せる」AIが近づいていることを知っておくとよいです。",
+      "who": "Voyagerの対象となる一部の企業・研究機関（一般提供ではありません）",
+      "src": "OpenAI 公式ブログ",
+      "url": "https://openai.com/index/animating-worlds/",
+      "checked": "2026-12-25",
+      "added": "2026-12-25",
+      "photo": "video"
+    },
     {
       "id": "google-japan-creative-synthid-2612",
       "date": "2026-12-23",
