@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-26T18:00",
+  "updated": "2026-12-27T07:00",
   "news": [
+    {
+      "id": "github-secret-scanning-anthropic-2612",
+      "date": "2026-12-26",
+      "cat": "rules",
+      "company": "GitHub",
+      "title": "GitHub、Anthropic用の鍵をうっかり公開から守る対象に追加",
+      "summary": [
+        "GitHubの「シークレットスキャン」が、AnthropicのOAuthトークン（アクセス用・更新用）とクライアントシークレットを新たに見つけられるようになりました。",
+        "同じ更新でBaseten、LogicMonitor、Stone Pagamentosの鍵も検出の対象に加わっています。",
+        "Anthropicの3種類は、プッシュ保護（秘密の文字列を含むコミットを止める機能）の標準の対象にも入りました。"
+      ],
+      "impact": "Claudeを使うツールや自動化を社内で作っている人は、鍵をコードに書き込んだ場合でも気づきやすくなります。会社のGitHubでプッシュ保護が有効か、一度確認しておくと安心です。",
+      "who": "公開リポジトリは無料。非公開は、組織が持ち、GitHub Secret Protectionを使うリポジトリが対象",
+      "src": "GitHub 公式 changelog",
+      "url": "https://github.blog/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "checked": "2026-12-27",
+      "added": "2026-12-27",
+      "photo": "sec"
+    },
     {
       "id": "openai-chatgpt-dot-meetings-2612",
       "date": "2026-12-22",
