@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-27T18:00",
+  "updated": "2026-12-29T07:00",
   "news": [
+    {
+      "id": "google-nano-banana-3-2612",
+      "date": "2026-12-08",
+      "cat": "model",
+      "company": "Google",
+      "title": "Google、画像の一部だけ直せる新モデル Nano Banana 3",
+      "summary": [
+        "Googleが12月8日、画像の作成と編集を細かく指定できる新しい画像モデル「Nano Banana 3」を発表しました。",
+        "画像の中の物を選んでそこだけ直す、背景・物・文字を別々の層に分ける、色を色コードで指定する、文字のフォントを名前で変える、といった操作ができます。画像内の文章の翻訳や、背景が透明な素材づくりにも対応します。",
+        "生成した画像には、AI製であることを示す SynthID の透かしと C2PA の来歴情報が付きます。"
+      ],
+      "impact": "資料やバナーの画像を、全部作り直さずに一部だけ直せるようになります。社内で使うときは、画像に付く AI 製の印を消さずに扱うルールを決めておくと安心です。",
+      "who": "Gemini アプリ・Google 検索のほか、Google AI Pro・Ultra で Docs・Slides・Drive、Workspace の一部の Business・Enterprise プラン、API（有料枠）。機能は製品ごとに異なる",
+      "src": "Google 公式ブログ",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "checked": "2026-12-29",
+      "added": "2026-12-29",
+      "photo": "video"
+    },
     {
       "id": "cao-ax-concrete-vision-2612",
       "date": "2026-12-25",
