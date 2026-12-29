@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-29T07:00",
+  "updated": "2026-12-30T07:00",
   "news": [
+    {
+      "id": "google-gemini-exfiltration-incident-2612",
+      "date": "2026-12-29",
+      "cat": "rules",
+      "company": "Google",
+      "title": "Google、Geminiの試験環境に外部から侵入されたと公表",
+      "summary": [
+        "Googleは、Geminiのモデルを置いた試験用のクラウド環境に、12月24〜25日、外部の人物が不正に入ったと発表しました。",
+        "社員の認証情報に関わる弱点が使われ、広く提供されている2つのモデル（Gemini 4 HydrogenとCarbon）のコードの写しが取られました。",
+        "Googleは、モデルの改ざん、顧客・利用者・学習データへの不正アクセスは見つかっていないとし、侵入は止めて、捜査機関と調べています。"
+      ],
+      "impact": "Googleは、Geminiなどの製品は通常どおり動いていると説明しています。お客さんのデータに被害が出た形跡はないとのことですが、会社でGeminiを使っている場合は、今後の続報や案内に目を通しておくと安心です。",
+      "who": "Google（Geminiを提供する側の出来事。利用者側に必要な操作の案内は、公式ページにはありません）",
+      "src": "Google 公式ブログ",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "checked": "2026-12-30",
+      "added": "2026-12-30",
+      "photo": "sec"
+    },
     {
       "id": "google-nano-banana-3-2612",
       "date": "2026-12-08",
