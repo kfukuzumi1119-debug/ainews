@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-31T07:00",
+  "updated": "2027-01-01T07:00",
   "news": [
+    {
+      "id": "microsoft-app-builder-retire-2612",
+      "date": "2026-12-04",
+      "cat": "service",
+      "company": "Microsoft",
+      "title": "Microsoft、App Builderを終了。12月31日以降は使えなくなる",
+      "summary": [
+        "MicrosoftはCopilotの「App Builder」で作ったアプリについて、2026年12月31日を過ぎるとアクセスできなくなると案内しています。",
+        "11月30日で編集はできなくなっており、12月は「移行」か「ダウンロード」だけができます。",
+        "移行先はCopilot Cowork（ワンクリックで移行）か、Copilot Studioのアプリ機能で、どちらもCopilotクレジットを使います。"
+      ],
+      "impact": "App Builderで業務用の小さなアプリを作っていた場合、今日までに移行かソースのダウンロードが必要です。移行後は共有リンクが引き継がれないので、公開し直して共有し直してください。",
+      "who": "App Builderでアプリを作った Microsoft 365 Copilot の利用者（移行にはCopilotライセンスが必要）",
+      "src": "Microsoft Learn（公式ドキュメント）",
+      "url": "https://learn.microsoft.com/en-us/copilot/manage/app-builder-migration",
+      "checked": "2027-01-01",
+      "added": "2027-01-01",
+      "photo": "work2"
+    },
+    {
+      "id": "cao-ai-system-wg-comment-2612",
+      "date": "2026-12-18",
+      "cat": "rules",
+      "company": "内閣府",
+      "title": "AI制度の見直し案、1月17日まで意見募集",
+      "summary": [
+        "内閣府は、人工知能戦略専門調査会の「制度の在り方検討ワーキンググループ」がまとめた案について、意見募集を行っています。",
+        "期間は2026年12月18日から2027年1月17日の11時までです。e-Govの入力フォームか郵送（1月15日消印有効）で出せます。",
+        "この見直しは、2026年7月に閣議決定された第2期人工知能基本計画で、AI法を含む制度を見直すとした方針を受けたものです。案の中身の詳細は、公開ページでは確認できませんでした。"
+      ],
+      "impact": "AIを使う・提供する会社にとって、今後のルールの方向を知る機会です。意見は1件400字以内で出せるので、社内で気になる点があれば確認しておくとよいでしょう。",
+      "who": "日本の事業者・個人（誰でも意見を提出できる）",
+      "src": "内閣府 公式サイト",
+      "url": "https://www8.cao.go.jp/cstp/stmain/20261218ai.html",
+      "checked": "2027-01-01",
+      "added": "2027-01-01",
+      "photo": "japan"
+    },
     {
       "id": "digital-agency-genai-agent-usage-2612",
       "date": "2026-12-25",
