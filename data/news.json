@@ -1,6 +1,25 @@
 {
-  "updated": "2027-01-01T07:00",
+  "updated": "2027-01-01T18:00",
   "news": [
+    {
+      "id": "openai-api-gpt-4o-retire-2701",
+      "date": "2026-10-14",
+      "cat": "service",
+      "company": "OpenAI",
+      "title": "GPT-4o・GPT-4.1のAPI提供が1月14日に終了",
+      "summary": [
+        "OpenAIは、APIで使えるGPT-4o、GPT-4o mini、GPT-4.1、GPT-4.1 miniの提供を2027年1月14日に終わると案内しています。",
+        "これらをもとにした追加学習（ファインチューニング）済みのモデルも、同じ日に使えなくなります。",
+        "公式は、代わりにgpt-6-lunaへ切り替えることを勧めています。1月6日にはtts-1などの音声読み上げモデルも終わります。"
+      ],
+      "impact": "社内ツールや自動化がAPI経由でこれらのモデルを呼んでいる場合、期限までにモデル名を切り替えて動作を確かめておく必要があります。追加学習モデルは作り直しになるので、早めに担当者へ確認しておくと安心です。",
+      "who": "OpenAI APIの利用者（ChatGPTアプリの画面ではなくAPI）",
+      "src": "OpenAI 開発者向け 提供終了一覧",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "checked": "2027-01-01",
+      "added": "2027-01-01",
+      "photo": "code"
+    },
     {
       "id": "microsoft-app-builder-retire-2612",
       "date": "2026-12-04",
